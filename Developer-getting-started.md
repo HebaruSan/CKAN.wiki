@@ -14,6 +14,6 @@ Nice to have:
 
 Help us, Mac users! How do you get started with mono development?
 
-##
+## Windows
 
 Help us, Windows users! How do you get started with Mono/.NET development?
