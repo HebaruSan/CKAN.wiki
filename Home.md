@@ -1,5 +1,7 @@
 Welcome to the CKAN wiki!
 
+Feel free to hop onto #ckan on irc.esper.net to chat.
+
 Please **be bold** with your edits!
 
 # Helping out
