@@ -27,6 +27,14 @@ The [CKAN repository](https://github.com/KSP-CKAN/CKAN) has a `bin/ckan-validate
 
 The CKAN-meta repository is already configured to use [travis-ci](https://travis-ci.org/) for continuous integration testing. You may wish to enable travis on your fork, to alert you of any problems before making a pull request.
 
+You can test your CKAN file with the client by specifying your fork when doing an update. Assuming you're doing your work on the master branch, you can:
+
+```
+ckan update --repo=https://github.com/YOUR_USERNAME_GOES_HERE/CKAN-meta/archive/master.zip
+ckan install YourNewModName
+```
+
+
 ## CKAN file guidelines
 
 * Even if your mod bundles another mod, you should prefer to use a `depends` or `recommends` relationship, rather than using the bundled version. This allows for the other mod to be upgraded.
