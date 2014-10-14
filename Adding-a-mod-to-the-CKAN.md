@@ -1,4 +1,8 @@
+# Introduction
+
 Adding a mod to the CKAN is simply a matter of writing a machine readable (JSON) file to describe the mod, its relationship with other mods, and the files it contains. There are many examples to look at in the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository, which is also considered the authoritative source of information by the CKAN client.
+
+If you need a hand, feel free to hop on IRC ([#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan)) and we'll be happy to help!
 
 # Requesting support for a mod on the CKAN
 
