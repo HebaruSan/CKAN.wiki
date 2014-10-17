@@ -8,9 +8,9 @@ Please submit pull requests to the KSP-CKAN repo, rather than committing directl
 
 In general, for the CKAN we use:
 
-- MethodsLikeThis()
-- ClassesLikeThis { }
-- attributes_and_vars_like_this
+- `MethodsLikeThis()`
+- `ClassesLikeThis { }`
+- `attributes_and_vars_like_this`
 - 4 space indent
 - K&R braces
 - Above all, be consistent, even if it means breaking the above rules.
