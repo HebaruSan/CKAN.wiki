@@ -12,7 +12,7 @@ In general, for the CKAN we use:
 - `ClassesLikeThis { }`
 - `attributes_and_vars_like_this`
 - 4 space indent
-- K&R braces
+- <s>K&R braces</s> Those funny Microsoft braces all the IDEs love.
 - Above all, be consistent, even if it means breaking the above rules.
 
 # Getting Started
