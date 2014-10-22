@@ -15,6 +15,20 @@ In general, for the CKAN we use:
 - <s>K&R braces</s> Those funny Microsoft braces all the IDEs love.
 - Above all, be consistent, even if it means breaking the above rules.
 
+### Exceptions
+
+Throwing exceptions is encouraged over returning an error status. It's easy for
+returned statuses to be ignored by application code, resulting in *very* hard to
+track down errors.
+
+Our application generated exceptions are called *Krakens* and all inherit from
+the `Kraken` class (which inherits from Exception). See `Kraken.cs` for what's
+available.
+
+### Tests
+
+Please, *please* write tests. We're using NUnit.
+
 # Getting Started
 
 The CKAN is coded using C#/Mono 4.0. Free tools exist for all major platforms:
