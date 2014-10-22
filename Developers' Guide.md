@@ -13,6 +13,7 @@ In general, for the CKAN we use:
 - `attributes_and_vars_like_this`
 - 4 space indent
 - <s>K&R braces</s> Those funny Microsoft braces all the IDEs love.
+- Prefer `internal` methods over `private` ones. Internal ones can be tested.
 - Above all, be consistent, even if it means breaking the above rules.
 
 ### Exceptions
