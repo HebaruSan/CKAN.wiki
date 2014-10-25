@@ -1,17 +1,16 @@
-[[_TOC_]]
-
 # Coding guide and workflow
 
 ## Workflow
 
-Please submit pull requests to the KSP-CKAN repo, rather than committing directly. This means at least one other person gets to review your code for obvious mistakes before it goes through.
+We use the [fork and pull](https://help.github.com/articles/using-pull-requests/#fork--pull) model of contributions. Please submit pull requests to the KSP-CKAN repo, rather than committing directly. This means at least one other person gets to review your code for obvious mistakes before it goes through.
 
-The best way is to fork the project and clone it from your own Git Hub:
+The best way is to [fork the project](https://github.com/KSP-CKAN/CKAN/fork) and clone it from your own github account:
 ```
 leon@bofh-sider:~/git/ git clone git@github.com:techman83/CKAN.git
 ```
 
 Then add CKAN as a remote upstream (using HTTPS to prevent accidental pushes):
+
 ```bash
 master u=!CKAN> git remote add upstream https://github.com/KSP-CKAN/CKAN.git
 ```
