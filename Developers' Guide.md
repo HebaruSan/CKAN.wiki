@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Coding guide and workflow
 
 ## Workflow
