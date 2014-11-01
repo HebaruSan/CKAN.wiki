@@ -88,4 +88,15 @@ Help us, Mac users! How do you get started with mono development?
 
 ## Windows
 
-Help us, Windows users! How do you get started with Mono/.NET development?
+Essential:
+
+* IDE (pick one)
+  * [Visual Studio Express](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop)
+  * [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Download/)
+  * [MonoDevelop / Xamarin Studio](http://monodevelop.com/Download)
+* [NUnit](http://nunit.com/index.php?p=download)
+
+Nice to have:
+
+* Visual Studio Pro
+  * [ReSharper](https://www.jetbrains.com/resharper/) (free license can be requested for open source projects)
