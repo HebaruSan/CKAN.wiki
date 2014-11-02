@@ -1,25 +1,34 @@
 # Introduction
 
-Adding a mod to the CKAN is simply a matter of writing a machine readable (JSON) file to describe the mod, its relationship with other mods, and the files it contains. There are many examples to look at in the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository, which is also considered the authoritative source of information by the CKAN client.
+**This guide needs work. Please add your own experiences and advice to it.**
+
+Adding a mod to the CKAN is simply a matter of writing a machine readable (JSON) file to describe the mod, its relationship with other mods, and the files it contains. If you're releasing on KerbalStuff, or if your mod is packaged in a standard fashion, then the process is even easier!
 
 If you need a hand, feel free to hop on IRC ([#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan)) and we'll be happy to help!
+
+## Quickstart (KerbalStuff)
+
+If you're already making releases through KerbalStuff or Github, then getting
+added to the CKAN is much easier, as both these services provide us with much
+of the metadata we need. For a mod which is bundled in the standard fashion,
+our metadata file can be as simple as:
+
+    {
+        "spec_version" : 1,
+        "identifier"   : "YourModName",
+        "$kref"        : "#/ckan/kerbalstuff"
+    }
+
+Provided that your mod contains a directory with the same name as
+`YourModName`, it will be located and installed.
+
+The top post on our [forum thread](http://forum.kerbalspaceprogram.com/threads/97434-The-Comprehensive-Kerbal-Archive-Network-Call-for-mod-participation) has more discussion, but we'd love that information to be moved here.
 
 # Requesting support for a mod on the CKAN
 
 While we *love* submissions of new CKAN files, it's also completely fine to [request a mod](https://github.com/KSP-CKAN/CKAN-meta/issues/new) be added. If you're the author of said mod, please make sure you mention that. If you know the author is on github, it's polite to tag them in the request when you open it.
 
 # Adding a mod to the CKAN
-
-## Quickstart
-
-Submitting a CKAN file requires a free github account. This guide assumes a basic familiarity with git.
-
-1. [Fork the CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta/fork) repository and clone.
-1. The name of your mod is *always* the name that ModuleManager would detect it by. If it contains a DLL, use that name.
-1. Name your file in the form `Identifier-Version.ckan`. For example: `SpaceBees-1.3.3.7.ckan`.
-1. Write a CKAN file, making sure you follow [the spec](https://github.com/KSP-CKAN/CKAN/blob/master/Spec.md).
-1. Submit a pull request. A bot (travis-ci) will automatically check your work, and a human will review it.
-1. You're done!
 
 ## Validating CKAN files.
 
