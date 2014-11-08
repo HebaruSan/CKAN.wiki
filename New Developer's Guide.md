@@ -125,25 +125,9 @@ You will need at least [MonoDevelop](http://monodevelop.com/) and [Mono](http://
 
 ### Windows
 
-You most likely want to use [Visual Studio](http://www.visualstudio.com/). Although proprietary, the [Express version](http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx) is fully capable (same compiler as the other versions) and comes at zero cost. You can use MonoDevelop on Windows, but it is a worse IDE than VS (for now).
+You most likely want to use [Visual Studio](http://www.visualstudio.com/). Although proprietary, the [Express version](http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx) is fully capable (same compiler as the other versions) and comes at zero cost. As an alternative, you can also use MonoDevelop on Windows.
 
 First thing you will have to do is [fork](https://help.github.com/articles/fork-a-repo/) CKAN's [master branch](https://github.com/KSP-CKAN/CKAN). 
-
-## General workflow
-
-#### Creating pull requests
-
-#### Merging pull requests into master
-
-#### Issues
-
-#### Coding style & formatting
-
-In general, for the C# code we follow [the Microsoft C# Coding Conventions](http://msdn.microsoft.com/en-us/library/ff926074.aspx).
-
-Additionaly for readability and/ or performance reasons we avoid:
-* [LINQ](http://msdn.microsoft.com/en-us/library/bb397926.aspx)
-* [dynamic](http://msdn.microsoft.com/en-us/library/dd264736.aspx)
 
 ## Communication with other contributors
 

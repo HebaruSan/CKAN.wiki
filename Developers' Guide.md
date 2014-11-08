@@ -52,6 +52,7 @@ In general, for the CKAN we use:
 - 4 space indent
 - <s>K&R braces</s> Those funny Microsoft braces all the IDEs love.
 - Prefer `internal` methods over `private` ones. Internal ones can be tested.
+- [the Microsoft C# Coding Conventions](http://msdn.microsoft.com/en-us/library/ff926074.aspx)
 - Above all, be consistent, even if it means breaking the above rules.
 
 ### Exceptions
