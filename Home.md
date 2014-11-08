@@ -1,14 +1,15 @@
 Welcome to the CKAN wiki!
 
-Feel free to hop onto #ckan on irc.esper.net to chat.
+Feel free to hop onto [#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan) to chat.
 
 Please **be bold** with your edits!
 
+Use the menu on the right to find topics of interest.
+
 # Helping out
 
-* See the [[developers' guide]] for building and dev help.
-* Check out our [usable release milestone](https://github.com/pjf/CKAN/milestones/Usable%20Release) for the most important tasks required to get out a release.
 * Check our [issues page](https://github.com/pjf/CKAN/issues) for more things that need attention, or to report a bug.
+* Use our [irc channel](http://webchat.esper.net/?channels=ckan) to say get help, coordinate with other developers, ask questions, or just say hi.
 
 # Important links
 
