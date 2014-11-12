@@ -54,6 +54,8 @@ If your file is released on Github, you need to provide us a little more info:
 
 In this case, `:user` is your GitHub username, and `:repo` is your repository (Eg: `#/ckan/pjf/DogeCoinFlag`).
 
+Remember, you will have to update the `ksp_version` manually, since Github can't provide us with this information.
+
 ## ksp-avc support
 
 If your distribution contains a valid `.version` file, we can search it for information about which versions of KSP your mod works with, this is done with another special line:
@@ -157,7 +159,7 @@ If you need it, the complete CKAN metadata spec is available, in both [human rea
 
 ## Adding your mod to the NetKAN
 
-If you've got everything working, then [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) and include a copy of your file! If you're familiar with git and github, then we love pull-requests even more! 
+If you've got everything working, then [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) and include a copy of your file! If you're familiar with git and github, then we love pull-requests even more!
 
 # Requesting support for a mod on the CKAN
 
