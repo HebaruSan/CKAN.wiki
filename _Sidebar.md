@@ -10,7 +10,7 @@
 
 ### Contributing
 - [[Build Environment]]
-- [[New Developers's Guide]]
+- [[New Developers' Guide]]
 - [[Developers' Guide]]
 - [[Workflow]]
 - [[Logging-and-user-interaction]]
