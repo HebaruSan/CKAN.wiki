@@ -1,6 +1,7 @@
 ## [[Home|Home]]
 
 ### About CKAN
+- [[About]]
 - [[FAQ]]
 - [[Code of conduct]]
 

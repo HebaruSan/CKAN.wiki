@@ -1,18 +1,20 @@
-Welcome to the CKAN wiki!
-
-Feel free to hop onto [#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan) to chat.
-
-Please **be bold** with your edits!
+Welcome to the CKAN wiki! Everyone can contribute to improve it: please **be bold** with your edits and don't be afraid to participate!
 
 Use the menu on the right to find topics of interest.
 
-# Helping out
+### Using CKAN
 
-* Check out out [waffle board](https://waffle.io/KSP-CKAN/CKAN) to see issues, progress, bugs, and plans.
-* Open a [new issue](https://github.com/pjf/CKAN/issues/new) to report a bug, suggest a feature, or ask a question.
-* Use our [irc channel](http://webchat.esper.net/?channels=ckan) to say get help, coordinate with other developers, ask questions, or just say hi.
+- If you are a player interested in using CKAN to manage your mods, take a look at the [[User guide]];
+- If you are a modder and you want your mod to be installable via CKAN, take a look at our guide about [[adding a mod to CKAN|Adding a mod to the CKAN]]
 
-# Important links
+### Getting help
 
+- If you are experiencing trouble with the CKAN client, please [open an issue](https://github.com/KSP-CKAN/CKAN/issues/new) and we'll get back to you;
+- If you need help creating the ckan metadata file, [open an issue](https://github.com/KSP-CKAN/CKAN-meta/issues/new) at the metadata repository and we'll help you with that;
+- You can contact us at any time on the [#ckan](http://webchat.esper.net/?channels=ckan) IRC channel: we'd love to hear from you for any reason you need!
+
+#### Important links
+
+* Our [[Code of conduct]]
 * The [CKAN Spec](https://github.com/pjf/CKAN/blob/master/Spec.md)
 * The [CKAN Schema](https://github.com/pjf/CKAN/blob/master/CKAN.schema)
