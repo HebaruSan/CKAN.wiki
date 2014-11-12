@@ -58,4 +58,4 @@ To see the full list of available commands, just run
 
 	ckan help
 
-If you have any trouble, remember we are happy to help you on the IRC channel!
+If you have any trouble, remember that we are happy to help you on the [IRC channel](http://webchat.esper.net/?channels=ckan)!
