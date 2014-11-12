@@ -29,7 +29,7 @@ To open the GUI, just run the executable you have downloaded with no arguments t
 
 When you first launch CKAN, it will scan your system to find your KSP installation directory: if for any reason it's unable to find it on its own, or if you want to manage another installation, you can just add another from the dialog window.
 
-The first thing you will want to do is to click the "Refresh" button: this will update CKAN's registry from the online repository to refresh the list of available mods and updates.
+**The first thing you will want to do is to click the "Refresh" button**: this will update CKAN's registry from the online repository to refresh the list of available mods and updates.
 
 To install (or remove) a mod, just tick (or untick) the corresponding checkbox: don't worry, CKAN will not actually do anything until you click the "Apply all changes" button, and even then you will be asked to review the list of changes. All the necessary dependencies have already been selected for you: all the mods you install will work out of the box!
 
