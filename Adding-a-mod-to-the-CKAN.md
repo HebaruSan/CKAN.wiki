@@ -22,7 +22,7 @@ If your mod satisfies these three requirements:
 2. It's installed by copying over its folder to GameData;
 3. It doesn't have any dependencies;
 
-then you can be compatible with CKAN with just one copy and paste! Save the following into  file called `YourModName.netkan`:
+then you can be compatible with CKAN with just one copy and paste! Save the following into a file called `YourModName.netkan`:
 
     {
         "spec_version" : 1,
