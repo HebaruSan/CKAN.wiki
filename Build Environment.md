@@ -33,6 +33,7 @@ If you happen to have access to a license for Visual Studio Pro, [ReSharper](htt
 
 ## Mac
 
-Help us, Mac users! How do you get started with mono development?
+Both [MonoDevelop](http://monodevelop.com/Download) and [NUnit](http://nunit.com/index.php?p=download) are available for OSX from their respective websites.
+**Help us, Mac users! How do you get started with mono development?**
 
 
