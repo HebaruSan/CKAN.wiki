@@ -45,7 +45,7 @@ If your file is released on Github, you need to provide us a little more info:
     {
         "spec_version" : 1,
         "identifier"   : "ExtraTrees",
-        "$kref"        : "#/ckan/:user/:repo",
+        "$kref"        : "#/ckan/github/:user/:repo",
         "name"         : "Extra Trees",
         "abstract"     : "Provides extra trees around the KSP space centre",
         "license"      : "CC-BY-4.0",
