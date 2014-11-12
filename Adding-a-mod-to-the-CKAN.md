@@ -76,7 +76,7 @@ This will produce a `.ckan` file in the same directory. You can leave the `--ver
 
 Having inflated the metadata using the `netkan` tool, you can try installing your mod:
 
-    ckan.exe -c YourModName-v1.2.ckan
+    ckan.exe install -c YourModName-v1.2.ckan
 
 ## Expanding on the default file
 
