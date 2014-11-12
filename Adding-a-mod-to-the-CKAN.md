@@ -30,7 +30,11 @@ then you can be compatible with CKAN with just one copy and paste! Save the foll
         "$kref"        : "#/ckan/kerbalstuff/:ksid"
     }
 
-That's it: CKAN will search for a directory with the same name as `YourModName`, and will copy that to GameData. The `:ksid` should be replaced with your KerbalStuff ID, this is always an integer, and will be in the path to your KerbalStuff page. Your identifier *must* be the same name as the directory you wish to copy to GameData.
+That's it: CKAN will search for a directory with the same name as `YourModName`, and will copy that to GameData. **Your identifier *must* be the same name as the directory you wish to copy to GameData.**
+
+The `:ksid` should be replaced with the KerbalStuff ID of your mod. This is an integer number and you can find it in the URL of your mod's page:
+
+	kerbalstuff.com/mod/<ksid>/YourModName
 
 You don't need to do anything else - CKAN can figure out all the other metadata from the KerbalStuff API, including author and latest version.
 
