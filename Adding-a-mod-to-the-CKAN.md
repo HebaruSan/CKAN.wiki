@@ -1,14 +1,14 @@
-# Introduction
-
 **This guide is a wiki YOU can edit! Please add your own advice and experiences to it.**
 
+# Adding a mod to the CKAN
+
 Adding a mod to the CKAN is simply a matter of writing a small JSON file to describe the mod, its relationship with other mods, and the installation process. If you're releasing on KerbalStuff, or if your mod is packaged in the usual fashion, then the process is even easier!
+
+**You don't need to include the metadata file in your mod:** in fact, we advise you not to include it in your package, and just have one copy on the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository.
 
 If you need a hand, feel free to hop on IRC ([#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan)) or [open a new issue](https://github.com/KSP-CKAN/CKAN-meta/issues/new) on CKAN-meta and we'll be happy to help you!
 
 You can also check out the [forum thread](http://forum.kerbalspaceprogram.com/threads/97434-The-Comprehensive-Kerbal-Archive-Network-Call-for-mod-participation) that contains more information and discussion.
-
-# Adding a mod to the CKAN
 
 ## Before you start
 
@@ -27,16 +27,20 @@ then you can be compatible with CKAN with just one copy and paste! Save the foll
     {
         "spec_version" : 1,
         "identifier"   : "YourModName",
-        "$kref"        : "#/ckan/kerbalstuff/:ksid"
+        "$kref"        : "#/ckan/kerbalstuff/<ksid>"
     }
 
 That's it: CKAN will search for a directory with the same name as `YourModName`, and will copy that to GameData. **Your identifier *must* be the same name as the directory you wish to copy to GameData.**
 
-The `:ksid` should be replaced with the KerbalStuff ID of your mod. This is an integer number and you can find it in the URL of your mod's page:
+You can include this file in your download, if you really want: however, the preferred way is to leave it out of the package, and send us either a pull request or [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) with the file so that we can include it in the index.
+
+The `<ksid>` should be replaced with the KerbalStuff ID of your mod. This is an integer number and you can find it in the URL of your mod's page:
 
 	kerbalstuff.com/mod/<ksid>/YourModName
 
-You don't need to do anything else - CKAN can figure out all the other metadata from the KerbalStuff API, including author and latest version.
+You don't need to do anything else, ever - CKAN can figure out all the other metadata from the KerbalStuff API, including author and latest version.
+
+If your mod has a more complex installation process or needs some dependencies to work, check out the [rest of the guide](#expanding-on-the-default-file).
 
 ## 2 minute guide (for Github)
 
@@ -45,28 +49,28 @@ If your file is released on Github, you need to provide us a little more info:
     {
         "spec_version" : 1,
         "identifier"   : "ExtraTrees",
-        "$kref"        : "#/ckan/github/:user/:repo",
+        "$kref"        : "#/ckan/github/<user>/<repo>",
         "name"         : "Extra Trees",
         "abstract"     : "Provides extra trees around the KSP space centre",
         "license"      : "CC-BY-4.0",
         "ksp_version"  : "0.25"
     }
 
-In this case, `:user` is your GitHub username, and `:repo` is your repository (Eg: `#/ckan/pjf/DogeCoinFlag`).
+In this case, `<user>` is your GitHub username, and `<repo>` is your repository (Eg: `#/ckan/pjf/DogeCoinFlag`).
 
 Remember, you will have to update the `ksp_version` manually, since Github can't provide us with this information.
 
-## ksp-avc support
+## KSP-AVC support
 
-If your distribution contains a valid `.version` file, we can search it for information about which versions of KSP your mod works with, this is done with another special line:
+If your distribution contains a valid `.version` file for [KSP-AVC](http://forum.kerbalspaceprogram.com/threads/79745-0-25-0-KSP-AVC-Add-on-Version-Checker-Plugin-1-1-5-MiniAVC-KSP-AVC-Online), we can search it for information about which versions of KSP your mod works with. This is done with just one special line:
 
     "$vref" : "#/ckan/ksp-avc"
 
-This is particularly useful for Github, which doesn't natively provide KSP version information, and for KerbalStuff, which doesn't allow for a range of KSP versions to be supported. You can (and should) leave out the `ksp_version` field if you do this.
+This is particularly useful for Github (which doesn't natively provide KSP version information) and for KerbalStuff (which doesn't allow for a range of KSP versions to be supported). You should leave out the `ksp_version` field if you do this.
 
 ## Testing your file
 
-In all the examples above, we've written a "NetKAN" file, which queries an external website for information on new releases. This is the preferred way to add a mod to the CKAN, as it means new releases can be detected automatically. In many cases, you never need change these files again; our bots will do all the hard work.
+In all the examples above, we've written a "NetKAN" file, which queries an external website for information on new releases. This is the preferred way to add a mod to the CKAN, as it means new releases can be detected automatically. In many cases, you never need change these files again; our bots will do all the hard work for you.
 
 You can test to see if this works, and see the resulting metadata, by using the `netkan.exe` utility. This is a command-line only program, and you can run it simply by providing your module's name:
 
@@ -78,22 +82,24 @@ Having inflated the metadata using the `netkan` tool, you can try installing you
 
     ckan.exe install -c YourModName-v1.2.ckan
 
+If that worked, great! Your mod is now officially compatible with the CKAN: you should [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) so that we can include your file in our index.
+
 ## Expanding on the default file
 
-If your mod has more complicated installation instructions, or has third-party dependencies, you can add them manually.
+If your mod has more complicated installation instructions, or has third-party dependencies, you can add them manually and the CKAN client will make sure your instructions are followed during installation.
 
 ### Adding dependencies
 
 If you have no dependencies, you can skip this section entirely.
 
-**NOTE**: While you may bundle your dependencies with your mod for regular users, you should always use an explicit `depends` relationship rather than getting the CKAN client to install bundled files. Doing so will not only prevent users from upgrading your dependencies, but will also prevent other mods from using them.
+**NOTE**: While you may bundle your dependencies with your mod for regular users, you should _always_ use an explicit `depends` relationship rather than getting the CKAN client to install bundled files. Doing so will not only prevent users from upgrading your dependencies, but will also prevent other mods from using them.
 
 If your mod depends on another mod, you can easily tell CKAN by adding just a few lines:
 
     {
         "spec_version" : 1,
         "identifier"   : "YourModName",
-        "$kref"        : "#/ckan/kerbalstuff/:ksid",
+        "$kref"        : "#/ckan/kerbalstuff/<ksid>",
 
         "depends": [
             { "name": "ModIdentifier" },
@@ -105,20 +111,24 @@ If your mod depends on another mod, you can easily tell CKAN by adding just a fe
 
 and that's it! When a user tries to install your mod using CKAN, its dependencies will be also be automatically installed. The CKAN won't install a mod unless it can resolve all the dependencies.
 
-Remember to make sure to specify the CKAN's _identifier_ in the "name" field, or CKAN won't be able to resolve the dependency. You can look at the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository to find out what mods are supported and find their identifier.
+Remember to make sure to specify the CKAN's _identifier_ in the "name" field, or CKAN won't be able to resolve the dependency. You can look at the [NetKAN](https://github.com/KSP-CKAN/NetKAN/tree/master/NetKAN) repository to find out what mods are supported and find their identifier.
 
-You can exactly the same with `recommends` and `suggests`. `Recommends` says that modules *should* be installed with your mod, but they're not absolutely required. `Suggests` indicates these modules are great things to install as well, but won't be installed by default.
+**Don't use `depends` unless you really have to**: use them only for things that are _absolutely necessary_ for your mod to function. This means your mod can be installed even if one of the other mods isn't available (which often happens soon after a new KSP release), and gives the user more control over their install.
 
-Where possible, you should use `recommends` or `suggests` rather than `depends`. This means your mod can be installed even if one of the other mods isn't available (which often happens soon after a new KSP release), and gives the user more control over their install.
+### Adding recommendations
+
+You can do exactly the same with `recommends` and `suggests`:
+- `recommends` says that modules *should* be installed with your mod, but they're not absolutely required. These are installed by default unless the user deselects them: use them _sparingly!_
+- `suggests` indicates these modules are great things to install as well, but won't be installed by default. This should be your preferred method to suggest another mod to the user.
 
 ### Adding installation instructions
 
-If your mod has some more elaborate installation instructions, you can simply use an "install stanza" to make sure everything ends up in the right place. The simpliest case is when your mod name is different from the directory you need to install; for example, if you group all your mods into a single directory with your author name:
+If your mod has some more elaborate installation instructions, you can simply use an "install stanza" to make sure everything ends up in the right place. The simplest case is when your mod name is different from the directory you need to install; for example, if you group all your mods into a single directory with your author name:
 
     {
         "spec_version" : 1,
         "identifier"   : "YourModName",
-        "$kref"        : "#/ckan/kerbalstuff/:ksid",
+        "$kref"        : "#/ckan/kerbalstuff/<ksid>",
 
         "install": [
             {
@@ -142,12 +152,16 @@ You can have multiple install sections, if you need to install multiple parts:
             }
         ]
 
-Please *don't* use this to install any mods you've bundled in your archive (like ModuleManager). This *will* cause conflicts. Instead please use an explicit depends instead.
+**Please *don't* use this to install any mods you've bundled in your archive (like ModuleManager). This *will* cause conflicts. Please use an explicit depends instead.**
 
 The paths are resolved as follows:
 
 * The input path is resolved relative to the packaged zip file: please note that "file" can (and usually does) point to folders.
-* The "install_to" path is one of four special strings: `GameData`, `Ships`, `Tutorials`, or `GameRoot`. For typical mods, you want `GameData`.
+* The "install_to" path is one of these four special folders:
+	* `GameData`
+	* `Ships`
+	* `Tutorials`
+	* `GameRoot`
 
 ### More examples
 
@@ -157,11 +171,11 @@ If you are still confused, you might be able to solve your problems by taking a 
 
 If you need it, the complete CKAN metadata spec is available, in both [human readable](https://github.com/KSP-CKAN/CKAN/blob/master/Spec.md) and [machine readable](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema) format. The CKAN provides both a lot of power and flexibility, so check out the spec for more things you can do!
 
-## Adding your mod to the NetKAN
+# Adding your mod to the NetKAN
 
 If you've got everything working, then [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) and include a copy of your file! If you're familiar with git and github, then we love pull-requests even more!
 
-# Requesting support for a mod on the CKAN
+## Requesting support for a mod on the CKAN
 
 While we *love* submissions of new CKAN files, it's also completely fine to [request a mod](https://github.com/KSP-CKAN/NetKAN/issues/new) be added. If you're the author of said mod, please make sure you mention that. If you know the author is on github, it's polite to tag them in the request when you open it.
 
