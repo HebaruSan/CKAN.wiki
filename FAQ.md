@@ -4,13 +4,6 @@ This page is a wiki; please **be bold** and add new sections or
 correct existing ones as you see fit. Don't be afraid about screwing
 up, it's *easy* to revert mistakes.
 
-## What is the CKAN
-
-The CKAN is the Comprehensive Kerbal Archive Network. It's a collection
-of metadata on which mods are available, which versions of Kerbal Space
-Program they work with, where to find them, which mods they depend upon
-and conflict with, and how to install them.
-
 ## Can't I just go to the forums/Curse/KerbalStuff for that?
 
 If you're a human, yes. However the CKAN makes it possible to install,
