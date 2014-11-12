@@ -2,8 +2,8 @@
 
 ### About CKAN
 - [[About]]
-- [[FAQ]]
 - [[Code of conduct]]
+- [[FAQ]]
 
 ### Using CKAN
 - [[User guide]]
