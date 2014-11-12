@@ -1,45 +1,38 @@
 # Getting Started
 
-The CKAN is coded using C#/Mono 4.0. Free tools exist for all major platforms:
+If you want to help us by contributing code, great! The CKAN is coded using C#, targeting Mono 4.0. Free tools exist for all the major platforms:
 
-## Ubuntu
+## Ubuntu / Linux
 
-Essential: 
-
-* `apt-get install mono-xbuild`
-
-Nice to have:
-
-* `apt-get install monodevelop`
+You will absolutely need to install the package `mono-xbuild` to be able to build CKAN.
+If you are looking for a nice IDE, you can try installing `monodevelop`.
 
 If you'd like a more recent version of MonoDevelop than what's packaged with Ubuntu:
 
-* `sudo apt-add-repository ermshiperete/monodevelop-beta`
-* `sudo apt-get install monodevelop-5`
+	sudo apt-add-repository ermshiperete/monodevelop-beta
+	sudo apt-get install monodevelop-5
 
-This will place monodevelop betas into `/opt/monodevelop`.
+This will install monodevelop betas into `/opt/monodevelop`.
 
-To create a command-line alias for the new monodevelop:
+You can create a command-line alias for the new monodevelop:
 
-* `echo "alias monodevelop='/opt/monodevelop/bin/monodevelop-launcher.sh" >> ~/.bashrc`
+	echo "alias monodevelop='/opt/monodevelop/bin/monodevelop-launcher.sh" >> ~/.bashrc
 
-(Alias will only be available in new shells).
+You will have to re-open your shell for the alias to take effect.
+
+## Windows
+
+First, you will need an IDE. Some common (and free) choices are:
+  * [Visual Studio Express](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop)
+  * [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Download/)
+  * [MonoDevelop / Xamarin Studio](http://monodevelop.com/Download)
+
+It's also _essential_ that you install [NUnit](http://nunit.com/index.php?p=download) to be able to run the test suits.
+
+If you happen to have access to a license for Visual Studio Pro, [ReSharper](https://www.jetbrains.com/resharper/) is very nice to have (a free license can be requested for open source projects).
 
 ## Mac
 
 Help us, Mac users! How do you get started with mono development?
 
-## Windows
 
-Essential:
-
-* IDE (pick one)
-  * [Visual Studio Express](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop)
-  * [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Download/)
-  * [MonoDevelop / Xamarin Studio](http://monodevelop.com/Download)
-* [NUnit](http://nunit.com/index.php?p=download)
-
-Nice to have:
-
-* Visual Studio Pro
-  * [ReSharper](https://www.jetbrains.com/resharper/) (free license can be requested for open source projects)
