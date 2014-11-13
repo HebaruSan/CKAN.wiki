@@ -12,6 +12,10 @@ Because CKAN knows which version of KSP you're running and the dependencies of t
 
 In the experimental builds, CKAN can also notify you when an update is available for your mods and install it automatically: if you have ever managed manually your collection of mods, you'll know how valuable this feature is!
 
+## How do I get to the command prompt?
+
+On Windows, you hit the Windows key, and then type "cmd" and hit enter.
+
 ## Will you support Curse for indexing mods?
 
 We would *love* to be able to detect and index new releases from Curse, but Curse does not provide an API that we can access to do so.
