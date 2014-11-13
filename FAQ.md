@@ -4,15 +4,15 @@ This page is a wiki; please **be bold** and add new sections or
 correct existing ones as you see fit. Don't be afraid about screwing
 up, it's *easy* to revert mistakes.
 
-## Can't I just go to the forums/Curse/KerbalStuff to download mods?
+## Why do I need the CKAN? Can't I just go to the forums/Curse/KerbalStuff to download mods?
 
 If you're a human, yes. However, the CKAN can also install, manage, and upgrade your mods automatically with just a few clicks. Installing a mod, or collection of mods, becomes as easy as ticking some boxes on the client and hitting "install".
 
-CKAN can also notify you when an update is available for your mods and install it automatically: if you have ever managed manually your collection of mods, you'll know how valuable this feature is!
+Because CKAN knows which version of KSP you're running and the dependencies of the mods you are installing, it can help you in choosing only mods that are supported for your version, leading to safer, more stable installs.
 
-Beause CKAN knows which version of KSP you're running and the dependencies of the mods you are installing, it can help you in choosing only mods that are supported for your version, leading to safer, more stable installs.
+In the experimental builds, CKAN can also notify you when an update is available for your mods and install it automatically: if you have ever managed manually your collection of mods, you'll know how valuable this feature is!
 
-## Will you support Curse?
+## Will you support Curse for indexing mods?
 
 We would *love* to be able to detect and index new releases from Curse, but Curse does not provide an API that we can access to do so.
 
@@ -29,7 +29,3 @@ For mods that are distributed through a site that gives us API access, this can 
 The NetKAN refers to our army of bots: they tirelessly watch out for new releases and keep the index up to date, so that you will be notified of eventual updates the next time you update your client's list.
 
 These bots download the mod, extract any embedded metadata they find, and combine it with the release information to produce new entries in the CKAN index.
-
-## What is the BootKAN?
-
-The BootKAN is a set of files that the NetKAN bots use by default if they can't find any embedded metadata in the downloaded mod. This was originally used as a boot-strapping mechanism to get the CKAN started, but is now a recommended way of indexing mods *without* needing to make a new release.
