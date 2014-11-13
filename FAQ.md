@@ -14,7 +14,7 @@ In the experimental builds, CKAN can also notify you when an update is available
 
 ## How do I get to the command prompt?
 
-On Windows, you hit the Windows key, and then type "cmd" and hit enter.
+On Windows, you hit the Windows key, and then type `cmd` and hit enter.
 
 ## Will you support Curse for indexing mods?
 
