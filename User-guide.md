@@ -22,6 +22,8 @@ While the GUI is certainly the easiest option, advanced users might feel more co
 
 ### Using the GUI
 
+**NOTE**: The GUI is disabled for stable releases. If you want to use the GUI, you will have to install an experimental release.
+
 To open the GUI, just run the executable you have downloaded with no arguments to bring up the window. From here you can:
 - see all the available packages;
 - click on a package to see its description: author, version, license, relationship with other packages, and more;
