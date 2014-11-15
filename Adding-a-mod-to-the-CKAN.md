@@ -60,6 +60,10 @@ In this case, `<user>` is your GitHub username, and `<repo>` is your repository 
 
 Remember, you will have to update the `ksp_version` manually, since Github can't provide us with this information.
 
+## Github and KerbalStuff
+
+If your file is released on both Github and KerbalStuff, it is preferred that you use the KerbalStuff reference over the Github reference. The netkan automated parser has an easier time processing information out of the KerbalStuff API.
+
 ## KSP-AVC support
 
 If your distribution contains a valid `.version` file for [KSP-AVC](http://forum.kerbalspaceprogram.com/threads/79745-0-25-0-KSP-AVC-Add-on-Version-Checker-Plugin-1-1-5-MiniAVC-KSP-AVC-Online), we can search it for information about which versions of KSP your mod works with. This is done with just one special line:
