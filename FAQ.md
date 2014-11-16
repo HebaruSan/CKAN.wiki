@@ -14,7 +14,12 @@ In the experimental builds, CKAN can also notify you when an update is available
 
 ## How do I get to the command prompt?
 
-On Windows, you hit the Windows key, and then type `cmd` and hit enter.
+From [this](https://www.reddit.com/r/KerbalSpaceProgram/comments/2m9hyl/the_comprehensive_kerbal_archive_network_ckan_mod/cm2qmg4) awesome reddit comment:
+
+1. In the folder where the .exe lives go up one folder.
+1. Hold shift and right-click the folder you just left.
+1. Select "open command window here"
+1. Type "ckan.exe help" (no quotes) in the black window and hit enter.
 
 ## Will you support Curse for indexing mods?
 
