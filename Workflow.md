@@ -43,17 +43,19 @@ To git@github.com:techman83/CKAN.git
 
 ## Linux, command-line
 
-From the repository root, `cd CKAN` into the directory containing `CKAN.sln`.
-```bash
-$ cd CKAN
-$ xbuild
-XBuild Engine Version 2.10.8.1
-...
-	 10 Warning(s)
-	 0 Error(s)
+Simply use `bin/build` from the top project directory:
 
-Time Elapsed 00:00:07.529526
 ```
+$ bin/build
+XBuild Engine Version 12.0
+Mono, Version 3.2.8.0
+Copyright (C) 2005-2013 Various Mono authors
+
+Build started 16/11/2014 5:21:20 PM.
+...
+```
+
+This will give you a `netkan.exe` and `ckan.exe` file in our current working directory.
 
 # Testing
 
@@ -63,7 +65,7 @@ Use `NUnit` to test the compiled code. This is an important step to perform befo
 
 `NUnit` is accessible via `nunit-console`. In the same directory as `CKAN.sln`, run
 ```bash
-$  nunit-console ./Tests/bin/Debug/Tests.dll 
+$  nunit-console ./build/Tests/bin/Debug/Tests.dll 
 NUnit-Console version 2.6.0.0
 ...
 Tests run: 78, Errors: 0, Failures: 0, Inconclusive: 4, Time: 3.714873 seconds
