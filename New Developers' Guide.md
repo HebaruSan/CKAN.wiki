@@ -119,9 +119,11 @@ The GUI client is sadly much more complicated than the command-line one, mostly 
 
 ## Setting up your development environment
 
+See also the wiki on [Build Environment](https://github.com/KSP-CKAN/CKAN/wiki/Build-Environment).
+
 ### Linux- based operating systems
 
-You will need at least [MonoDevelop](http://monodevelop.com/) and [Mono](http://www.mono-project.com/) to be able to open and build the CKAN.sln file. You can use `xbuild` that comes with Mono for command-line builds. MonoDevelop aims to be a full C#- capable IDE similarly to Visual Studio as comes with an editor, compiler and debugger.
+You will need at least [MonoDevelop](http://monodevelop.com/) and [Mono](http://www.mono-project.com/) to be able to open and build the CKAN.sln file. You can use `xbuild` that comes with Mono for command-line builds. To use it, run `xbuild` in the directory containing `CKAN.sln`. MonoDevelop aims to be a full C#- capable IDE similarly to Visual Studio as comes with an editor, compiler and debugger.
 
 ### Windows
 
