@@ -11,7 +11,7 @@ Then add CKAN as a remote upstream (using HTTPS to prevent accidental pushes):
 master u=!CKAN> git remote add upstream https://github.com/KSP-CKAN/CKAN.git
 ```
 
-To keep your master up to date is pretty straight foward:
+To keep your master up to date is pretty straight forward:
 ```bash
 master u=!CKAN> git fetch upstream
 master u=!CKAN> git merge upstream/master
@@ -39,3 +39,33 @@ To git@github.com:techman83/CKAN.git
    baad2a2..1dacc06  999_fix_thing -> 999_fix_thing
 ```
 
+# Compiling
+
+## Linux, command-line
+
+From the repository root, `cd CKAN` into the directory containing `CKAN.sln`.
+```bash
+$ cd CKAN
+$ xbuild
+XBuild Engine Version 2.10.8.1
+...
+	 10 Warning(s)
+	 0 Error(s)
+
+Time Elapsed 00:00:07.529526
+```
+
+# Testing
+
+Use `NUnit` to test the compiled code. This is an important step to perform before pushing code to the main repository or submitting a pull request.
+
+## Linux, command-line
+
+`NUnit` is accessible via `nunit-console`. In the same directory as `CKAN.sln`, run
+```bash
+$  nunit-console ./Tests/bin/Debug/Tests.dll 
+NUnit-Console version 2.6.0.0
+...
+Tests run: 78, Errors: 0, Failures: 0, Inconclusive: 4, Time: 3.714873 seconds
+  Not run: 0, Invalid: 0, Ignored: 0, Skipped: 0
+```
