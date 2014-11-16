@@ -16,4 +16,5 @@
 - [[Workflow]]
 - [[Logging and user interaction]]
 - [[Releasing a new CKAN client]]
-- [[Checkpoint]]
+- [[Checkpoint]], our IRC bot
+- [[NetKAN merge checklist]]
