@@ -18,8 +18,7 @@ There are two ways to use the client:
 - using the GUI;
 - using the command line;
 
-While the GUI is certainly the easiest option, advanced users might feel more comfortable using the command line. **The stable releases do not support the GUI** so far,so you may have to go with command line. If you really want a GUI, you can use experimental releases. 
-
+While the GUI is certainly the easiest option, advanced users might feel more comfortable using the command line. **The stable releases do not support the GUI** so far, so you'll have to use the experimental releases if you really want a GUI.
 ### Using the GUI
 
 
