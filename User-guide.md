@@ -10,6 +10,8 @@ Installing the client is very easy: just head to the our [releases](https://gith
 
 You don't have to worry about platforms: CKAN is built using Mono, so it will work the same on Windows, Mac or Linux. Even though it's a .exe file, it will still work, thanks to Mono!
 
+Note: Mono, like .Net, runs on a VM platform similar to (and inspired by) JVM. Mono executables will run on any platform that has Mono installed, just as Java executables can be run on any platform that a JVM is present. To illustrate this, running `ckan.exe` may be performed with `mono ckan.exe`, but it is not required by most systems.
+
 Just place the executable in any folder you like: the client can manage all your KSP installations from anywhere on your disk, so you don't have to worry about its location.
 
 ## Using the client
@@ -18,7 +20,8 @@ There are two ways to use the client:
 - using the GUI;
 - using the command line;
 
-While the GUI is certainly the easiest option, advanced users might feel more comfortable using the command line. **The stable releases do not support the GUI** so far, so you'll have to use the experimental releases if you really want one. 
+While the GUI is certainly the easiest option, advanced users might feel more comfortable using the command line. **The stable releases do not support the GUI** so far, so you'll have to use the experimental releases if you really want one.
+
 ### Using the GUI
 
 
