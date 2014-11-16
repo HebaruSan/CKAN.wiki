@@ -8,7 +8,7 @@ The CKAN client is heavily inspired by the many package management utilities ava
 
 Installing the client is very easy: just head to the our [releases](https://github.com/KSP-CKAN/CKAN/releases) and download the latest version of ckan.exe.
 
-You don't have to worry about platforms: CKAN is built using Mono, so it will work the same on Windows, Mac or Linux.
+You don't have to worry about platforms: CKAN is built using Mono, so it will work the same on Windows, Mac or Linux. Even though it's a .exe file, it will still work, thanks to Mono!
 
 Just place the executable in any folder you like: the client can manage all your KSP installations from anywhere on your disk, so you don't have to worry about its location.
 
@@ -18,11 +18,10 @@ There are two ways to use the client:
 - using the GUI;
 - using the command line;
 
-While the GUI is certainly the easiest option, advanced users might feel more comfortable using the command line.
+While the GUI is certainly the easiest option, advanced users might feel more comfortable using the command line. **The stable releases do not support the GUI** so far,so you may have to go with command line. If you really want a GUI, you can use experimental releases. 
 
 ### Using the GUI
 
-**The GUI is disabled for stable releases**: if you want to use the GUI, you will have to install an experimental release.
 
 To open the GUI, just run the executable you have downloaded with no arguments to bring up the window. From here you can:
 - see all the available packages;
