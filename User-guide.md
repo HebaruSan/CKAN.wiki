@@ -43,19 +43,19 @@ Advanced users might like the command line more. If you have already used packag
 
 To run any command, just type
 
-	ckan <command>
+	ckan.exe <command>
 
 on your terminal. Note that ckan, like many other package managers, does not run in an interactive session: each command is a self-contained operation.
 
 Here are the commands you will need the most:
-- `ckan update`: refreshes the master list from the CKAN-meta repository, allowing you to find new mods and updates for the packages you have installed.
-- `ckan scan`: scans your GameData folder to find mods that you have installed or removed manually.
-- `ckan available`: lists all the mods available for installation via CKAN.
-- `ckan show <identifier>`: shows information about a mod, such as author, version, and dependencies.
-- `ckan install <identifier>`: installs a package and all its dependencies.
+- `ckan.exe update`: refreshes the master list from the CKAN-meta repository, allowing you to find new mods and updates for the packages you have installed.
+- `ckan.exe scan`: scans your GameData folder to find mods that you have installed or removed manually.
+- `ckan.exe available`: lists all the mods available for installation via CKAN.
+- `ckan.exe show <identifier>`: shows information about a mod, such as author, version, and dependencies.
+- `ckan.exe install <identifier>`: installs a package and all its dependencies.
 
 To see the full list of available commands, just run
 
-	ckan help
+	ckan.exe help
 
 If you have any trouble, remember that we are happy to help you on the [IRC channel](http://webchat.esper.net/?channels=ckan)!
