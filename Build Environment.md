@@ -5,7 +5,7 @@ If you want to help us by contributing code, great! The CKAN is coded using C#, 
 ## Ubuntu / Linux
 
 You will absolutely need to install the package `mono-xbuild` to be able to build CKAN.
-If you are looking for a nice IDE, you can try installing `monodevelop`.
+If you are looking for a nice IDE, you can try installing `monodevelop`. If you aren't using the IDE, you will probably need to separately install the NUnit interface package `nunit-console`.
 
 If you'd like a more recent version of MonoDevelop than what's packaged with Ubuntu:
 
