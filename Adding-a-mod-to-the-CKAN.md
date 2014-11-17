@@ -86,6 +86,10 @@ Having inflated the metadata using the `netkan` tool, you can try installing you
 
     ckan.exe install -c YourModName-v1.2.ckan
 
+And you can then view the files installed:
+
+    ckan.exe show YourModName
+
 If that worked, great! Your mod is now officially compatible with the CKAN: you should [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) so that we can include your file in our index.
 
 ## Expanding on the default file
