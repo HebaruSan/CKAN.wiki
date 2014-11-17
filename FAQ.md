@@ -39,6 +39,6 @@ The NetKAN refers to our army of bots: they tirelessly watch out for new release
 
 These bots download the mod, extract any embedded metadata they find, and combine it with the release information to produce new entries in the CKAN index.
 
-## I get a `System.InvalidCastException: Cannot cast from source type to destination type` on Linux
+## I get a System.InvalidCastException on Linux. Help!
 
 Alas, you may have hit [this bug](https://bugzilla.novell.com/show_bug.cgi?id=648403). You'll have to use the command-line for now, or update your version of Mono.
