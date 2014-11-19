@@ -42,3 +42,9 @@ These bots download the mod, extract any embedded metadata they find, and combin
 ## I get a System.InvalidCastException on Linux. Help!
 
 Alas, you may have hit [this bug](https://bugzilla.novell.com/show_bug.cgi?id=648403). You'll have to use the command-line for now, or update your version of Mono.
+
+## I get a CodePage 437 not supported error
+
+Apparently mono installations don't come with as much locale support as we expect! If you're on a Ubuntu/Mint/Debian machine, try:
+
+`sudo apt-get install libmono-i18n-west2.0-cil libmono-i18n-west4.0-cil`
