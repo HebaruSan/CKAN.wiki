@@ -52,3 +52,12 @@ Apparently mono installations don't come with as much locale support as we expec
 ## GUI won't work on OSX, I get a big scary message!
 
 Most likely, you're experiencing an issue with the latest version of Mono. A workaround is available [here](http://forums.xamarin.com/discussion/27011/fix-for-gdipcreatefromcontext-macosx-and-other-macios-gdi-issues).  
+
+## What's the difference between a .ckan and a .netkan file?
+
+Unless you're writing metadata, you don't have to care. If you *are* writing metadata, then the difference is:
+
+- `.netkan` file - Something which contains a `$kref` field, and hence is not a *valid* CKAN document, but which can be transformed into one with the addition of external metadata.
+- `.ckan` file - A fully rendered document describing a specific version of a mod, which no references to external metadata required.
+
+The `netkan.exe` program can "inflate" a `.netkan` file into a `.ckan` one by looking up external metadata. The advantage of us having `.netkan` files is that we can inflate them automatically when new releases come out, meaning you need only write them once, and we'll index new versions forever.
