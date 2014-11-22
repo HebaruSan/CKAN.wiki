@@ -48,3 +48,7 @@ Alas, you may have hit [this bug](https://bugzilla.novell.com/show_bug.cgi?id=64
 Apparently mono installations don't come with as much locale support as we expect! If you're on a Ubuntu/Mint/Debian machine, try:
 
 `sudo apt-get install libmono-i18n-west2.0-cil libmono-i18n-west4.0-cil`
+
+## GUI won't work on OSX, I get a big scary message!
+
+Most likely, you're experiencing an issue with the latest version of Mono. A workaround is available [here](http://forums.xamarin.com/discussion/27011/fix-for-gdipcreatefromcontext-macosx-and-other-macios-gdi-issues).  
