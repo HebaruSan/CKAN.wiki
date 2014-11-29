@@ -51,7 +51,7 @@ Apparently mono installations don't come with as much locale support as we expec
 
 ## GUI won't work on OSX, I get a big scary message!
 
-Most likely, you're experiencing an issue with the latest version of Mono. A workaround is available [here](http://forums.xamarin.com/discussion/27011/fix-for-gdipcreatefromcontext-macosx-and-other-macios-gdi-issues).  
+If this mentions an `InvalidCastException`, you're likely experiencing an issue with the latest version of Mono. A workaround is available [here](http://forums.xamarin.com/discussion/27011/fix-for-gdipcreatefromcontext-macosx-and-other-macios-gdi-issues).  
 
 ## What's the difference between a .ckan and a .netkan file?
 
