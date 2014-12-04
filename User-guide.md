@@ -61,4 +61,11 @@ To see the full list of available commands, just run
 
 	ckan.exe help
 
+## Known errors
+* On attempting to start the program an error message is recived which contains 'System.IO.FileNotFoundException: Could not load file or assembly 'System.Windows.Forms,'
+
+    This can be caused by mono being installed without the full set of libraries. A solution for Debian distros is to install the mono-complete package by use of the command 
+    - sudo apt-get install mono-complete
+
+
 If you have any trouble, remember that we are happy to help you on the [IRC channel](http://webchat.esper.net/?channels=ckan)!
