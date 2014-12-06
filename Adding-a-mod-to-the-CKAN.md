@@ -27,10 +27,13 @@ then you can be compatible with CKAN with just one copy and paste! Save the foll
     {
         "spec_version" : 1,
         "identifier"   : "YourModName",
-        "$kref"        : "#/ckan/kerbalstuff/<ksid>"
+        "$kref"        : "#/ckan/kerbalstuff/<ksid>",
+        "x_netkan_license_ok": true
     }
 
-That's it: CKAN will search for a directory with the same name as `YourModName`, and will copy that to GameData. **Your identifier *must* be the same name as the directory you wish to copy to GameData.**
+That's it: now you only need to let us have this file. The preferred method of contribution is to open a pull request to the NetKAN repository, but feel free to open a new issue if you need help with this!
+
+CKAN will search for a directory with the same name as `YourModName`, and will copy that to GameData. **Your identifier *must* be the same name as the directory you wish to copy to GameData.**
 
 You can include this file in your download, if you really want: however, the preferred way is to leave it out of the package, and send us either a pull request or [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) with the file so that we can include it in the index.
 
