@@ -23,6 +23,7 @@ You will need to install the latest Mono release in order to use the ckan client
 ### Okay, how do I get to the command prompt?
 
 On Windows, follow the instructions from [this awesome reddit comment](https://www.reddit.com/r/KerbalSpaceProgram/comments/2m9hyl/the_comprehensive_kerbal_archive_network_ckan_mod/cm2qmg4):
+
 1. In the folder where the .exe lives go up one folder.
 1. Hold shift and right-click the folder you just left.
 1. Select "open command window here"
