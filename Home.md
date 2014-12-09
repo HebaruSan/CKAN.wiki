@@ -11,7 +11,7 @@ Additionally, using this metadata it's possible to write safe and robust mod man
 ### Using CKAN
 
 - If you are a player interested in using CKAN to manage your mods, take a look at the [[User guide]];
-- If you are a modder and you want your mod to be installable via CKAN, take a look at our guide about [[adding a mod to CKAN|Adding a mod to the CKAN]]
+- If you want to add a mod to the CKAN, take a look at our guide about [[adding a mod to CKAN|Adding a mod to the CKAN]]
 
 ### Getting help
 
