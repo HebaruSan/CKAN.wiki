@@ -1,12 +1,12 @@
-**This guide is a wiki YOU can edit! Please add your own advice and experiences to it.**
+This page is a wiki; please feel free to contribute, and **be bold** with your edits!
 
 # Adding a mod to the CKAN
 
-Adding a mod to the CKAN is simply a matter of writing a small JSON file to describe the mod, its relationship with other mods, and the installation process. If you're releasing on KerbalStuff, or if your mod is packaged in the usual fashion, then the process is even easier!
+Adding a mod to the CKAN is simply a matter of writing a small [JSON](http://en.wikipedia.org/wiki/JSON) file to describe the mod, its relationship with other mods, and the installation process. If you're releasing on KerbalStuff, or if your mod is packaged in the usual fashion, then the process is even easier!
 
-**You don't need to include the metadata file in your mod:** in fact, we advise you not to include it in your package, and just have one copy on the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository.
+**NOTE: You don't need to include the metadata file in your mod:** in fact, we advise you *not* to include it in your package: you should instead submit it to the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository. We are happy to receive pull requests!
 
-If you need a hand, feel free to hop on IRC ([#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan)) or [open a new issue](https://github.com/KSP-CKAN/CKAN-meta/issues/new) on CKAN-meta and we'll be happy to help you!
+If you need a hand to write or submit your file, feel free to hop on IRC ([#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan)) or [open a new issue](https://github.com/KSP-CKAN/CKAN-meta/issues/new) on CKAN-meta and we'll be happy to help you!
 
 You can also check out the [forum thread](http://forum.kerbalspaceprogram.com/threads/97434-The-Comprehensive-Kerbal-Archive-Network-Call-for-mod-participation) that contains more information and discussion.
 
@@ -14,15 +14,17 @@ You can also check out the [forum thread](http://forum.kerbalspaceprogram.com/th
 
 It's recommended that you go to the [CKAN release page](https://github.com/KSP-CKAN/CKAN/releases) and download the latest `ckan.exe` and `netkan.exe` utilities. These require *only* a Mono/.NET 4.0 environment to run, and hence are compatible with Windows, Linux, and Mac!
 
+You will need both of them if you want to verify your file.
+
 ## 30 seconds guide (for KerbalStuff)
 
 If your mod satisfies these three requirements:
 
-1. It's hosted on KerbalStuff;
-2. It's installed by copying over its folder to GameData;
-3. It doesn't have any dependencies;
+1. it's hosted on KerbalStuff;
+2. it's installed by copying over its folder to GameData;
+3. it doesn't have any dependencies;
 
-then you can be compatible with CKAN with just one copy and paste! Save the following into a file called `YourModName.netkan`:
+then we just need two small pieces of information and you are good to go! Save the following into a file called `YourModName.netkan`:
 
     {
         "spec_version" : 1,
@@ -31,30 +33,30 @@ then you can be compatible with CKAN with just one copy and paste! Save the foll
         "x_netkan_license_ok": true
     }
 
+and fill in the name of your mod and the number of your mod in the KerbalStuff index. Be aware that the identifier should contain only alphanumeric characters, and will identify your mod uniquely.
+
 That's it: now you only need to let us have this file. The preferred method of contribution is to open a pull request to the NetKAN repository, but feel free to open a new issue if you need help with this!
-
-CKAN will search for a directory with the same name as `YourModName`, and will copy that to GameData. **Your identifier *must* be the same name as the directory you wish to copy to GameData.**
-
-You can include this file in your download, if you really want: however, the preferred way is to leave it out of the package, and send us either a pull request or [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) with the file so that we can include it in the index.
 
 The `<ksid>` should be replaced with the KerbalStuff ID of your mod. This is an integer number and you can find it in the URL of your mod's page:
 
 	kerbalstuff.com/mod/<ksid>/YourModName
 
-You don't need to do anything else, ever - CKAN can figure out all the other metadata from the KerbalStuff API, including author and latest version.
+You don't need to do anything else, *ever* - CKAN can figure out all the other metadata from the KerbalStuff API, including author and latest version.
+
+Once this file is added to the index, CKAN will search for a directory with the same name as `YourModName`, and will copy that to GameData. **Your identifier *must* be the same name as the directory you wish to copy to GameData**: if this is not the case, we are also going to need some [installation instructions](https://github.com/KSP-CKAN/CKAN/wiki/Adding-a-mod-to-the-CKAN#expanding-on-the-default-file) to know what ckan should install.
 
 If your mod has a more complex installation process or needs some dependencies to work, check out the [rest of the guide](#expanding-on-the-default-file).
 
 ## 2 minute guide (for Github)
 
-If your file is released on Github, you need to provide us a little more info:
+If your mod is released through Github, you need to provide us a little more info:
 
     {
         "spec_version" : 1,
-        "identifier"   : "ExtraTrees",
+        "identifier"   : "YourModIdentifier",
         "$kref"        : "#/ckan/github/<user>/<repo>",
-        "name"         : "Extra Trees",
-        "abstract"     : "Provides extra trees around the KSP space centre",
+        "name"         : "User-friendly name for your mod",
+        "abstract"     : "A short description of what your mod does",
         "license"      : "CC-BY-4.0",
         "ksp_version"  : "0.25"
     }
@@ -66,6 +68,33 @@ Remember, you will have to update the `ksp_version` manually, since Github can't
 ## Github and KerbalStuff
 
 If your file is released on both Github and KerbalStuff, it is preferred that you use the KerbalStuff reference over the Github reference. The netkan automated parser has an easier time processing information out of the KerbalStuff API.
+
+## 5 Minutes guide (for other hosting solutions)
+
+If your mod uses an hosting solution other than KerbalStuff or Github, it might still be possible to include it in the CKAN as long as the hosting allows automated downloads and you are willing to fill in a little bit of information:
+
+    {
+    	"spec_version": 1,
+      	"identifier"  : "YourModIdentifier",
+      	"name"        : "User-friendly name for your mod",
+        "author"	  : [ "author1", "author2", "author3" ],
+      	"version"	  : "1.2.3",
+      	"abstract"	  : "A short description of what your mod does",
+		"ksp_version" : "0.25",
+      	"license"	  : "GPL-3.0",
+        
+      	"download": "http://www.direct-link.to/your-zip-file.zip"
+    }
+
+Please make sure that automated downloads are possible *and* allowed by your hosting solution.
+
+These files should be submitted directly to the CKAN-meta repository: our bots will not be able to pick up new releases automatically for these mods.
+
+## Licensing
+
+The ckan bots need to run some checks on your file before they can accept it as valid. Unfortunately, this comes with an unpleasant restriction: your file will only be accepted if the license matches one defined in the [CKAN schema](https://github.com/pjf/CKAN/blob/master/CKAN.schema).
+
+Please choose a license from that list to ensure that the bots can recognize it.
 
 ## KSP-AVC support
 
