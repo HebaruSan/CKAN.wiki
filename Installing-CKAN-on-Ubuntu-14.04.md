@@ -13,7 +13,7 @@ cd mono-3.10.0/
 ./configure --prefix=/usr/local
 make
 sudo make install
-mono --version
+/usr/local/bin/mono --version
 # should be 3.10 now
 ```
 
