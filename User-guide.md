@@ -6,6 +6,8 @@ The CKAN client is heavily inspired by the many package management utilities ava
 
 ## Installing the client
 
+**NOTE: If you're upgrading from a previous CKAN version you only have to replace your ckan.exe with the new one.**
+
 Installing the client is very easy: just head to the our [releases](https://github.com/KSP-CKAN/CKAN/releases) and download the latest version of ckan.exe.
 
 You don't have to worry about platforms: CKAN is built using Mono, so it will work the same on Windows, Mac or Linux. Even though it's a .exe file, it will still work, thanks to Mono!
