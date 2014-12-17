@@ -22,3 +22,4 @@
 ### Guides
 - [[User guide]]
 - [[Installing CKAN on Ubuntu 14.04]]
+- [[Installing CKAN on OSX]]
