@@ -1,0 +1,28 @@
+1. Fetch and build Mono 3.10 (Ubuntu's mono is very outdated as of 17/12/2014)
+```
+# install required packages first
+sudo apt-get -y install build-essential
+
+# extract Mono source
+wget http://download.mono-project.com/sources/mono/mono-3.10.0.tar.bz2
+tar -xvf mono-3.10.0.tar.bz2
+rm mono-3.10.0.tar.bz2
+cd mono-3.10.0/
+
+# compile and install Mono
+./configure --prefix=/usr/local
+make
+sudo make install
+mono --version
+# should be 3.10 now
+```
+
+2. Import certificates
+```
+mozroots --import --ask-remove
+```
+
+3. Run ckan
+```
+/usr/local/bin/mono ckan.exe
+```
