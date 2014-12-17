@@ -18,3 +18,7 @@
 - [[Releasing a new CKAN client]]
 - [[Checkpoint]], our IRC bot
 - [[NetKAN merge checklist]]
+
+### Guides
+- [[User guide]]
+- [[Installing CKAN on Ubuntu 14.04]]
