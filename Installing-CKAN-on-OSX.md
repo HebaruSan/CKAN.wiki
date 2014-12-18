@@ -6,3 +6,5 @@
 ```
 mono ckan.exe
 ```
+
+After ensuring that ckan.exe runs correctly you should check out the [CKAN OSX automator apps](https://github.com/KSP-CKAN/CKAN/issues/606).
