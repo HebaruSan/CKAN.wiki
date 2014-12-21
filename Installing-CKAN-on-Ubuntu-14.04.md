@@ -1,4 +1,4 @@
-* Fetch and build Mono 3.10 (Ubuntu's mono is very outdated as of 17/12/2014). As an alternative, if you wish to apt-get to keep Mono updated to the current stable version, follow [these instructions from the Mono project instead](http://www.mono-project.com/docs/getting-started/install/linux/).
+* Fetch and build Mono 3.10 (Ubuntu's mono is very outdated as of 17/12/2014). As an alternative, if you wish to use Ubuntu's package manager to keep Mono updated to the current stable version, follow [these instructions from the Mono project instead](http://www.mono-project.com/docs/getting-started/install/linux/).
 ```
 # install required packages first
 sudo apt-get -y install build-essential
