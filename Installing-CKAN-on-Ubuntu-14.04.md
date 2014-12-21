@@ -26,3 +26,5 @@ mozroots --import --ask-remove
 ```
 /usr/local/bin/mono ckan.exe
 ```
+
+* As an alternative, if you wish to keep Mono updated indefinitely and not bypass the packaging system, follow [these instructions from the Mono project](http://www.mono-project.com/docs/getting-started/install/linux/).
