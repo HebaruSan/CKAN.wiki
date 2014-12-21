@@ -1,4 +1,4 @@
-* Fetch and build Mono 3.10 (Ubuntu's mono is very outdated as of 17/12/2014)
+* Fetch and build Mono 3.10 (Ubuntu's mono is very outdated as of 17/12/2014) As an alternative, if you wish to keep Mono updated indefinitely and not bypass the packaging system, follow [these instructions from the Mono project instead](http://www.mono-project.com/docs/getting-started/install/linux/).
 ```
 # install required packages first
 sudo apt-get -y install build-essential
@@ -26,5 +26,3 @@ mozroots --import --ask-remove
 ```
 /usr/local/bin/mono ckan.exe
 ```
-
-* As an alternative, if you wish to keep Mono updated indefinitely and not bypass the packaging system, follow [these instructions from the Mono project](http://www.mono-project.com/docs/getting-started/install/linux/).
