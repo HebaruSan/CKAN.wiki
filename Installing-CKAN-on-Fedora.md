@@ -42,3 +42,18 @@ To remedy that run ckan with forced neutral locale (which is good old Kerbal tra
 LANG=C mono ckan.exe
 ```
 Since ckan is not localized such trick has no downsides.
+## Certificates issue
+CKAN may fail to download anything because it uses encrypted connection HTTPS but cannot find some cryptographic doohickeys. The error message is
+```
+Unhandled Exception:
+System.Net.WebException: Error: SendFailure (Error writing headers) ---> System.Net.WebException: Error writing headers ---> System.IO.IOException: The authentication or decryption has failed.
+<snip>
+```
+or
+```
+Oh no! Our download failed with a certificate error!
+```
+use the following command (*not* as root) to fix that:
+```
+mozroots --import --ask-remove
+```
