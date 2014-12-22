@@ -8,7 +8,7 @@ Adding a mod to the CKAN is simply a matter of writing a small [JSON](http://en.
 
 If you need a hand to write or submit your file, feel free to hop on IRC ([#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan)) or [open a new issue](https://github.com/KSP-CKAN/CKAN-meta/issues/new) on CKAN-meta and we'll be happy to help you!
 
-You can also check out the [forum thread](http://forum.kerbalspaceprogram.com/threads/97434-The-Comprehensive-Kerbal-Archive-Network-Call-for-mod-participation) that contains more information and discussion.
+You can also check out the [forum thread](http://forum.kerbalspaceprogram.com/threads/100067) that contains more information and discussion.
 
 ## Before you start
 
