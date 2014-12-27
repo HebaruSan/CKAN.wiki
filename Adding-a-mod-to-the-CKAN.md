@@ -4,7 +4,7 @@ This page is a wiki; please feel free to contribute, and **be bold** with your e
 
 Adding a mod to the CKAN is simply a matter of writing a small [JSON](http://en.wikipedia.org/wiki/JSON) file to describe the mod, its relationship with other mods, and the installation process. If you're releasing on KerbalStuff, or if your mod is packaged in the usual fashion, then the process is even easier!
 
-**NOTE: You don't need to include the metadata file in your mod:** in fact, we advise you *not* to include it in your package: you should instead submit it to the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository. We are happy to receive pull requests!
+**NOTE: You don't need to include the metadata file in your mod:** in fact, we advise you *not* to include it in your package: you should instead submit it to the [NetKAN](https://github.com/KSP-CKAN/NetKAN) repository. We are happy to receive pull requests!
 
 If you need a hand to write or submit your file, feel free to hop on IRC ([#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan)) or [open a new issue](https://github.com/KSP-CKAN/CKAN-meta/issues/new) on CKAN-meta and we'll be happy to help you!
 
@@ -43,7 +43,7 @@ The `<ksid>` should be replaced with the KerbalStuff ID of your mod. This is an 
 
 You don't need to do anything else, *ever* - CKAN can figure out all the other metadata from the KerbalStuff API, including author and latest version.
 
-Once this file is added to the index, CKAN will search for a directory with the same name as `YourModName`, and will copy that to GameData. **Your identifier *must* be the same name as the directory you wish to copy to GameData**: if this is not the case, we are also going to need some [installation instructions](https://github.com/KSP-CKAN/CKAN/wiki/Adding-a-mod-to-the-CKAN#expanding-on-the-default-file) to know what ckan should install.
+Once this file is added to the index, CKAN will search for a directory with the same name as `YourModName`, and will copy that to GameData. **Your identifier *must* be the same name as the directory you wish to copy to GameData**: if this is not the case, we are also going to need some installation instructions to know what ckan should install.
 
 If your mod has a more complex installation process or needs some dependencies to work, check out the [rest of the guide](#expanding-on-the-default-file).
 
@@ -98,7 +98,7 @@ Please choose a license from that list to ensure that the bots can recognize it.
 
 ## KSP-AVC support
 
-If your distribution contains a valid `.version` file for [KSP-AVC](http://forum.kerbalspaceprogram.com/threads/79745-0-25-0-KSP-AVC-Add-on-Version-Checker-Plugin-1-1-5-MiniAVC-KSP-AVC-Online), we can search it for information about which versions of KSP your mod works with. This is done with just one special line:
+If your distribution contains a valid `.version` file for [KSP-AVC](http://forum.kerbalspaceprogram.com/threads/79745), we can search it for information about which versions of KSP your mod works with. This is done with just one special line:
 
     "$vref" : "#/ckan/ksp-avc"
 
@@ -151,7 +151,7 @@ If your mod depends on another mod, you can easily tell CKAN by adding just a fe
 
 and that's it! When a user tries to install your mod using CKAN, its dependencies will be also be automatically installed. The CKAN won't install a mod unless it can resolve all the dependencies.
 
-Remember to make sure to specify the CKAN's _identifier_ in the "name" field, or CKAN won't be able to resolve the dependency. You can look at the [NetKAN](https://github.com/KSP-CKAN/NetKAN/tree/master/NetKAN) repository to find out what mods are supported and find their identifier.
+Remember to make sure to specify the CKAN's _identifier_ in the "name" field, or CKAN won't be able to resolve the dependency. You can look at the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository to find out what mods are supported and find their identifier.
 
 **Don't use `depends` unless you really have to**: use them only for things that are _absolutely necessary_ for your mod to function. This means your mod can be installed even if one of the other mods isn't available (which often happens soon after a new KSP release), and gives the user more control over their install.
 

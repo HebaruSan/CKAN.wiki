@@ -39,7 +39,7 @@ Note: on Windows, you don't need Mono provided you have the .NET framework insta
 
 We would *love* to be able to detect and index new releases from Curse, but Curse does not provide an API that we can access to do so.
 
-If you're from Curse, then please [hop on our IRC channel](http://webchat.esper.net/?channels=ckan), or [open an issue](https://github.com/KSP-CKAN/CKAN/issues/new), and say hi!
+If you're from Curse, then please [hop on our IRC channel](http://webchat.esper.net/?channels=ckan), or [open an issue](https://github.com/KSP-CKAN/CKAN-support/issues/new), and say hi!
 
 ### How do mods become available via the CKAN?
 
