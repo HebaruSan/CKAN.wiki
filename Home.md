@@ -24,3 +24,4 @@ Additionally, using this metadata it's possible to write safe and robust mod man
 * Our [[Code of conduct]]
 * The [CKAN Spec](https://github.com/pjf/CKAN/blob/master/Spec.md)
 * The [CKAN Schema](https://github.com/pjf/CKAN/blob/master/CKAN.schema)
+
