@@ -25,3 +25,4 @@
 - [[Installing CKAN on Fedora]]
 - [[Installing CKAN on OSX]]
 - [[Installing CKAN on Windows]]
+- [[Building CKAN on Linux]]
