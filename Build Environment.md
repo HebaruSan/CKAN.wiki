@@ -22,6 +22,8 @@ You will have to re-open your shell for the alias to take effect.
 
 Note: If the ICSharpCode.SharpZipLib library gives errors and there is something about 'CodePage 437 not supported', then you need to install internationalization packages, such as `libmono-i18n-west4.0-cil`.
 
+After setting up your development environment, you should look at [[Building CKAN on Linux]]
+
 ## Windows
 
 First, you will need an IDE. Some common (and free) choices are:
