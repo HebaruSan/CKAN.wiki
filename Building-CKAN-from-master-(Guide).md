@@ -1,6 +1,6 @@
 Building CKAN from master is very simple, but may be non- obvious to new users. This guide will explain how to build the most recent version of CKAN from source.
 
-1) Clone the neccessary repositories
+*1) Clone the neccessary repositories*
 
 ```
 git clone --depth=1 https://github.com/KSP-CKAN/CKAN-core.git
@@ -8,19 +8,19 @@ git clone --depth=1 https://github.com/KSP-CKAN/CKAN-GUI.git
 git clone --depth=1 https://github.com/KSP-CKAN/CKAN-cmdline.git
 ```
 
-2) Build the code
+*2) Build the code*
 
 ```
 xbuild CKAN-core/CKAN-core.sln
 xbuild CKAN-cmdline/CKAN-cmdline.sln
 ```
 
-3) (Optional) Run the test suite (Requires a running X server)
+*3) (Optional) Run the test suite (Requires a running X server)*
 
 nunit-console --exclude=FlakyNetwork CKAN-core/Tests/bin/Debug/Tests.dll
 nunit-console --exclude=FlakyNetwork CKAN-GUI/Tests/bin/Debug/Tests.dll
 
-4) Repack the build artifacts into ckan.exe
+*4) Repack the build artifacts into ckan.exe*
 
 ```
 chmod a+x CKAN-core/packages/ILRepack.1.25.0/tools/ILRepack.exe
