@@ -3,9 +3,9 @@ Building CKAN from master is very simple, but may be non- obvious to new users. 
 *1) Clone the neccessary repositories*
 
 ```
-git clone --depth=1 https://github.com/KSP-CKAN/CKAN-core.git
-git clone --depth=1 https://github.com/KSP-CKAN/CKAN-GUI.git
-git clone --depth=1 https://github.com/KSP-CKAN/CKAN-cmdline.git
+git clone --depth=1 https://github.com/KSP-CKAN/CKAN-core.git CKAN-core
+git clone --depth=1 https://github.com/KSP-CKAN/CKAN-GUI.git CKAN-gui
+git clone --depth=1 https://github.com/KSP-CKAN/CKAN-cmdline.git CKAN-cmdline
 ```
 
 *2) Build the code*
