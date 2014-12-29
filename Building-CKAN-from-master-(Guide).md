@@ -17,8 +17,10 @@ xbuild CKAN-cmdline/CKAN-cmdline.sln
 
 *3) (Optional) Run the test suite (Requires a running X server)*
 
+```
 nunit-console --exclude=FlakyNetwork CKAN-core/Tests/bin/Debug/Tests.dll
 nunit-console --exclude=FlakyNetwork CKAN-GUI/Tests/bin/Debug/Tests.dll
+```
 
 *4) Repack the build artifacts into ckan.exe*
 
