@@ -22,6 +22,8 @@ sudo make install
 mozroots --import --ask-remove
 ```
 
+* Download the latest version of ckan.exe from https://github.com/KSP-CKAN/CKAN/releases
+
 * Run ckan
 ```
 /usr/local/bin/mono ckan.exe
