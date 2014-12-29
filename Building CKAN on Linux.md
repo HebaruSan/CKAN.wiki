@@ -19,3 +19,15 @@ cd ..
 ```
 
 If nothing failed, the new `ckan.exe` will reside in the current working directory.
+
+The procedure for building NetKAN is very similar:
+```
+git clone --depth=1 https://github.com/KSP-CKAN/CKAN-core.git CKAN-core
+git clone --depth=1 https://github.com/KSP-CKAN/CKAN-netkan.git CKAN-gui
+
+cd CKAN-core
+sh build.sh
+cd ../CKAN-netkan
+sh build.sh
+cd ..
+```
