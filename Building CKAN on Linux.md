@@ -4,7 +4,7 @@ Building CKAN from master is very simple, but may be non- obvious to new users. 
 
 ```
 git clone --depth=1 https://github.com/KSP-CKAN/CKAN-core.git CKAN-core
-git clone --depth=1 https://github.com/KSP-CKAN/CKAN-GUI.git CKAN-gui
+git clone --depth=1 https://github.com/KSP-CKAN/CKAN-GUI.git CKAN-GUI
 git clone --depth=1 https://github.com/KSP-CKAN/CKAN-cmdline.git CKAN-cmdline
 ```
 
