@@ -87,3 +87,5 @@ public override void Deinitialize()
     Main.Instance.m_TabController.m_TabPages.Remove("KerbalStuffBrowser");
 }
 ```
+
+That's it. At this point you have a working CKAN plugin that you can publish on the forums for rep. If you have any questions, [post an issue here](https://github.com/KSP-CKAN/CKAN-support/issues/new) and tag @AlexanderDzhoganov.
