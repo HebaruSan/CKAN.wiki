@@ -9,13 +9,13 @@ Compiling CKAN plugins requires the same setup as CKAN itself, so please follow 
 
 **Creating a new project**
 
-After setting up your IDE, you should create a new C# .NET 4.0 project, please turn to either VS or MonoDevelop's documentation if you're unsure how to do this. You should name your project properly, plugin names should follow the CKAN identifier specification (i.e. ASCII, no spaces, no special characters except -). For this guide we've chosen `WebBrowserPlugin`, this is the name of the project, the produced DLL and the name that will appear in CKAN.
+After setting up your IDE, you should create a new C# .NET 4.0 project, please turn to either VS or MonoDevelop's documentation if you're unsure how to do this. You should name your project properly, plugin names should follow the CKAN identifier specification (i.e. ASCII, no spaces, no special characters except -). For this guide we've chosen `WebBrowserPlugin`. 
 
 At this point you should have an empty (or almost empty) project. You should add two references now - one to `ckan.exe` and another to `System.Windows.Forms`. That's it, we're ready to write some code.
 
 **The IGUIPlugin class**
 
-All plugins inherit from the abstract `IGUIPlugin` class. It's a very simple interface, short enough to be listed here in full:
+All plugins inherit from the abstract `IGUIPlugin` class. It's a very simple interface and is short enough to be listed here in full:
 ```
 public abstract class IGUIPlugin
 {
@@ -25,3 +25,30 @@ public abstract class IGUIPlugin
     public abstract void Deinitialize();
 }
 ```
+
+For this guide we'll need only one source file which we'll call `WebBrowserPlugin.cs`. The first thing to do it to setup our plugin class.
+```
+using System.Windows.Forms;
+using CKAN;
+
+namespace WebBrowserPlugin
+{
+    public class WebBrowserPlugin : CKAN.IGUIPlugin
+    {
+        private readonly string NAME = "Web Browser";
+        private readonly CKAN.Version VERSION = new CKAN.Version("v1.0.0");
+       
+        public override void Initialize() { }
+        public override void Deinitialize() { }
+        public override string GetName() { return NAME; }
+        public override CKAN.Version GetVersion() { return VERSION; }
+
+    }
+}
+```
+
+This is the basic plugin setup. A few important points:
+
+* The name of the namespace and the class should match the name of your plugin DLL e.g. `FooBar.dll` should contain `class FooBar.FooBar : IGUIPlugin`
+* The name returned by GetName() is what's displayed to the user and can be any string
+* The version string passed to CKAN.Version() should be in the format "vX.Y.Z" where X, Y and Z are integers.
