@@ -75,3 +75,15 @@ public override void Initialize()
     Main.Instance.m_TabController.ShowTab("KerbalStuffBrowser", 1, false);
 }
 ```
+
+At this point feel free to compile and test out the code above. You should see a second tab named "KerbalStuff" in CKAN which embeds a working browser with kerbalstuff.com open. The last thing left to do is clean- up after ourselves properly by implementing the Deinitialize method.
+
+```
+public override void Deinitialize()
+{
+    // hide our tab if it's open currently
+    Main.Instance.m_TabController.HideTab("KerbalStuffBrowser");
+    // and remove it from the TabController
+    Main.Instance.m_TabController.m_TabPages.Remove("KerbalStuffBrowser");
+}
+```
