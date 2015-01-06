@@ -9,7 +9,7 @@ Compiling CKAN plugins requires the same setup as CKAN itself, so please follow 
 
 **Creating a new project**
 
-After setting up your IDE, you should create a new C# .NET 4.0 project, please turn to either VS or MonoDevelop's documentation if you're unsure how to do this. You should name your project properly, plugin names should follow the CKAN identifier specification (i.e. ASCII, no spaces, no special characters except -). For this guide we've chosen to name our plugin and project `WebBrowserPlugin`, this is the name of the project, the produced DLL and the name that will appear in CKAN.
+After setting up your IDE, you should create a new C# .NET 4.0 project, please turn to either VS or MonoDevelop's documentation if you're unsure how to do this. You should name your project properly, plugin names should follow the CKAN identifier specification (i.e. ASCII, no spaces, no special characters except -). For this guide we've chosen `WebBrowserPlugin`, this is the name of the project, the produced DLL and the name that will appear in CKAN.
 
 At this point you should have an empty (or almost empty) project. You should add two references now - one to `ckan.exe` and another to `System.Windows.Forms`. This is it, we're ready to write some code.
 
