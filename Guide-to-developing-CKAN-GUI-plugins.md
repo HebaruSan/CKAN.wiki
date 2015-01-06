@@ -1,4 +1,4 @@
-As of version [..](https://github.com/KSP-CKAN/CKAN/releases), the CKAN-GUI supports external plugins which can modify and extend the interface and the behavior of the client. This guide is intended for .NET developers who wish to create their own plugins for ckan.exe.
+As of version [1.5.5](https://github.com/KSP-CKAN/CKAN/releases/tag/v1.5.5), the CKAN-GUI supports external plugins which can modify and extend the interface and the behavior of the client. This guide is intended for .NET developers who wish to create their own plugins for ckan.exe.
 
 This guide uses code from the [WebBrowser plugin sample](https://github.com/AlexanderDzhoganov/CKAN-GUI-plugin-samples/tree/master/WebBrowserPlugin), if you are ever in doubt look there first.
 
