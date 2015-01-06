@@ -88,4 +88,4 @@ public override void Deinitialize()
 }
 ```
 
-That's it. At this point you have a working CKAN plugin that you can publish on the forums for rep. If you have any questions or encounter any difficulties, [post an issue here](https://github.com/KSP-CKAN/CKAN-support/issues/new) and tag @AlexanderDzhoganov.
+That's it, you now have a working CKAN plugin that you can publish on the forums for rep. If you have any questions or encounter any difficulties, [post an issue here](https://github.com/KSP-CKAN/CKAN-support/issues/new) and tag @AlexanderDzhoganov.
