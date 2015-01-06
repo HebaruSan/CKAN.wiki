@@ -52,3 +52,26 @@ This is the basic plugin setup. A few important points:
 * The name of the namespace and the class should match the name of your plugin DLL e.g. `FooBar.dll` should contain `class FooBar.FooBar : IGUIPlugin`
 * The name returned by GetName() is what's displayed to the user and can be any string
 * The version string passed to CKAN.Version() should be in the format "vX.Y.Z" where X, Y and Z are integers.
+
+If we compile this now and add WebBrowserPlugin.dll to CKAN (either from the GUI or by copying it to KSP/CKAN/Plugins) it should detect it but as we have an empty Initialize() method our plugin still does nothing. Let's change that by adding some code:
+```
+public override void Initialize()
+{
+    var webBrowser = new WebBrowser(); // creates a new WebBrowser control
+    webBrowser.Dock = System.Windows.Forms.DockStyle.Fill; // docks the control fully in the parent control
+    webBrowser.Url = new System.Uri("http://kerbalstuff.com", System.UriKind.Absolute); // we want to open KerbalStuff
+
+    var tabPage = new TabPage(); 
+    tabPage.Name = "KerbalStuffBrowserTabPage"; // name our TabPage to something unique
+    tabPage.Text = "KerbalStuff"; // this is the tab name in the GUI
+
+    tabPage.Controls.Add(webBrowser); // add our WebBrowser control to the tab
+
+    // here's where the magic happens
+    // we add our tab page to CKAN's TabController
+    // and we then we show it to the user
+    // index 1 means this will be the second tab from left to right
+    Main.Instance.m_TabController.m_TabPages.Add("KerbalStuffBrowser", tabPage);
+    Main.Instance.m_TabController.ShowTab("KerbalStuffBrowser", 1, false);
+}
+```
