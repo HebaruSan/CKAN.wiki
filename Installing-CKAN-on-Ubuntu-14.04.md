@@ -3,6 +3,11 @@
 # install required packages first
 sudo apt-get -y install build-essential
 
+* Install mono dependencies
+```
+apt-get install mono-complete
+```
+
 # extract Mono source
 wget http://download.mono-project.com/sources/mono/mono-3.10.0.tar.bz2
 tar -xvf mono-3.10.0.tar.bz2
