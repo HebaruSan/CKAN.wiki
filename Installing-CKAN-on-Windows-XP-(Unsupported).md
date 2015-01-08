@@ -10,6 +10,7 @@ mozroots --import --ask-remove
 ```
 
 4. If all you want is the command line client, you're done!
+
 If you want the GUI, too:
 The latest version of Mono available for Windows is 3.2.3 and it has a configuration bug. A couple of lines in a config file are missing the qualifier `os = "!windows"` which causes Mono to go looking for library files it doesn't need, and to crash when it can't find them.
 
