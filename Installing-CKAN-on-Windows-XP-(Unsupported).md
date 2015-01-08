@@ -6,7 +6,7 @@ Due to Windows XP's old .NET stack, CKAN cannot run on Windows XP by default. Th
 * Add the Mono install directory to your system PATH variable
 * Import trusted root certificates from Mozilla into Mono's certificate store
 ```
-mono.exe mozroots --import --ask-remove
+mozroots --import --ask-remove
 ```
 * The latest version of Mono available for Windows is 3.2.3 and it has a configuration bug. A couple of lines in a config file are missing the qualifier `os = "!windows"` which causes Mono to go looking for library files it doesn't need, and to crash when it can't find them.
 
