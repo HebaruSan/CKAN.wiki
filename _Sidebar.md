@@ -27,5 +27,4 @@
 - [[Installing CKAN on Windows]]
 - [[Installing CKAN on Windows XP (Unsupported)]]
 - [[Building CKAN on Linux]]
-- [[Guide to developing CKAN GUI plugins]]
-- [Plugin samples](https://github.com/AlexanderDzhoganov/CKAN-GUI-plugin-samples)
+- [[Guide to developing CKAN GUI plugins]] ([Plugin samples](https://github.com/AlexanderDzhoganov/CKAN-GUI-plugin-samples))
