@@ -2,14 +2,14 @@ Please note: Windows XP is not officially supported by the CKAN team, you may ha
 
 This guide was kindly provided in [a forum post](http://forum.kerbalspaceprogram.com/threads/100067-The-Comprehensive-Kerbal-Archive-Network-%28CKAN%29-Package-Manager-v1-5-0-24-Dec-2014?p=1655359&viewfull=1#post1655359) by @tjanke42.
 
-1. [Download and install Mono](http://www.mono-project.com/download/#download-win)
-2. Add the Mono install directory to your system PATH variable
-3. Import trusted root certificates from Mozilla into Mono's certificate store
+* [Download and install Mono](http://www.mono-project.com/download/#download-win)
+* Add the Mono install directory to your system PATH variable
+* Import trusted root certificates from Mozilla into Mono's certificate store
 ```
 mozroots --import --ask-remove
 ```
 
-4. If all you want is the command line client, you're done!
+* If all you want is the command line client, you're done!
 
 If you want the GUI, too:
 The latest version of Mono available for Windows is 3.2.3 and it has a configuration bug. A couple of lines in a config file are missing the qualifier `os = "!windows"` which causes Mono to go looking for library files it doesn't need, and to crash when it can't find them.
