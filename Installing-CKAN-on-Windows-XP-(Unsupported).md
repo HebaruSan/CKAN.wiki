@@ -1,0 +1,31 @@
+Please note: Windows XP is not officially supported by the CKAN team, you may have luck getting support through IRC but please do not post issues on GitHub when using the method described below, for all we know it may format your computer or trigger Skynet. Caution advised!
+
+This guide was kindly provided in [a forum post](http://forum.kerbalspaceprogram.com/threads/100067-The-Comprehensive-Kerbal-Archive-Network-%28CKAN%29-Package-Manager-v1-5-0-24-Dec-2014?p=1655359&viewfull=1#post1655359) by @tjanke42.
+
+1. [Download and install Mono](http://www.mono-project.com/download/#download-win)
+2. Add the Mono install directory to your system PATH variable
+3. Import trusted root certificates from Mozilla into Mono's certificate store
+```
+mozroots --import --ask-remove
+```
+
+4. If all you want is the command line client, you're done!
+If you want the GUI, too:
+The latest version of Mono available for Windows is 3.2.3 and it has a configuration bug. A couple of lines in a config file are missing the qualifier `os = "!windows"` which causes Mono to go looking for library files it doesn't need, and to crash when it can't find them.
+
+The fix is trivial:
+Edit the Mono config file <path-to-mono>\etc\mono\config (e.g. c:\program files\mono-3.2.3\etc\mon\config)
+
+Down near the bottom are the two offending lines:
+```
+<dllmap dll="gdiplus" target="/tmp/install/lib/libgdiplus.so"/>
+<dllmap dll="gdiplus.dll" target="/tmp/install/lib/libgdiplus.so"/>
+```
+
+Change them to:
+```
+<dllmap dll="gdiplus" target="/tmp/install/lib/libgdiplus.so" os="!windows"/>
+<dllmap dll="gdiplus.dll" target="/tmp/install/lib/libgdiplus.so" os="!windows"/>
+```
+
+5. You should be able to run `mono ckan.exe` now on your Windows XP installation.
