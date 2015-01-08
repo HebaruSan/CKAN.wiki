@@ -3,7 +3,7 @@ Fedora provides an outdated version of Mono (2.x.x) while CKAN requires Mono >= 
 System.Windows.Forms.SplitContainer doesn't implement interface System.ComponentModel.ISupportInitialize
 ```
 
-# Installing mono 3 on Fedora
+# Installing Mono 3 on Fedora
 
 The official update is still pending [1] but you can install the experimental one [2].
 From a terminal, login as root using `su -l` and setup the COPR repository:
