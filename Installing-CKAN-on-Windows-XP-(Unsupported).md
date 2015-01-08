@@ -8,14 +8,9 @@ This guide was kindly provided in [a forum post](http://forum.kerbalspaceprogram
 ```
 mozroots --import --ask-remove
 ```
+* The latest version of Mono available for Windows is 3.2.3 and it has a configuration bug. A couple of lines in a config file are missing the qualifier `os = "!windows"` which causes Mono to go looking for library files it doesn't need, and to crash when it can't find them.
 
-* If all you want is the command line client, you're done!
-
-If you want the GUI, too:
-The latest version of Mono available for Windows is 3.2.3 and it has a configuration bug. A couple of lines in a config file are missing the qualifier `os = "!windows"` which causes Mono to go looking for library files it doesn't need, and to crash when it can't find them.
-
-The fix is trivial:
-Edit the Mono config file <path-to-mono>\etc\mono\config (e.g. c:\program files\mono-3.2.3\etc\mon\config)
+* The fix is trivial - edit the Mono config file <path-to-mono>\etc\mono\config (e.g. c:\program files\mono-3.2.3\etc\mono\config)
 
 Down near the bottom are the two offending lines:
 ```
@@ -29,4 +24,4 @@ Change them to:
 <dllmap dll="gdiplus.dll" target="/tmp/install/lib/libgdiplus.so" os="!windows"/>
 ```
 
-5. You should be able to run `mono ckan.exe` now on your Windows XP installation.
+* You should be able to run `mono ckan.exe` now on your Windows XP installation
