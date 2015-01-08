@@ -24,4 +24,5 @@ Change them to:
 <dllmap dll="gdiplus.dll" target="/tmp/install/lib/libgdiplus.so" os="!windows"/>
 ```
 
+* Download the [latest CKAN version](https://github.com/KSP-CKAN/CKAN/releases)
 * You should be able to run `mono ckan.exe` now on your Windows XP installation
