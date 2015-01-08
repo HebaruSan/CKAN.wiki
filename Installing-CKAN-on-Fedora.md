@@ -30,7 +30,7 @@ Try to double-click ckan.exe. If the OS asks you for a program to open it with -
 mono ckan.exe
 ```
 
-## Non-english locale issue
+## Non-English locale issue
 If your system is in non-English locale (for example Cyrillic) then CKAN instead of updating database will fail with error
 ```
 Unhandled Exception:
