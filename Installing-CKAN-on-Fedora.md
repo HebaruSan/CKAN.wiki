@@ -31,7 +31,7 @@ mono ckan.exe
 ```
 
 ## Non-English locale issue
-If your system is in non-English locale (for example Cyrillic) then CKAN instead of updating database will fail with error
+If your system is in non-English locale (for example Cyrillic) then CKAN instead of updating database will fail with error:
 ```
 Unhandled Exception:
 System.NotSupportedException: CodePage 866 not supported
@@ -44,7 +44,7 @@ Since CKAN is not localized this workaround has no downsides.
 
 ## Certificates issue
 
-CKAN may fail to download anything because it uses SSL connections but cannot find some cryptography doohickeys. The error message is
+CKAN may fail to download anything because it uses SSL connections but cannot find some cryptography doohickeys. The error message is:
 ```
 Unhandled Exception:
 System.Net.WebException: Error: SendFailure (Error writing headers) ---> System.Net.WebException: Error writing headers ---> System.IO.IOException: The authentication or decryption has failed.
