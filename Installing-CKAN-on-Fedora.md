@@ -5,7 +5,7 @@ System.Windows.Forms.SplitContainer doesn't implement interface System.Component
 
 # Installing Mono 3 on Fedora
 
-The official update is still pending [1] but you can install the experimental one [2].
+[The official update](http://fedoraproject.org/wiki/Changes/Mono_3.4) is still pending but you can install [the experimental one](http://copr.fedoraproject.org/coprs/elsupergomez/mono/).
 From a terminal, login as root using `su -l` and setup the COPR repository:
 ```
 cd /etc/yum.repos.d
@@ -24,9 +24,6 @@ exit
 ```
 Log out from root shell typing another `exit`. We're done.
 
-[1] http://fedoraproject.org/wiki/Changes/Mono_3.4
-
-[2] http://copr.fedoraproject.org/coprs/elsupergomez/mono/
 # Running CKAN
 Try to double-click ckan.exe. If the OS asks you for a program to open it with - type `mono`. The other option is to use the shell to start CKAN with:
 ```
