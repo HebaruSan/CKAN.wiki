@@ -1,17 +1,18 @@
-Fedora have outdated mone-2 while CKAN needs mono-3. If you try to use it with mono-2 it will fail with a huge error message starting with
+Fedora provides an outdated version of Mono (2.x.x) while CKAN requires Mono >= 3.x.x. If you try to run CKAN with the old mono you will get an error similar to the one below:
 ```
 System.Windows.Forms.SplitContainer doesn't implement interface System.ComponentModel.ISupportInitialize
 ```
+
 # Installing mono 3 on Fedora
+
 The official update is still pending [1] but you can install the experimental one [2].
-Open console and login as root using `su -l`.
-Then setup COPR repository:
+From a terminal, login as root using `su -l` and setup the COPR repository:
 ```
 cd /etc/yum.repos.d
 R=$(rpm -qf /etc/os-release --qf "%{version}")
 wget http://copr.fedoraproject.org/coprs/elsupergomez/mono/repo/fedora-$R/elsupergomez-mono-fedora-$R.repo
 ```
-Now mono-3 is now available to install. One important mono file sneaked into libgdiplus-devel, so you need it as well.
+Now Mono 3.x.x is available to install. One important Mono file sneaked into libgdiplus-devel, so you need it as well.
 ```
 yum shell
 <inside yum shell>
@@ -27,23 +28,26 @@ Log out from root shell typing another `exit`. We're done.
 
 [2] http://copr.fedoraproject.org/coprs/elsupergomez/mono/
 # Running CKAN
-Try to doubleclick ckan.exe. If OS is asking for program to open it with then type `mono`. Or you can use shell:
+Try to double-click ckan.exe. If the OS asks you for a program to open it with - type `mono`. The other option is to use the shell to start CKAN with:
 ```
 mono ckan.exe
 ```
+
 ## Non-english locale issue
-If your system is in non-english locale (for example Cyrillic) ckan instead of updating database will fail with error
+If your system is in non-English locale (for example Cyrillic) then CKAN instead of updating database will fail with error
 ```
 Unhandled Exception:
 System.NotSupportedException: CodePage 866 not supported
 ```
-To remedy that run ckan with forced neutral locale (which is good old Kerbal tradition).
+To remedy that run CKAN with a forced neutral locale (which is a good old Kerbal tradition).
 ```
 LANG=C mono ckan.exe
 ```
-Since ckan is not localized such trick has no downsides.
+Since CKAN is not localized this workaround has no downsides.
+
 ## Certificates issue
-CKAN may fail to download anything because it uses encrypted connection HTTPS but cannot find some cryptographic doohickeys. The error message is
+
+CKAN may fail to download anything because it uses SSL connections but cannot find some cryptography doohickeys. The error message is
 ```
 Unhandled Exception:
 System.Net.WebException: Error: SendFailure (Error writing headers) ---> System.Net.WebException: Error writing headers ---> System.IO.IOException: The authentication or decryption has failed.
@@ -53,7 +57,7 @@ or
 ```
 Oh no! Our download failed with a certificate error!
 ```
-use the following command (*not* as root) to fix that:
+Run the following command (as the same user you run CKAN with) to fix that:
 ```
 mozroots --import --ask-remove
 ```
