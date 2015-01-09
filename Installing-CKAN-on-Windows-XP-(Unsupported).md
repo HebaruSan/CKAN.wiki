@@ -25,4 +25,5 @@ Change them to:
 ```
 
 * Download the [latest CKAN version](https://github.com/KSP-CKAN/CKAN/releases)
-* You should be able to run `mono ckan.exe` now on your Windows XP installation
+* Add the CKAN install directory to your system PATH variable
+* You should be able to run `ckan.exe` now on your Windows XP installation, or double-click the program icon.
