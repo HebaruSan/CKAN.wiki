@@ -9,14 +9,15 @@ If you are looking for a nice IDE, you can try installing `monodevelop`. If you 
 
 If you'd like a more recent version of MonoDevelop than what's packaged with Ubuntu:
 
-	sudo apt-add-repository ermshiperete/monodevelop-beta
+	sudo apt-add-repository ppa:ermshiperete/monodevelop-beta
+        sudo apt-get update
 	sudo apt-get install monodevelop-5
 
 This will install monodevelop betas into `/opt/monodevelop`.
 
 You can create a command-line alias for the new monodevelop:
 
-	echo "alias monodevelop='/opt/monodevelop/bin/monodevelop-launcher.sh" >> ~/.bashrc
+	echo "alias monodevelop='/opt/monodevelop/bin/monodevelop-launcher.sh'" >> ~/.bashrc
 
 You will have to re-open your shell for the alias to take effect.
 
