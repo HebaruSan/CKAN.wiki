@@ -10,7 +10,7 @@ If you are looking for a nice IDE, you can try installing `monodevelop`. If you 
 If you'd like a more recent version of MonoDevelop than what's packaged with Ubuntu:
 
 	sudo apt-add-repository ppa:ermshiperete/monodevelop-beta
-        sudo apt-get update
+	sudo apt-get update
 	sudo apt-get install monodevelop-5
 
 This will install monodevelop betas into `/opt/monodevelop`.
