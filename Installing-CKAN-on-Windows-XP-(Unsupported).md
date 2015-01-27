@@ -2,7 +2,7 @@ Please note: Windows XP is not officially supported by the CKAN team, you may ha
 
 Due to Windows XP's old .NET stack, CKAN cannot run on Windows XP by default. This is a workaround that uses the Mono project instead of Microsoft's .NET stack. This guide was kindly provided in [a forum post](http://forum.kerbalspaceprogram.com/threads/100067-The-Comprehensive-Kerbal-Archive-Network-%28CKAN%29-Package-Manager-v1-5-0-24-Dec-2014?p=1655359&viewfull=1#post1655359) by [@tjanke42](https://github.com/tjanke42).
 
-* [Download and install Mono](http://www.mono-project.com/download/#download-win)
+* [Download and install Mono 3.2.3](http://download.mono-project.com/archive/3.2.3/windows-installer/mono-3.2.3-gtksharp-2.12.11-win32-0.exe) 
 * Add the Mono install directory to your system PATH variable
 * Import trusted root certificates from Mozilla into Mono's certificate store
 ```
