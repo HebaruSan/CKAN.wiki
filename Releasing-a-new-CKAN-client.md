@@ -7,13 +7,21 @@ While not super-automated like the last system was, we do now have a relatively 
 2) Git clone https://github.com/KSP-CKAN/CKAN.git and navigate to CKAN/bin. If this is the first time you're running the CKAN build tools you should run `pip install -r requirements.txt` to install all dependencies.
 
 3) Run `python ckan-release-promoter.py <args>`, where the necessary arguments are described below:
+
 `--user USER` - Your GitHub username
+
 `--token TOKEN` - Your GitHub password (or app. token)
+
 `--repository REPOSITORY` - Target repository, you want this set to `KSP-CKAN/CKAN` for now
+
 `--jenkins-build URL` - The build URL from step 1
+
 `--release-version VERSION` - The CKAN version to stamp the .exe with, should be in the format vX.Y.Z e.g. v1.5.1
+
 `--name NAME` - The name of the release e.g. "Galactic Center"
+
 `--draft` - Optional, post the release as a draft, defaults to false
+
 `--prerelease` - Optional, post the release as a pre-release, defaults to false
 
 Here is a working example (GitHub token masked out):
