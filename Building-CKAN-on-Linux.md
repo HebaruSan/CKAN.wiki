@@ -1,5 +1,15 @@
 Building CKAN from master is very simple, but may be non- obvious to new users. This guide will explain how to build the most recent version of CKAN from source.
 
+*Build Requirements*
+* Mono runtime and development tools.
+* nunit.
+
+Debian:
+    sudo aptitude install mono-complete nunit-console
+
+Other useful packages:
+* monodevelop - IDE which can load up the solution and project files.
+
 *1) Clone the neccessary repositories*
 
 ```
