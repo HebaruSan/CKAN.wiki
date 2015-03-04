@@ -5,7 +5,9 @@ Building CKAN from master is very simple, but may be non- obvious to new users. 
 * nunit.
 
 Debian:
-    sudo aptitude install mono-complete nunit-console
+```
+sudo apt-get install mono-complete nunit-console
+```
 
 Other useful packages:
 * monodevelop - IDE which can load up the solution and project files.
