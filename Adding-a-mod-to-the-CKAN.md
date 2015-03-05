@@ -35,6 +35,8 @@ then we just need two small pieces of information and you are good to go! Save t
 
 and fill in the name of your mod and the number of your mod in the KerbalStuff index. Be aware that the identifier should contain only alphanumeric characters, and will identify your mod uniquely.
 
+ **TOPTIP:** You can use the `netkan` tool to verify your file: `netkan -v YourModName.netkan`
+
 That's it: now you only need to let us have this file. The preferred method of contribution is to open a pull request to the NetKAN repository, but feel free to open a new issue if you need help with this!
 
 The `<ksid>` should be replaced with the KerbalStuff ID of your mod. This is an integer number and you can find it in the URL of your mod's page:
@@ -49,11 +51,11 @@ If your mod has a more complex installation process or needs some dependencies t
 
 ## 2 minute guide (for Github)
 
-If your mod is released through Github, you need to provide us a little more info:
+If your mod is released through Github, you need to provide us a little more info. Save the following into a file called `YourModName.netkan`:
 
     {
         "spec_version" : 1,
-        "identifier"   : "YourModIdentifier",
+        "identifier"   : "YourModName",
         "$kref"        : "#/ckan/github/<user>/<repo>",
         "name"         : "User-friendly name for your mod",
         "abstract"     : "A short description of what your mod does",
@@ -71,7 +73,7 @@ If your file is released on both Github and KerbalStuff, it is preferred that yo
 
 ## 5 Minutes guide (for other hosting solutions)
 
-If your mod uses an hosting solution other than KerbalStuff or Github, it might still be possible to include it in the CKAN as long as the hosting allows automated downloads and you are willing to fill in a little bit of information:
+If your mod uses an hosting solution other than KerbalStuff or Github, it might still be possible to include it in the CKAN as long as the hosting allows automated downloads and you are willing to fill in a little bit of information.  Save the following into a file called `YourModName.ckan`:
 
     {
     	"spec_version": 1,
@@ -87,6 +89,8 @@ If your mod uses an hosting solution other than KerbalStuff or Github, it might 
     }
 
 Please make sure that automated downloads are possible *and* allowed by your hosting solution.
+
+ **TOPTIP:** You can use the `ckan` GUI to test installing your mod: `File -> Install from .ckan`
 
 These files should be submitted directly to the CKAN-meta repository: our bots will not be able to pick up new releases automatically for these mods.
 
