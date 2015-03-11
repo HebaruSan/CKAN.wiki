@@ -10,10 +10,6 @@ Because CKAN knows which version of KSP you're running and the dependencies of t
 
 In the experimental builds, CKAN can also notify you when an update is available for your mods and install it automatically: if you have ever managed manually your collection of mods, you'll know how valuable this feature is!
 
-### I try opening the program, but it just flashes a window and then closes!
-
-There are two kinds of ckan releases: stable and unstable. Presently, only the unstable release includes the graphical user interface: if you want to use the stable release (which is strongly recommended), you must use it through the command prompt.
-
 ### I'm on Unix, I cannot run .exe files!
 
 You can with this one, because ckan is magic! More seriously, the ckan client is built using [Mono](http://www.mono-project.com/), which makes it a cross-platform executable.
@@ -59,7 +55,7 @@ Apparently mono installations don't come with as much locale support as we expec
 
 ### GUI won't work on OSX, I get a big scary message!
 
-If this mentions an `InvalidCastException`, you're likely experiencing an issue with the latest version of Mono. A workaround is available [here](http://forums.xamarin.com/discussion/27011/fix-for-gdipcreatefromcontext-macosx-and-other-macios-gdi-issues).  
+If this mentions an `InvalidCastException`, you're likely experiencing an issue with Mono, if you haven't already update to the latest version of Mono [here](http://www.mono-project.com/download/#download-mac) 
 
 ### What is the NetKAN?
 
