@@ -15,6 +15,7 @@ Additionally, using this metadata it's possible to write safe and robust mod man
 
 ### Getting help
 
+- If you are having technical troubles start by taking a look at the page for [[Basic troubleshooting]];
 - If you are experiencing trouble with the CKAN client, please [open an issue](https://github.com/KSP-CKAN/CKAN-support/issues/new) and we'll get back to you;
 - If you need help creating the ckan metadata file, [open an issue](https://github.com/KSP-CKAN/CKAN-meta/issues/new) at the metadata repository and we'll help you with that;
 - You can contact us at any time on the [#ckan](http://webchat.esper.net/?channels=ckan) IRC channel: we'd love to hear from you for any reason you need!
