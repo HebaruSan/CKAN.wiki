@@ -8,6 +8,7 @@
 ### Using CKAN
 - [[User guide]]
 - [[Adding a mod to the CKAN]]
+- [[Basic Troubleshooting]]
 
 ### Contributing
 - [[Build Environment]]
