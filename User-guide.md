@@ -36,11 +36,23 @@ To open the GUI, just run the executable you have downloaded with no arguments t
 - click on a package to see its description: author, version, license, relationship with other packages, and more;
 - manage and launch any KSP installation.
 
-When you first launch CKAN, it will scan your system to find your KSP installation directory: if for any reason it's unable to find it on its own, or if you want to manage another installation, you can just add another from the dialog window.
+When you first launch CKAN, it will ask if you want to use auto-updates which is recommended to always have the latest version. After that a dialog window will appear after CKAN has scanned your system to find your KSP installation directory: if for any reason it's unable to find it on its own, or if you want to manage another installation, you can just add another using the "Add new" button.
+
+![Choose KSP install](http://i.imgur.com/iadAF2a.png)
 
 **The first thing you will want to do is to click the "Refresh" button**: this will update CKAN's registry from the online repository to refresh the list of available mods and updates.
 
-To install (or remove) a mod, just tick (or untick) the corresponding checkbox: don't worry, CKAN will not actually do anything until you click the "Apply all changes" button, and even then you will be asked to review the list of changes. All the necessary dependencies have already been selected for you: all the mods you install will work out of the box!
+![Refresh button](http://i.imgur.com/32vaVmF.png)
+
+To install (or remove) a mod, just tick (or untick) the corresponding checkbox. In the picture USI Freight Transport Technologies have been choosen. A new tab now appears called "Changeset". Take note that nothing have yet been installed.
+
+![Choose mod](http://i.imgur.com/Px5zwGe.png)
+
+When you click on the Changeset tab it will show the list of mods you have choosen as well as their dependencies. For USI Freight Transport Technologies this looks as follows.
+
+![USI FTT changeset tab](http://i.imgur.com/3iPbGpz.png)
+
+By clicking "Apply" you will initiate the installation of the listed mods and a new tab will open up showing download progression, download speed and installation messages. After installation is complete everything will work out of the box!
 
 Should anything go wrong during the installation, CKAN will make sure to revert the status of the GameData directory to its previous state, so don't worry about ruining your installation!
 
@@ -73,5 +85,8 @@ To see the full list of available commands, just run
     This can be caused by mono being installed without the full set of libraries. A solution for Debian distros is to install the mono-complete package by use of the command 
     - sudo apt-get install mono-complete
 
+* After choosing one or more mods an empty list of recommendations or suggestions open up in the GUI.
+
+    This is caused by mods recommending or suggesting mods that are not available for your version of the game. CKAN will only show mods compatible with the currently active installation and as such generates an empty list.
 
 If you have any trouble, remember that we are happy to help you on the [IRC channel](http://webchat.esper.net/?channels=ckan)!
