@@ -1,4 +1,4 @@
-One of the many things CKAN can do is share your list of installed mods with another user by using metapackages. As a standard CKAN generates a metapackage of all your installed mods in .../<KSP root directory>/CKAN/installed-default.ckan
+One of the many things CKAN can do is share your list of installed mods with another user by using metapackages. As a standard CKAN generates a metapackage of all your installed mods in `.../<KSP root directory>/CKAN/installed-default.ckan`
 
 If you want to share your currently modlist with someone or take a snapshot of the stuff you have installed right now for a given KSP installation you can just copy that file and share/keep it.
 
