@@ -1,5 +1,3 @@
-# Troubleshooting
-
 This page will supply you with basic troubleshooting advice to get CKAN running on the off chance that it doesn't work out of the box as well as attempt to answer some frequent questions seen on irc.
 
 ## CKAN won't start
