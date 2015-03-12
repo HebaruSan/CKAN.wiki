@@ -35,6 +35,7 @@ To open the GUI, just run the executable you have downloaded with no arguments t
 - see all the available packages;
 - click on a package to see its description: author, version, license, relationship with other packages, and more;
 - manage and launch any KSP installation.
+- install metapackages
 
 When you first launch CKAN, it will ask if you want to use auto-updates which is recommended to always have the latest version. After that a dialog window will appear after CKAN has scanned your system to find your KSP installation directory: if for any reason it's unable to find it on its own, or if you want to manage another installation, you can just add another using the "Add new" button.
 
