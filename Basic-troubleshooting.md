@@ -8,6 +8,11 @@ This page will supply you with basic troubleshooting advice to get CKAN running 
 
 *Put the ckan.exe inside your KSP root directory and try running it from there if you aren't already doing so
 
+## I'm on Unix, I cannot run .exe files!
+
+You can with this one, because ckan is magic! More seriously, the ckan client is built using [Mono](http://www.mono-project.com/), which makes it a cross-platform executable.
+
+You will need to install the latest Mono release in order to use the ckan client on a Unix platform.
 ## I have a very fast broadband connection but files are downloading extremely slow
 This can be due to many reasons: 
 
@@ -18,5 +23,31 @@ This can be due to many reasons:
 ## I get errors when I attempt to download mods
 All mods you download through CKAN are hosted on pages outside of CKANs control. These include Kerbalstuff, Github and a variety of more or less private solutions. If a mod repeatedly fail to download the page supplying it might be down. If you get many failed downloads in a short time a good first step is to check if www.Kerbalstuff.com is up since that is one of the primary suppliers of mods through CKAN.
 
-## I want the newest version of mod X but CKAN only provide the previous one
-CKAN employ bots to regularly check for updates of the indexed mods. Sometimes this doesn't work as good or fast as one might hope. As a standard you will be able to see the update within hours of it hitting the repository the bots check for info (normally Github or Kerbalstuff). Some mods are maintained via other solutions and if that is the case it might be longer before CKAN indexes the new version. If you have seen a mod go without updates for a prolonged period of time even though a new version is available please [tell us](https://github.com/KSP-CKAN/CKAN-support/issues).
+## I get a System.InvalidCastException on Linux. Help!
+
+Alas, you may have hit [this bug](https://bugzilla.novell.com/show_bug.cgi?id=648403). You'll have to use the command-line for now, or update your version of Mono.
+
+## I get a CodePage 437 not supported error
+
+Apparently mono installations don't come with as much locale support as we expect! If you're on a Ubuntu/Mint/Debian machine, try:
+
+`sudo apt-get install libmono-i18n-west2.0-cil libmono-i18n-west4.0-cil`
+
+## GUI won't work on OSX, I get a big scary message!
+
+If this mentions an `InvalidCastException`, you're likely experiencing an issue with Mono, if you haven't already update to the latest version of Mono [here](http://www.mono-project.com/download/#download-mac)
+
+## Okay, how do I get to the command prompt?
+
+On Windows, follow the instructions from [this awesome reddit comment](https://www.reddit.com/r/KerbalSpaceProgram/comments/2m9hyl/the_comprehensive_kerbal_archive_network_ckan_mod/cm2qmg4):
+
+1. In the folder where the .exe lives go up one folder.
+1. Hold shift and right-click the folder you just left.
+1. Select "open command window here"
+1. Type `ckan.exe help` to get started!
+
+On Linux or OSX, open a new terminal window and navigate to the folder where you placed `ckan.exe` and run the command
+
+	mono ckan.exe help
+
+Note: on Windows, you don't need Mono provided you have the .NET framework installed (and you most likely have it by default).
