@@ -74,6 +74,8 @@ This will open up a dialog window where you select your <metapackage>.ckan and t
 
 ![metapkg selection](http://i.imgur.com/zwDCnRt.png)
 
+After selecting the file installation will ensue just like when installing other mods through CKAN.
+
 **Command line**
 
 Installing a metapackage through the command line is done via the following command
