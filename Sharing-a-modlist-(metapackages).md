@@ -11,7 +11,7 @@ If you want to share your currently modlist with someone or take a snapshot of t
 
 *Paste the file wherever you want and change the name to something of your choosing
 
-### The slightly harder way
+### The custom handcrafted way
 
 Metapackages are much like normal .ckan files but have an added
 
