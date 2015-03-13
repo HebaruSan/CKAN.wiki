@@ -18,9 +18,9 @@ Metapackages are much like normal .ckan files but have an added
 ```
 "kind": "metapackage",
 ```
-Metapackages also only depend on other mods rather than defining the installation of a specific mod from a specific place.
+Metapackages depend on other mods rather than defining the installation of a specific mod from a specific place.
 
-An example of an empty metapackage is
+An example of an empty metapackage is:
 
     {
     "spec_version": "v1.6",
@@ -35,7 +35,7 @@ An example of an empty metapackage is
 
 ***NOTE: Metapackage support was added in CKAN 1.6.0 so "spec_version" must always be at least v1.6!***
 
-And an example of a metapackage that installs FAR,KER and KAC would look like this
+And an example of a metapackage that installs FAR,KER and KAC would look like this:
 
     {
     "spec_version": "v1.6",
@@ -61,6 +61,55 @@ And an example of a metapackage that installs FAR,KER and KAC would look like th
 Metapackages will solve dependencies for mods within them. The above example also installs ModuleManager since FAR depends on it.
 
 Metapackages will not show suggestions and recommendations from the mods within them.
+
+#### Expanding your custom metapackage
+
+Apart from doing a blunt install of a list of mods you can add choices using the `"recommends"` and `"suggests"` keywords. Keeping the earlier example we add in recommendations for Deadly Reentry and Intake Build aid as well as suggestions for B9 and Firespitter. The metapackage would then look like this:
+
+    {
+    "spec_version": "v1.6",
+    "identifier": "YourMetapackageName",
+    "version": "1",
+    "license": "unknown",
+    "name": "User friendly name of your metapackage",
+    "abstract": "A short description of the metapackage",
+    "kind": "metapackage",
+    "depends": [
+	    {
+            "name": "FerramAerospaceResearch",
+        },
+		{
+            "name": "KerbalEngineerRedux",
+        },
+        {
+            "name": "KerbalAlarmClock",
+        }
+	],
+	"recommends": [
+			{
+			"name": "DeadlyReentry"
+			},
+			{
+			"name": "IntakeBuildAid"
+			}
+			],
+	"suggests":[
+			{
+			"name": "B9"
+			},
+			{
+			"name": "Firespitter"
+			}
+			]
+    }
+
+When adding `"recommends"` and `"suggests"`the Identifier of your metapackage will be seen in the CKAN gui like this:
+
+![Recommends window](http://i.imgur.com/KFC88nV.png)
+
+![Suggests window](http://i.imgur.com/kl8He1t.png)
+
+*Note: Recommends come pre-chosen and the user will have to un-tick those they don't want. Suggests come unchosen and the user must tick those they want*
 
 # Installing a metapackage
 
