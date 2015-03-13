@@ -109,7 +109,7 @@ When adding `"recommends"` and `"suggests"`the Identifier of your metapackage wi
 
 ![Suggests window](http://i.imgur.com/kl8He1t.png)
 
-*Note: Recommends come pre-chosen and the user will have to un-tick those they don't want. Suggests come unchosen and the user must tick those they want*
+*Note: Recommends come pre-chosen and the user will have to un-tick those they don't want. Suggests start un-ticked and the user must tick those they want*
 
 # Installing a metapackage
 
