@@ -2,17 +2,22 @@ This page will supply you with basic troubleshooting advice to get CKAN running 
 
 ## CKAN won't start
 
-*If you are on an OS X or Linux system first of all make sure that you have the latest version of Mono which is available [here](http://www.mono-project.com/download/)
+- If you are on an OS X or Linux system first of all make sure that you have the latest version of Mono which is available [here](http://www.mono-project.com/download/)
 
-*Try redownloading the ckan.exe and running it again. The file can be found [here](https://github.com/KSP-CKAN/CKAN/releases)
+*You can check your current version with `mono --version` in a terminal of your choice*
 
-*Put the ckan.exe inside your KSP root directory and try running it from there if you aren't already doing so
+- Try redownloading the ckan.exe and running it again. The file can be found [here](https://github.com/KSP-CKAN/CKAN/releases)
+
+- Put the ckan.exe inside your KSP root directory and try running it from there if you aren't already doing so
 
 ## I'm on Unix, I cannot run .exe files!
 
 You can with this one, because ckan is magic! More seriously, the ckan client is built using [Mono](http://www.mono-project.com/), which makes it a cross-platform executable.
 
 You will need to install the latest Mono release in order to use the ckan client on a Unix platform.
+
+## I installed CKAN but some mods are marked as AD and I cannot interact with them
+AD stands for AutoDetected and mean CKAN has detected the mod as already installed within your GameData folder. This stems from manually installed mods and since CKAN has not installed them it will not care for them since it cannot guarantee consistency. To make mods not be AD anymore you can manually uninstall them and then install them via CKAN instead. There exists an *alpha* version of a [migration tool](http://forum.kerbalspaceprogram.com/threads/106636) to convert AD mods into CKANs care.
 ## I have a very fast broadband connection but files are downloading extremely slow
 This can be due to many reasons: 
 
@@ -22,6 +27,9 @@ This can be due to many reasons:
 
 ## I get errors when I attempt to download mods
 All mods you download through CKAN are hosted on pages outside of CKANs control. These include Kerbalstuff, Github and a variety of more or less private solutions. If a mod repeatedly fail to download the page supplying it might be down. If you get many failed downloads in a short time a good first step is to check if www.Kerbalstuff.com is up since that is one of the primary suppliers of mods through CKAN.
+
+## When attempting to download and install a lot of mods I get 403 errors
+If these errors are pointed towards Github adresses it's because github has a limit of downloads per amount of time. If you're on a fast connection (or unlucky) you might hit that limit. All finished downloads will be cached within CKAN and the easiest way to get around the 403s is to wait some time and then attempt the installation again. 403s will make CKAN stop the installation of all mods in the current batch as to make sure that your GameData folder isn't corrupted.
 
 ## I get a System.InvalidCastException on Linux. Help!
 
