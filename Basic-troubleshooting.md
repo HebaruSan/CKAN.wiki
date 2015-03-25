@@ -10,6 +10,12 @@ This page will supply you with basic troubleshooting advice to get CKAN running 
 
 - Put the ckan.exe inside your KSP root directory and try running it from there if you aren't already doing so
 
+- You also might need to update mono's certificates
+
+*To check if you need to update the certificates try starting CKAN via commandline and check if the output contains remarks about "TLS handshake" or similar*
+
+- If the above is true then update your mono certificates with the command ```mozroots --import --ask-remove```
+
 ## I'm on Unix, I cannot run .exe files!
 
 You can with this one, because ckan is magic! More seriously, the ckan client is built using [Mono](http://www.mono-project.com/), which makes it a cross-platform executable.
