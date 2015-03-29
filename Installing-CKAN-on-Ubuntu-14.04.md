@@ -25,6 +25,8 @@ sudo make install
 mozroots --import --ask-remove
 ```
 
+* Download libcurl4-openssl-dev using `sudo apt-get install libcurl4-openssl-dev`
+
 * Download the latest version of ckan.exe from https://github.com/KSP-CKAN/CKAN/releases
 
 * Run ckan
