@@ -11,6 +11,7 @@ This page will supply you with basic troubleshooting advice to get CKAN running 
 - Put the ckan.exe inside your KSP root directory and try running it from there if you aren't already doing so
 
 - Under Linux or OS X you might need to update mono's certificates using the command `mozroots --import --ask-remove`
+*NOTE: mozroots is userspecific and as such must be ran as the same user running the commands to start CKAN*
 
 - As of version 1.6.6 CKAN requires a libcurl library under Linux which can be installed via apt-get in Debian derivatives and is named `libcurl4-openssl-dev`. In Fedora derivatives or other dists using RPM use `yum install libcurl-devel`
 
