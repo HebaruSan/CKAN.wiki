@@ -33,3 +33,5 @@ mozroots --import --ask-remove
 ```
 /usr/local/bin/mono ckan.exe
 ```
+
+*NOTE: On some systems CKAN might present an error/warning about not being able to set x locale modifiers. This can be fixed by running `/usr/local/bin/mono LC_ALL=en_US.UTF-8 mono ckan.exe`*
