@@ -1,0 +1,13 @@
+## Updating docker
+
+Docker containers run on a separate machine to `ci.ksp-ckan.org`, and can be updated like so:
+
+```
+yourhost:~$ ssh root@jenkins-slave-1.ksp-ckan.org
+jenkins-slave-1~# docker.io run -i -t jenkins-1 /bin/bash
+(somehash)~# apt-get install ...; # Or whatever changes you wish to make.
+(somehash)~# exit
+jenkins-slave-1~# docker.io commit (somehash) jenkins-1
+```
+
+Obviously you'll need access to `jenkins-slave-1` to do this. Contact nlight or pjf for permissions.
