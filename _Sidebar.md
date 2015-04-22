@@ -15,6 +15,7 @@
 - [[Build Environment]]
 - [[New Developers' Guide]]
 - [[Developers' Guide]]
+- [[Returning developers information]]
 - [[Workflow]]
 - [[Logging and user interaction]]
 - [[Releasing a new CKAN client]]
