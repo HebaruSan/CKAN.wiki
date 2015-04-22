@@ -8,7 +8,6 @@ If you're a human, yes. However, the CKAN can also install, manage, and upgrade 
 
 Because CKAN knows which version of KSP you're running and the dependencies of the mods you are installing, it can help you in choosing only mods that are supported for your version, leading to safer, more stable installs.
 
-In the experimental builds, CKAN can also notify you when an update is available for your mods and install it automatically: if you have ever managed manually your collection of mods, you'll know how valuable this feature is!
 
 ### Will you support Curse for indexing mods?
 
