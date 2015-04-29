@@ -24,6 +24,10 @@ exit
 ```
 Log out from root shell typing another `exit`. We're done.
 
+# Installing libcurl on Fedora
+
+CKAN requires libcurl to download mods and it needs to be installed with the command `yum install libcurl-devel`.
+
 # Running CKAN
 Try to double-click ckan.exe. If the OS asks you for a program to open it with - type `mono`. The other option is to use the shell to start CKAN with:
 ```
