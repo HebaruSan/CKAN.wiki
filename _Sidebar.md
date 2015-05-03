@@ -26,6 +26,7 @@
 ### Guides
 - [[User guide]]
 - [[Installing CKAN on Ubuntu 14.04]]
+- [[Installing CKAN on Debian Jessie or Debian Stretch]]
 - [[Installing CKAN on Fedora]]
 - [[Installing CKAN on OSX]]
 - [[Installing CKAN on Windows]]
