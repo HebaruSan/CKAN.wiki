@@ -1,6 +1,6 @@
 This guide assume that you run the latest version of OS X and that your downloads go into the default "Downloads" directory.
 
-* Download and install [the latest build of Mono for Mac](http://www.mono-project.com/download/#download-mac)
+* Download and install ~~[the latest build of Mono for Mac](http://www.mono-project.com/download/#download-mac)~~ Mono 3 (link needed)
 
 * Get the latest version of CKAN from [the releases page](http://ksp-ckan.org/releases)
 
@@ -25,3 +25,13 @@ Note that on some macs the loading of CKAN can generate spamming of Fontconfig w
 LC_CTYPE="en_US.UTF-8" && mono ckan.exe
 ```
 After ensuring that ckan.exe runs correctly you should check out the [CKAN OSX automator apps](https://github.com/KSP-CKAN/CKAN/issues/606).
+
+After launching, go to the top of the CKAN window and click Settings>KSP Command line and change the path from what is there ![](http://imgur.com/tMZDRXC.png)
+
+to ./KSP.app/Contents/MacOS/KSP ![](http://i.imgur.com/71toxpF.png)
+
+You can verify that this is the correct path by going to your Kerbal Space Program folder, usually /Users/username/Library/Application Support/Steam/SteamApps/common/Kerbal Space Program ![](http://i.imgur.com/VU52ZUb.png)
+
+Right clicking KSP and choosing "Show Package Contents" ![](http://i.imgur.com/1dPO5fs.png)
+
+and finding the KSP executable ![](http://i.imgur.com/aJaPu50.png)
