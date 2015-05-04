@@ -11,6 +11,7 @@ In general, for the CKAN we use:
 - `MethodsLikeThis()`
 - `ClassesLikeThis { }`
 - `attributes_and_vars_like_this`
+- `method_parameters_like_this`
 - 4 space indent
 - <s>K&R braces</s> Those funny Microsoft braces all the IDEs love.
 - Prefer `internal` methods over `private` ones. Internal ones can be tested.
