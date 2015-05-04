@@ -19,9 +19,7 @@ This page will supply you with basic troubleshooting advice to get CKAN running 
 
 At seemingly random times CKAN GUI likes to set the positional values of the window to -32000, -32000. To get your GUI back you need to locate CKANs GUIConfig.xml and manually edit the `MainWindowPos` to 0, 0.
 
-Under Windows the file resides on your Windows harddrive at `Users/< your user >/AppData/Local/CKAN/ckan.exe-< lotsofnumbersandletters >/GUIConfig.xml`
-
-*NOTE: If you know the exact location of the file under Linux or OS X please add appropriate information here!*
+The GUIConfig.xml file resides in your KSP root directoy in the CKAN folder.
 
 *NOTE: If you are able to reliably reproduce this issue please head over to https://github.com/KSP-CKAN/CKAN/issues/794 and help us resolve this issue*
 
