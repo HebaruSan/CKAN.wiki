@@ -72,6 +72,7 @@ on your terminal. Note that ckan, like many other package managers, does not run
 
 Here are the commands you will need the most:
 - `ckan.exe update`: refreshes the master list from the CKAN-meta repository, allowing you to find new mods and updates for the packages you have installed.
+- `ckan.exe update ckan`: updates the CKAN client to the newest version.
 - `ckan.exe scan`: scans your GameData folder to find mods that you have installed or removed manually.
 - `ckan.exe available`: lists all the mods available for installation via CKAN.
 - `ckan.exe list`: lists all the mods that CKAN has installed. Will indicate with a caret ^ which mods have new versions available.
