@@ -80,6 +80,7 @@ Here are the commands you will need the most:
 - `ckan.exe upgrade ckan`: upgrades the CKAN client to the newest version.
 - `ckan.exe show <identifier>`: shows information about a mod, such as author, version, and dependencies.
 - `ckan.exe install <identifier>`: installs a package and all its dependencies.
+- `ckan.exe install <identifier>=<version>`: installs a specific version of a package, and all dependencies.
 
 To see the full list of available commands, just run
 
