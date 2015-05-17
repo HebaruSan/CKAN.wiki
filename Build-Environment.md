@@ -28,17 +28,16 @@ After setting up your development environment, you should look at [[Building CKA
 ## Windows
 
 First, you will need an IDE. Some common (and free) choices are:
-  * [Visual Studio Express](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop)
+  * [Visual Studio Community](https://www.visualstudio.com/en-us/products/visual-studio-community-vs)
   * [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Download/)
   * [MonoDevelop / Xamarin Studio](http://monodevelop.com/Download)
 
 It's also _essential_ that you install [NUnit](http://nunit.com/index.php?p=download) to be able to run the test suits.
 
-If you happen to have access to a license for Visual Studio Pro, [ReSharper](https://www.jetbrains.com/resharper/) is very nice to have (a free license can be requested for open source projects).
+If you using Visual Studio Community or happen to have access to a license for Visual Studio Pro, [ReSharper](https://www.jetbrains.com/resharper/) is very nice to have (a free license can be requested for open source projects).
 
 ## Mac
 
 **Help us, Mac users! How do you get started with mono development?**
 
 Both [MonoDevelop](http://monodevelop.com/Download) and [NUnit](http://nunit.com/index.php?p=download) are available for OSX from their respective websites.
-
