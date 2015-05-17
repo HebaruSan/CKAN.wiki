@@ -4,7 +4,7 @@
 
 This document aims to explain the inner workings of CKAN as well as describe the currently agreed upon workflow. Hopefully, this will reduce friction for new contributors entering CKAN development.
 
-As with anything CKAN, this document is always open to corrections and improvements. Please note that any contribution must follow the [Contribution guidelines](https://github.com/KSP-CKAN/CKAN/blob/master/CONTRIBUTING.md) and the [Code of Conduct](https://github.com/KSP-CKAN/CKAN/wiki/Code-of-Conduct).
+As with anything CKAN, this document is always open to corrections and improvements. Please note that any contribution must follow the [Contribution guidelines](https://github.com/KSP-CKAN/CKAN/blob/master/CONTRIBUTING.md) and the [Code of Conduct](https://github.com/KSP-CKAN/CKAN-support/wiki/Code-of-Conduct).
 
 Due to CKAN being actively developed this document may be incomplet or inkorrekt, some details may change or may have already changed. Hopefully the program structure remains relatively the same (or it'd be reasonable to update this).
 
@@ -119,7 +119,7 @@ The GUI client is sadly much more complicated than the command-line one, mostly 
 
 ## Setting up your development environment
 
-See also the wiki on [Build Environment](https://github.com/KSP-CKAN/CKAN/wiki/Build-Environment).
+See also the wiki on [Build Environment](https://github.com/KSP-CKAN/CKAN-support/wiki/Build-Environment).
 
 ### Linux- based operating systems
 
