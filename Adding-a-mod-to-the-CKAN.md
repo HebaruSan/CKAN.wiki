@@ -288,7 +288,7 @@ Step 1: Sign up for a GitHub account and then be logged in.
 
 Step 2: Navigate over to KSP-CKAN's NETKAN repository (or just [click](https://github.com/KSP-CKAN/NetKAN)).
 
-Step 3: Click on the "NetKAN" folder and you'll see the .netkan files for a large number of mods(or just [click][https://github.com/KSP-CKAN/NetKAN/tree/master/NetKAN]).
+Step 3: Click on the "NetKAN" folder and you'll see the .netkan files for a large number of mods(or just [click](https://github.com/KSP-CKAN/NetKAN/tree/master/NetKAN)).
 
 Step 4: Click the + (plus) icon near the top of the page above the list of files. To help find it, there's a box marked "branch: master" and next that: "NetKAN / NetKAN / +" Or here's an image: http://imgur.com/jsEjOSf
 
