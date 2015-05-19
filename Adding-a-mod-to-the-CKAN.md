@@ -18,7 +18,7 @@ You will need both of them if you want to verify your .netkan file.
 
 If you're doing the work yourself to add the mod to the CKAN: thank you. Here's a straightforward guide to get you on the way:
 
-Step 1. Create the netkan file. Start by finding the guide that matches the hosting solution the mod uses.
+Step 1. Create the metadata file. Start by finding the guide that matches the hosting solution the mod uses.
 - Mods on KerbalStuff can start [here](#kerbalstuff-guide)
 - Mods on GitHub can start [here](#github-guide) (Mods on KerbalStuff and GitHub should follow the KerbalStuff guide)
 - Mods on neither KerbalStuff nor GitHub can start [here](#other-host-guide)
@@ -96,7 +96,7 @@ If the mod has "Dependencies or Recommended Companion Mods", see the [section](#
 
 If the mod uses a hosting solution other than KerbalStuff or Github, it might still be possible to include it in the CKAN as long as the hosting allows automated downloads and you are willing to fill in a little bit of information.
 
-Copy paste the following into a new file titled <identifier>.netkan (see later for how to choose an identifier):
+Copy paste the following into a new file titled <identifier>.ckan (see later for how to choose an identifier):
 
     {
     	"spec_version": 1,
@@ -113,7 +113,7 @@ Copy paste the following into a new file titled <identifier>.netkan (see later f
 
 Please make sure that automated downloads are possible *and* allowed by the hosting solution.
 
-The "spec_version" is the version of the .netkan file language, you should not change this.
+The "spec_version" is the version of the .ckan file language, you should not change this.
 
 You need to change `<identifier>` to a short, unique, name for the mod that will identify the mod inside the system (end users will not see this name). It must contain only alphanumeric characters (no spaces, no punctuation, no special characters) and it must match the name of the directory that you wish to copy to GameData. Ex: A mod titled "My first ever mod!! I'm so great!$##" that installs to "BestModEver" should have the identifier "BestModEver" because that's where the mod installs to.
 
