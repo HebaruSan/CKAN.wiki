@@ -44,7 +44,7 @@ Copy paste the following into a new file titled <identifier>.netkan (see later f
 
 The "spec_version" is the version of the .netkan file language, you should not change this.
 	
-You need to change `<identifier>` to a short, unique, name for the mod that will identify the mod inside the system (end users will not see this name). It must contain only alphanumeric characters (no spaces, no punctuation, no special characters) and it must match the name of the directory that you wish to copy to GameData. Ex: A mod titled "My first ever mod!! I'm so great!$##" that installs to "BestModEver" should have the identifier "BestModEver" because that's where the mod installs to.
+You need to change `<identifier>` to a short, unique, name for the mod that will identify the mod inside the system (end users will not see this name). It must contain only alphanumeric characters (no spaces, no punctuation, no special characters) and it must match the name of the directory that you wish to copy to GameData. Ex: A mod titled "My_first ever-mod!! I'm so great!$##" that installs to "BestModEver" should have the identifier "BestModEver" because that's where the mod installs to.
 
 **This is very important so it will be repeated: the identifier *should* be the same name as the directory you wish to copy to GameData**: if this is not the case, you will need to add more information into the .netkan file in order to tell CKAN where to install files to. See the "Special Installations" [section](#special-installations).
 
@@ -74,7 +74,7 @@ Copy paste the following into a new file titled <identifier>.netkan (see later f
 
 The "spec_version" is the version of the .netkan file language, you should not change this.
 
-You need to change `<identifier>` to a short, unique, name for the mod that will identify the mod inside the system (end users will not see this name). It must contain only alphanumeric characters (no spaces, no punctuation, no special characters) and it must match the name of the directory that you wish to copy to GameData. Ex: A mod titled "My first ever mod!! I'm so great!$##" that installs to "BestModEver" should have the identifier "BestModEver" because that's where the mod installs to.
+You need to change `<identifier>` to a short, unique, name for the mod that will identify the mod inside the system (end users will not see this name). It must contain only alphanumeric characters (no spaces, no punctuation, no special characters) and it must match the name of the directory that you wish to copy to GameData. Ex: A mod titled "My_first ever-mod!! I'm so great!$##" that installs to "BestModEver" should have the identifier "BestModEver" because that's where the mod installs to.
 
 **This is very important so it will be repeated: the identifier *should* be the same name as the directory you wish to copy to GameData**: if this is not the case, you will need to add more information into the .netkan file in order to tell CKAN where to install files to. See the "Special Installations" (section)[#special-installations).
 	
@@ -115,7 +115,7 @@ Please make sure that automated downloads are possible *and* allowed by the host
 
 The "spec_version" is the version of the .ckan file language, you should not change this.
 
-You need to change `<identifier>` to a short, unique, name for the mod that will identify the mod inside the system (end users will not see this name). It must contain only alphanumeric characters (no spaces, no punctuation, no special characters) and it must match the name of the directory that you wish to copy to GameData. Ex: A mod titled "My first ever mod!! I'm so great!$##" that installs to "BestModEver" should have the identifier "BestModEver" because that's where the mod installs to.
+You need to change `<identifier>` to a short, unique, name for the mod that will identify the mod inside the system (end users will not see this name). It must contain only alphanumeric characters (no spaces, no punctuation, no special characters) and it must match the name of the directory that you wish to copy to GameData. Ex: A mod titled "My_first ever-mod!! I'm so great!$##" that installs to "BestModEver" should have the identifier "BestModEver" because that's where the mod installs to.
 
 **This is very important so it will be repeated: the identifier *should* be the same name as the directory you wish to copy to GameData**: if this is not the case, you will need to add more information into the .netkan file in order to tell CKAN where to install files to. See the "Special Installations" (section)[#special-installations).
 
