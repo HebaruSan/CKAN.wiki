@@ -284,7 +284,7 @@ You can also check out the [forum thread](http://forum.kerbalspaceprogram.com/th
 
 KerbalStuff and GitHub-hosted mods will upload .netkan files to /KSP-CKAN/NetKAN while mods hosted elsewhere will upload .ckan files to /KSP-CKAN/CKAN-meta -- this example will use a .netkan example (a .ckan will just change the relevant parts).
 
-Submitting files via pull requests makes things a little easier on our end. Here's the easiest way to submit one simply using a web browser. We'll be assuming you've followed the earlier sections of this wiki and are now submitting a .netkan file.
+Submitting files via pull requests makes things a little easier on our end. Here's the easiest way to submit one simply using a web browser.
 
 Step 1: Sign up for a GitHub account and then be logged in.
 
