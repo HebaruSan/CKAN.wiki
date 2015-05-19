@@ -56,7 +56,7 @@ The "x_netkan_license_ok" relates to the CKAN bots checking KerbalStuff's API fo
 
 If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-avc-support)
 
-If the mod has "Dependencies or Recommended Companion Mods", see the [section](#dependencies-or-recommended-companion-mods) with that title, if not you can move on to the [Verifying Netkan Files][#verifying-netkan-files] section.
+If the mod has "Dependencies or Recommended Companion Mods", see the [section](#dependencies-or-recommended-companion-mods) with that title, if not you can move on to the [Verifying Netkan Files](#verifying-netkan-files) section.
 
 ## GitHub guide
 
@@ -90,7 +90,7 @@ Besides when KSP updates though, the mod should remain up to date when new versi
 
 If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-avc-support)
 
-If the mod has "Dependencies or Recommended Companion Mods", see the [section](#dependencies-or-recommended-companion-mods) with that title, if not you can move on to the (Verifying Netkan Files)[#verifying-netkan-files] section.
+If the mod has "Dependencies or Recommended Companion Mods", see the [section](#dependencies-or-recommended-companion-mods) with that title, if not you can move on to the [Verifying Netkan Files](#verifying-netkan-files) section.
 
 ## Other Host Guide
 
@@ -131,7 +131,7 @@ Our bots will not be able to pick up new releases automatically for these mods. 
 
 If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-avc-support)
 
-If the mod has "Dependencies or Recommended Companion Mods", see the [section](#dependencies-or-recommended-companion-mods) with that title, if not you can move on to the (Verifying Netkan Files)[#verifying-netkan-files] section.
+If the mod has "Dependencies or Recommended Companion Mods", see the [section](#dependencies-or-recommended-companion-mods) with that title, if not you can move on to the [Verifying Netkan Files](#verifying-netkan-files) section.
 
 ## KSP-AVC support
 
