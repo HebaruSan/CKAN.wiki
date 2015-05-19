@@ -185,7 +185,7 @@ If the mod has some more elaborate installation instructions, you can simply use
 
         "install": [
             {
-                "find"       : "GameData/MyAuthorName/ModName",
+                "file"       : "GameData/MyAuthorName/ModName",
                 "install_to" : "GameData"
             }
         ]
@@ -195,11 +195,11 @@ You can have multiple install sections, if you need to install multiple parts:
 
         "install": [
             {
-                "find"       : "GameData/MyAuthorName/ModName",
+                "file"       : "GameData/MyAuthorName/ModName",
                 "install_to" : "GameData"
             },
             {
-                "find"       : "GameData/TextureReplacer",
+                "file"       : "GameData/TextureReplacer",
                 "install_to" : "GameData",
                 "comment"    : "TextureReplacer configs for MyMod"
             }
