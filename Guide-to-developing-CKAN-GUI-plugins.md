@@ -5,7 +5,7 @@ This guide uses code from the [WebBrowser plugin sample](https://github.com/Alex
 **Setting up your development environment**
 
 Windows users should use the latest available Visual Studio version (free edition is fine), Linux/ OSX users should use [MonoDevelop](http://www.monodevelop.com/).
-Compiling CKAN plugins requires the same setup as CKAN itself, so please follow [this cross- platform CKAN build guide](https://github.com/KSP-CKAN/CKAN-support/wiki/Build-Environment) to finish setting everyting up.
+Compiling CKAN plugins requires the same setup as CKAN itself, so please follow [[this cross- platform CKAN build guide|Build-Environment]] to finish setting everyting up.
 
 **Creating a new project**
 
@@ -88,6 +88,6 @@ public override void Deinitialize()
 }
 ```
 
-That's it, you now have a working CKAN plugin that you can publish on the forums for rep. If you have any questions or encounter any difficulties, [post an issue here](https://github.com/KSP-CKAN/CKAN-support/issues/new) and tag @AlexanderDzhoganov.
+That's it, you now have a working CKAN plugin that you can publish on the forums for rep. If you have any questions or encounter any difficulties, [post an issue here](https://github.com/KSP-CKAN/CKAN/issues/new) and tag @AlexanderDzhoganov.
 
 More plugin samples can be found [here](https://github.com/AlexanderDzhoganov/CKAN-GUI-plugin-samples).

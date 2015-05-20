@@ -32,4 +32,5 @@ chmod 755 ckan.exe
 # Start ckan
 ./ckan.exe
 ```
-For more information on using the client look at: https://github.com/KSP-CKAN/CKAN-support/wiki/User-guide#using-the-client
+
+More information on [[using the client|User guide]] is also available.
