@@ -13,14 +13,14 @@ Because CKAN knows which version of KSP you're running and the dependencies of t
 
 We would *love* to be able to detect and index new releases from Curse, but Curse does not provide an API that we can access to do so.
 
-If you're from Curse, then please [hop on our IRC channel](http://webchat.esper.net/?channels=ckan), or [open an issue](https://github.com/KSP-CKAN/CKAN-support/issues/new), and say hi!
+If you're from Curse, then please [hop on our IRC channel](http://webchat.esper.net/?channels=ckan), or [open an issue](https://github.com/KSP-CKAN/CKAN/issues/new), and say hi!
 
 ### I want the newest version of mod X but CKAN only provide the previous one
-CKAN employ bots to regularly check for updates of the indexed mods. Sometimes this doesn't work as good or fast as one might hope. As a standard you will be able to see the update within hours of it hitting the repository the bots check for info (normally Github or Kerbalstuff). Some mods are maintained via other solutions and if that is the case it might be longer before CKAN indexes the new version. If you have seen a mod go without updates for a prolonged period of time even though a new version is available please [tell us](https://github.com/KSP-CKAN/CKAN-support/issues).
+CKAN employ bots to regularly check for updates of the indexed mods. Sometimes this doesn't work as well or fast as one might hope. Normally you will be able to see the update within hours of it hitting the repository the bots check for info (normally Github or Kerbalstuff). Some mods are maintained via other solutions and if that is the case it might be longer before CKAN indexes the new version. If you have seen a mod go without updates for a prolonged period of time even though a new version is available please [tell us](https://github.com/KSP-CKAN/CKAN/issues/new).
 
 ### How do mods become available via the CKAN?
 
-They need to be indexed using a simple metadata file. These metadata files are hosted on the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository: anyone can contribute to it to make more mods available (but please only do so with the consent of the mod's authors).
+They need to be indexed using a simple metadata file. These metadata files are hosted on the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository: anyone can contribute to it to make more mods available (when possible, it's courteous to inform a mod author that you're adding it).
 
 For mods that are distributed through a site that gives us API access, this can be as simple as writing only a few lines. See [[adding a mod to the CKAN]] for more information.
 
