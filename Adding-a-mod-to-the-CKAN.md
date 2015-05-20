@@ -10,7 +10,7 @@ You can also check out the [forum thread](http://forum.kerbalspaceprogram.com/th
 
 ## Before you start
 
-It's recommended that you go to the [CKAN release page](https://github.com/KSP-CKAN/CKAN/releases) and download the latest `ckan.exe` and to [CKAN-nightly](https://github.com/KSP-CKAN/CKAN-nightly/releases) to get the latest `netkan.exe`. These utilities require *only* a Mono/.NET 4.0 environment to run, and hence are compatible with Windows, Linux, and Mac!
+It's recommended that you go to the [CKAN release page](https://github.com/KSP-CKAN/CKAN/releases) and download the latest `ckan.exe` and to [CKAN-nightly](https://github.com/KSP-CKAN/CKAN-nightly/releases) to get the latest `netkan.exe`. These utilities require a Mono/.NET 4.0 environment (and libcurl on linux/mac) to run, and hence are compatible with Windows, Linux, and Mac!
 
 You will need both of them if you want to verify your .netkan file.
 
