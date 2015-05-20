@@ -1,4 +1,4 @@
-This page is a wiki; please feel free to contribute, and **be bold** with your edits! Test
+This page is a wiki; please feel free to contribute, and **be bold** with your edits!
 
 Adding a mod to the CKAN is simply a matter of writing a small [JSON](http://en.wikipedia.org/wiki/JSON) file to describe the mod, its relationship with other mods, and the installation process. If you're releasing on KerbalStuff, or if the mod is packaged in the usual fashion, then the process is even easier!
 
