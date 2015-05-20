@@ -14,4 +14,8 @@ Obviously you'll need access to `jenkins-slave-1` to do this. Contact nlight or 
 
 ## Restarting docker slaves
 
-You'll need jenkins admin access (login via gitub, *hopefully* all contributors just have this) and can restart the docker processes at http://ci.ksp-ckan.org:8080/docker-plugin/server/Docker%20Slave%201/ .
+You'll need jenkins admin access (login will auth you via github), and can restart the docker processes at http://ci.ksp-ckan.org:8080/docker-plugin/server/Docker%20Slave%201/ .
+
+## Giving people admin access
+
+http://ci.ksp-ckan.org:8080/configureSecurity/ and add their username to the list.
