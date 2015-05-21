@@ -39,7 +39,10 @@ Copy paste the following into a new file titled <identifier>.netkan (see later f
         "spec_version" : 1,
         "identifier"   : "<identifier>",
         "$kref"        : "#/ckan/kerbalstuff/<ksid>",
-        "x_netkan_license_ok": true
+        "x_netkan_license_ok": true,
+        "resources": {
+            "homepage": "<url>",
+        }
     }
 
 The "spec_version" is the version of the .netkan file language, you should not change this.
@@ -53,6 +56,8 @@ The `<ksid>` should be replaced with the KerbalStuff ID of the mod. This is an i
 	kerbalstuff.com/mod/<ksid>/YourModName
 
 The "x_netkan_license_ok" relates to the CKAN bots checking KerbalStuff's API for licensing information. There should be no need to change this.
+
+"resources" conveys extra information to the CKAN clients that users can see. The most useful of which is "homepage" which should be changed to the best source of information regarding the mod (usually the mod's KSP thread)
 
 If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-avc-support)
 
@@ -69,7 +74,10 @@ Copy paste the following into a new file titled <identifier>.netkan (see later f
         "name"         : "User-friendly name for the mod",
         "abstract"     : "A short description of what the mod does",
         "license"      : "CC-BY-4.0",
-        "ksp_version"  : "1.0.2"
+        "ksp_version"  : "1.0.2",
+		"resources": {
+            "homepage": "<url>",
+        }
     }
 
 The "spec_version" is the version of the .netkan file language, you should not change this.
@@ -87,6 +95,8 @@ You will also have to choose the appropriate license that the mod is under for "
 Remember, you will have to update the .netkan with the newest `ksp_version` manually when KSP updates, since Github can't provide us with this information.
 
 Besides when KSP updates though, the mod should remain up to date when new versions of the mod are released.
+
+"resources" conveys extra information to the CKAN clients that users can see. The most useful of which is "homepage" which should be changed to the best source of information regarding the mod (usually the mod's KSP thread)
 
 If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-avc-support)
 
@@ -107,6 +117,10 @@ Copy paste the following into a new file titled `<identifier>.ckan` (see later f
       	"version"	  : "1.2.3",
 		"ksp_version" : "1.0.2",
       	"license"	  : "GPL-3.0",
+		
+        "resources": {
+            "homepage": "<url>",
+        },		
         
       	"download": "http://www.direct-link.to/mod-zip-file.zip"
     }
@@ -125,7 +139,9 @@ Each version of the mod will require manually editing to the new "version" and e
 
 You will also have to choose the appropriate license that the mod is under for "license"
 
-Each version of the mod will require manually inputting the "download" location.
+"resources" conveys extra information to the CKAN clients that users can see. The most useful of which is "homepage" which should be changed to the best source of information regarding the mod (usually the mod's KSP thread)
+
+Each version of the mod will require manually inputting the "download" location. This needs to be a direct link to the mod's .zip
 
 Our bots will not be able to pick up new releases automatically for these mods. Therefore mods not hosted on KerbalStuff or GitHub should submit the .ckan files to the CKAN-meta repository.
 
