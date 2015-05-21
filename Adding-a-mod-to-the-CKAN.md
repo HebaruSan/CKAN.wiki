@@ -41,7 +41,7 @@ Copy paste the following into a new file titled <identifier>.netkan (see later f
         "$kref"        : "#/ckan/kerbalstuff/<ksid>",
         "x_netkan_license_ok": true,
         "resources": {
-            "homepage": "<url>",
+            "homepage": "<url>"
         }
     }
 
@@ -76,7 +76,7 @@ Copy paste the following into a new file titled <identifier>.netkan (see later f
         "license"      : "CC-BY-4.0",
         "ksp_version"  : "1.0.2",
 		"resources": {
-            "homepage": "<url>",
+            "homepage": "<url>"
         }
     }
 
@@ -119,7 +119,7 @@ Copy paste the following into a new file titled `<identifier>.ckan` (see later f
       	"license"	  : "GPL-3.0",
 		
         "resources": {
-            "homepage": "<url>",
+            "homepage": "<url>"
         },		
         
       	"download": "<download_url>"
