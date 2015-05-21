@@ -40,9 +40,6 @@ Copy paste the following into a new file titled <identifier>.netkan (see later f
         "identifier"   : "<identifier>",
         "$kref"        : "#/ckan/kerbalstuff/<ksid>",
         "x_netkan_license_ok": true,
-        "resources": {
-            "homepage": "<url>"
-        }
     }
 
 The "spec_version" is the version of the .netkan file language, you should not change this.
@@ -75,9 +72,6 @@ Copy paste the following into a new file titled <identifier>.netkan (see later f
         "abstract"     : "A short description of what the mod does",
         "license"      : "CC-BY-4.0",
         "ksp_version"  : "1.0.2",
-		"resources": {
-            "homepage": "<url>"
-        }
     }
 
 The "spec_version" is the version of the .netkan file language, you should not change this.
@@ -117,11 +111,6 @@ Copy paste the following into a new file titled `<identifier>.ckan` (see later f
       	"version"	  : "1.2.3",
 		"ksp_version" : "1.0.2",
       	"license"	  : "GPL-3.0",
-		
-        "resources": {
-            "homepage": "<url>"
-        },		
-        
       	"download": "<download_url>"
     }
 
