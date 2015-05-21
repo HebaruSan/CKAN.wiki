@@ -122,7 +122,7 @@ Copy paste the following into a new file titled `<identifier>.ckan` (see later f
             "homepage": "<url>",
         },		
         
-      	"download": "http://www.direct-link.to/mod-zip-file.zip"
+      	"download": "<download_url>"
     }
 
 Please make sure that automated downloads are possible *and* allowed by the hosting solution.
@@ -141,7 +141,7 @@ You will also have to choose the appropriate license that the mod is under for "
 
 "resources" conveys extra information to the CKAN clients that users can see. The most useful of which is "homepage" which should be changed to the best source of information regarding the mod (usually the mod's KSP thread)
 
-Each version of the mod will require manually inputting the "download" location. This needs to be a direct link to the mod's .zip
+Each version of the mod will require manually inputting the "download" location. Simply replace `<download_url>` with the direct link to the mod's .zip
 
 Our bots will not be able to pick up new releases automatically for these mods. Therefore mods not hosted on KerbalStuff or GitHub should submit the .ckan files to the CKAN-meta repository.
 
