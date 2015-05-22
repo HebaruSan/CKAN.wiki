@@ -71,7 +71,7 @@ Copy paste the following into a new file titled <identifier>.netkan (see later f
         "license"      : "CC-BY-4.0",
         "ksp_version"  : "1.0.2",
 	"resources": {
-            "homepage": "<url>",
+            "homepage": "<url>"
         }
     }
 
@@ -113,7 +113,7 @@ Copy paste the following into a new file titled `<identifier>.ckan` (see later f
 		"ksp_version" : "1.0.2",
       	"license"	  : "GPL-3.0",
 	"resources": {
-            "homepage": "<url>",
+            "homepage": "<url>"
         },
       	"download": "<download_url>"
     }
