@@ -23,7 +23,7 @@ Step 1. Create the metadata file. Start by finding the guide that matches the ho
 - Mods on GitHub can start [here](#github-guide) (Mods on KerbalStuff and GitHub should follow the KerbalStuff guide)
 - Mods on neither KerbalStuff nor GitHub can start [here](#other-host-guide)
 
-Step 2. Verify the netkan file. See [Verifying Metadata Files section](#verifying-metadata-files)
+Step 2. Verify the metadata file. See [Verifying Metadata Files section](#verifying-metadata-files)
 
 Step 3. Submit the mod to the CKAN repository. See [Submitting section](#submitting)
 
