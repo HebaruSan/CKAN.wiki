@@ -249,9 +249,9 @@ If that worked, great! The mod is now officially compatible with the CKAN: the n
 
 ## Submitting
 
-Mods on KerbalStuff and GitHub: If you've got everything working, then [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) and include a copy of the .netkan! If you're familiar with git and github, then we love pull-requests even more!
+Mods on KerbalStuff and GitHub and created both a .netkan and .ckan: If you've got everything working, then [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) and include a copy of the .netkan! If you're familiar with git and github, then we love pull-requests even more!
 
-Mods on neither KerbalStuff nor GitHub: 
+Mods on neither KerbalStuff nor GitHub and created only a .ckan: 
 If you've got everything working, then [open an issue on the CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta/issues/new) and include a copy of the .ckan! If you're familiar with git and github, then we love pull-requests even more!
 
 Not sure what pull-requests are but want to learn? See the [Pull Requests section](#pull-requests)
