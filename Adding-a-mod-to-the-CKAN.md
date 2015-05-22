@@ -39,7 +39,7 @@ Copy paste the following into a new file titled <identifier>.netkan (see later f
         "spec_version" : 1,
         "identifier"   : "<identifier>",
         "$kref"        : "#/ckan/kerbalstuff/<ksid>",
-        "x_netkan_license_ok": true,
+        "x_netkan_license_ok": true
     }
 
 The "spec_version" is the version of the .netkan file language, you should not change this.
@@ -53,8 +53,6 @@ The `<ksid>` should be replaced with the KerbalStuff ID of the mod. This is an i
 	kerbalstuff.com/mod/<ksid>/YourModName
 
 The "x_netkan_license_ok" relates to the CKAN bots checking KerbalStuff's API for licensing information. There should be no need to change this.
-
-"resources" conveys extra information to the CKAN clients that users can see. The most useful of which is "homepage" which should be changed to the best source of information regarding the mod (usually the mod's KSP thread)
 
 If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-avc-support)
 
@@ -72,6 +70,9 @@ Copy paste the following into a new file titled <identifier>.netkan (see later f
         "abstract"     : "A short description of what the mod does",
         "license"      : "CC-BY-4.0",
         "ksp_version"  : "1.0.2",
+	"resources": {
+            "homepage": "<url>",
+        }
     }
 
 The "spec_version" is the version of the .netkan file language, you should not change this.
@@ -111,6 +112,9 @@ Copy paste the following into a new file titled `<identifier>.ckan` (see later f
       	"version"	  : "1.2.3",
 		"ksp_version" : "1.0.2",
       	"license"	  : "GPL-3.0",
+	"resources": {
+            "homepage": "<url>",
+        },
       	"download": "<download_url>"
     }
 
