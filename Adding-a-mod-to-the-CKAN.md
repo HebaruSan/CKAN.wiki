@@ -70,7 +70,7 @@ Copy paste the following into a new file titled <identifier>.netkan (see later f
         "abstract"     : "A short description of what the mod does",
         "license"      : "CC-BY-4.0",
         "ksp_version"  : "1.0.2",
-	"resources": {
+        "resources": {
             "homepage": "<url>"
         }
     }
@@ -112,7 +112,7 @@ Copy paste the following into a new file titled `<identifier>.ckan` (see later f
       	"version"	  : "1.2.3",
 		"ksp_version" : "1.0.2",
       	"license"	  : "GPL-3.0",
-	"resources": {
+        "resources": {
             "homepage": "<url>"
         },
       	"download": "<download_url>"
