@@ -16,6 +16,7 @@
 - [[New Developers' Guide]]
 - [[Developers' Guide]]
 - [[Returning developers information]]
+- [[Issues workflow]]
 - [[Workflow]]
 - [[Logging and user interaction]]
 - [[Releasing a new CKAN client]]
