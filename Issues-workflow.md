@@ -77,7 +77,7 @@ If a bug or feature is only relevant to a particular OS, it should be tagged. If
 A lot of code-related issues fall into two neat categories:
 
 * bug - Something that isn't working how we'd like it to
-* enhancement - Something we'd like to do that does't exist yet
+* enhancement - Something we'd like to do that doesn't exist yet
 
 ### Newbie friendly
 
