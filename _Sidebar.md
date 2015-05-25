@@ -18,6 +18,7 @@
 - [[Returning developers information]]
 - [[Issues workflow]]
 - [[Workflow]]
+- [[Metadata labeling guide]]
 - [[Logging and user interaction]]
 - [[Releasing a new CKAN client]]
 - [[Checkpoint]], our IRC bot
