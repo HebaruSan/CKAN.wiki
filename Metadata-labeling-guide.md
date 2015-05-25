@@ -16,6 +16,6 @@ A quick run-down of what the different labels mean in [NetKAN](https://github.co
 
 ## Meta labels
 
-- blocked-on-other - something outside of our control is blocking the issue/PR, such as a non-supported file host
-- blocked-on-ckan-feature - something in our control is blocking the issue/PR, such as the mod wanting to overwrite
+- Blocked-on-other - something outside of our control is blocking the issue/PR, such as a non-supported file host
+- Blocked-on-ckan-feature - something in our control is blocking the issue/PR, such as the mod wanting to overwrite
 - Critical - indicates that something broke horribly and must be fixed before anything else, used sparingly
