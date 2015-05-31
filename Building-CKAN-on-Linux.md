@@ -4,34 +4,17 @@ Building CKAN from master is very simple, but may be non- obvious to new users. 
 
 Build-requirements for the various platforms, including Linux, are [here](https://github.com/KSP-CKAN/CKAN-support/wiki/Build-Environment).
 
-*1) Clone the neccessary repositories*
+*1) Clone the repo:*
 
 ```
-git clone --depth=1 https://github.com/KSP-CKAN/CKAN-core.git CKAN-core
-git clone --depth=1 https://github.com/KSP-CKAN/CKAN-GUI.git CKAN-GUI
-git clone --depth=1 https://github.com/KSP-CKAN/CKAN-cmdline.git CKAN-cmdline
+git clone https://github.com/KSP-CKAN/CKAN```
+cd CKAN
 ```
 
-*2) Build the code*
+*2) Type make:*
 
 ```
-cd CKAN-core
-sh build.sh
-cd ../CKAN-cmdline
-sh build.sh
-cd ..
+make
 ```
 
-If nothing failed, the new `ckan.exe` will reside in the current working directory.
-
-The procedure for building NetKAN is very similar:
-```
-git clone --depth=1 https://github.com/KSP-CKAN/CKAN-core.git CKAN-core
-git clone --depth=1 https://github.com/KSP-CKAN/CKAN-netkan.git CKAN-netkan
-
-cd CKAN-core
-sh build.sh
-cd ../CKAN-netkan
-sh build.sh
-cd ..
-```
+If nothing failed, the new `ckan.exe` will reside in the current working directory. You can also `make test` to build with tests.
