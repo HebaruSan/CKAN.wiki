@@ -216,7 +216,7 @@ You can have multiple install sections, if you need to install multiple parts an
                 "comment"    : "This would be TextureReplacer configs for MyMod"
             },
             {
-                "file"       : "Ships",
+                "file"       : "Extras/Ships",
                 "install_to" : "Ships",
                 "comment"    : "This would correctly install ships from the mod"
             }
