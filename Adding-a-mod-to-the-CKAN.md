@@ -185,7 +185,7 @@ You can do exactly the same with `recommends` and `suggests`:
 
 ## Special Installations
 
-If the mod has some more elaborate installation instructions, you can simply use an "install stanza" to make sure everything ends up in the right place. The simplest case is when the mod name is different from the directory you need to install; for example, if you group all the mods into a single directory with the author name:
+If the mod has some more elaborate installation instructions, you can use an "install stanza" to make sure everything ends up in the right place. The simplest case is when the mod name is different from the directory you need to install; for example, if you group all the mods into a single directory with the author name:
 
     {
         "spec_version" : 1,
@@ -194,23 +194,31 @@ If the mod has some more elaborate installation instructions, you can simply use
 
         "install": [
             {
-                "file"       : "GameData/MyAuthorName/ModName",
+                "file"       : "GameData/MyAuthorName",
                 "install_to" : "GameData"
             }
         ]
     }
 
-You can have multiple install sections, if you need to install multiple parts:
+So in this case if a .zip file has a path to the mod of "GameData/MyAuthorName/MyMod" the "MyMod" folder will be installed to the user as "GameData/MyAuthorName/MyMod". In some cases directory structures aren't important. For example if the .zip file has a path to the mod of "hello/world/MyMod" then you would want "file" : "hello/world/MyMod" so that the "MyMod" folder from the zip is installed directly to the "GameData" folder for the user.
+
+You can have multiple install sections, if you need to install multiple parts and have ship files to copy:
 
         "install": [
             {
-                "file"       : "GameData/MyAuthorName/ModName",
-                "install_to" : "GameData"
+                "file"       : "GameData/MyAuthorName/MyMod",
+                "install_to" : "GameData",
+                "comment"    : "This is the main install for MyMod"
             },
             {
                 "file"       : "GameData/TextureReplacer",
                 "install_to" : "GameData",
-                "comment"    : "TextureReplacer configs for MyMod"
+                "comment"    : "This would be TextureReplacer configs for MyMod"
+            },
+            {
+                "file"       : "Ships",
+                "install_to" : "Ships",
+                "comment"    : "This would correctly install ships from the mod"
             }
         ]
 
