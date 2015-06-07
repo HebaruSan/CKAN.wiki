@@ -2,6 +2,12 @@
 
 This page is a wiki; please feel free to contribute, and **be bold** with your edits!
 
+### Can I import/export my list of mods?
+
+Yes! You should find a `CKAN/installed-default.ckan` file under your KSP directory. This contains everything you've currently got installed. If you're using a recent CKAN release, you can also use `File -> Export Installed Mods...` from the GUI, allowing you to export a file to a location of your choice.
+
+To re-install all the mods, you can use `File -> Install from .ckan` in the GUI, or `ckan install -c installed-default.ckan` from the command-line.
+
 ### Why do I need the CKAN? Can't I just go to the forums/Curse/KerbalStuff to download mods?
 
 If you're a human, yes. However, the CKAN can also install, manage, and upgrade your mods automatically with just a few clicks. Installing a mod, or collection of mods, becomes as easy as ticking some boxes on the client and hitting "install".
