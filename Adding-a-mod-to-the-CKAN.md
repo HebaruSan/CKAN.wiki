@@ -140,7 +140,9 @@ Our bots will not be able to pick up new releases automatically for these mods. 
 
 If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-avc-support)
 
-If the mod has "Dependencies or Recommended Companion Mods", see the [section](#dependencies-or-recommended-companion-mods) with that title, if not you can move on to the [Verifying Metadata Files](#verifying-metadata-files) section.
+If the mod has "Dependencies or Recommended Companion Mods", see the [section](#dependencies-or-recommended-companion-mods) with that title.
+
+If everything seems in order, you're ready to verify your .ckan file and you can move on to the [Verifying Metadata Files](#verifying-metadata-files) section.
 
 ## KSP-AVC support
 
@@ -235,7 +237,7 @@ The paths are resolved as follows:
 
 ## Verifying Metadata Files
 
-**Start here if you created a .netkan file**
+**Start here if you created a .netkan file (if the mod is hosted on KerbalStuff or GitHub)**
 
 You've created the .netkan file, and now you need test to see if it works. You'll be using the `netkan.exe` utility which will verify the file and generate the metadata for the mod. This is a command-line only program, and you can run it simply by providing the module's name:
 
@@ -245,7 +247,7 @@ This will produce a `.ckan` file (the mod's metadata) in the same directory. You
 
 Having inflated the metadata using the `netkan` tool, you can try installing the mod:
 
-**Start here if you created a .ckan file**
+**Start here if you created a .ckan file (if the mod isn't hosted on KerbalStuff or Github)**
 
 You can use the `ckan` GUI to test installing the mod: `File -> Install from .ckan`
 
