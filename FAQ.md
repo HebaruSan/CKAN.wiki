@@ -8,6 +8,23 @@ Yes! You should find a `CKAN/installed-default.ckan` file under your KSP directo
 
 To re-install all the mods, you can use `File -> Install from .ckan` in the GUI, or `ckan install -c installed-default.ckan` from the command-line.
 
+### CKAN says my KSP directory isn't valid, I'm pretty sure it is. Help!
+
+The CKAN checks for two things to determine if a KSP directory is "valid" or not:
+
+- It must have a `GameData` directory inside it.
+- It must have a `readme.txt` with a KSP-like `Version` line in it.
+
+Usually when a directory is considered invalid, it's missing the `readme.txt` file, or that file has been overwritten. You can get away with replacing the `readme.txt` with just the following if yours is missing:
+
+```
+Version 1.0.2
+```
+
+### Why does the CKAN insist on a readme file with the KSP version?
+
+Believe it or not, this is the most reliable way to find your KSP version number, regardless of platform or build status.
+
 ### Why do I need the CKAN? Can't I just go to the forums/Curse/KerbalStuff to download mods?
 
 If you're a human, yes. However, the CKAN can also install, manage, and upgrade your mods automatically with just a few clicks. Installing a mod, or collection of mods, becomes as easy as ticking some boxes on the client and hitting "install".
