@@ -25,6 +25,10 @@ Version 1.0.2
 
 Believe it or not, this is the most reliable way to find your KSP version number, regardless of platform or build status.
 
+### I've indexed my mod on the CKAN. Is there a graphic I can use to show this?
+
+Yes! Try this one: [![](https://github.com/KSP-CKAN/CKAN/blob/master/GUI/assets/ckan-indexed-100.png)](https://github.com/KSP-CKAN/CKAN/blob/master/GUI/assets/ckan-indexed-100.png)
+
 ### Why do I need the CKAN? Can't I just go to the forums/Curse/KerbalStuff to download mods?
 
 If you're a human, yes. However, the CKAN can also install, manage, and upgrade your mods automatically with just a few clicks. Installing a mod, or collection of mods, becomes as easy as ticking some boxes on the client and hitting "install".
