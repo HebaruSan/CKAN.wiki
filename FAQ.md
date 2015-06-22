@@ -15,7 +15,7 @@ The CKAN checks for two things to determine if a KSP directory is "valid" or not
 - It must have a `GameData` directory inside it.
 - It must have a `readme.txt` with a KSP-like `Version` line in it.
 
-Usually when a directory is considered invalid, it's missing the `readme.txt` file, or that file has been overwritten. You can get away with replacing the `readme.txt` with just the following if yours is missing:
+Usually when a directory is considered invalid, it's missing the `readme.txt` file, or that file has been overwritten. If you're using steam, asking your client to verify your installation can help. You can also get away with replacing the `readme.txt` with just the following if yours is missing:
 
 ```
 Version 1.0.2
