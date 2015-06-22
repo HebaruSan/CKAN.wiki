@@ -4,6 +4,14 @@ This page is a wiki; please feel free to contribute, and **be bold** with your e
 
 If your question isn't answered here, try our [IRC channel](https://www.esper.net/publicirc.php#ckan) which is often filled with helpful people! Just be patient in waiting for a response.
 
+### I'm on Windows, and get an error when I click on any mod.
+
+You could be using an older version of the .NET framework. The CKAN GUI requires [.NET 4.5](https://www.microsoft.com/en-au/download/details.aspx?id=30653) to run on Windows.
+
+### How do I run the CKAN on Linux/Mac?
+
+By using mono. Simply run `mono ckan.exe` on the command-line.
+
 ### Can I import/export my list of mods?
 
 Yes! You should find a `CKAN/installed-default.ckan` file under your KSP directory. This contains everything you've currently got installed. If you're using a recent CKAN release, you can also use `File -> Export Installed Mods...` from the GUI, allowing you to export a file to a location of your choice.
@@ -30,6 +38,10 @@ Believe it or not, this is the most reliable way to find your KSP version number
 ### I've indexed my mod on the CKAN. Is there a graphic I can use to show this?
 
 Yes! Try this one: [![](https://github.com/KSP-CKAN/CKAN/blob/master/GUI/assets/ckan-indexed-100.png)](https://github.com/KSP-CKAN/CKAN/blob/master/GUI/assets/ckan-indexed-100.png)
+
+### I've just hit the 'submit to CKAN' button on KerbalStuff. Now what?
+
+Thank you! We love getting new mods! Hitting the button sends us an automated [pull request](https://github.com/KSP-CKAN/NetKAN/pulls), although these only have the most bare-bones of details and still require a human to review and adjust, which can sometimes take a while. If you want to be that human, we have a [[detailed guide|Adding a mod to the CKAN]] for writing an indexing file that our bot can use (aka a .netkan file), although I'd also recommend hopping on our [IRC channel](https://www.esper.net/publicirc.php#ckan) if you need a hand, since that's where we coordinate most of our day-to-day efforts.
 
 ### Why do I need the CKAN? Can't I just go to the forums/Curse/KerbalStuff to download mods?
 
