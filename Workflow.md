@@ -1,35 +1,21 @@
 # Setting up the environment (Forking).
 
-The best way to work on the CKAN project is to fork the project and clone it from your own github account. The project is split into sub-repositories consisting of:
-* [CKAN-core](https://github.com/KSP-CKAN/CKAN-core/fork)
-* [CKAN-cmdline](https://github.com/KSP-CKAN/CKAN-cmdline/fork)
-* [CKAN-GUI](https://github.com/KSP-CKAN/CKAN-GUI/fork)
+The best way to work on the CKAN project is to [fork the project](https://github.com/KSP-CKAN/CKAN/fork) and clone it from your own github account. Then you can just clone the files onto your local machine:
 
-Start by forking each sub-project. If you only wish to work on a specific sub-project you can skip the others, but you will then have to manually clone them. The following assumes you have forked all of the sub-projects mentioned above. To fork the projects, you can click on the names in the list above.
-
-Go to the folder you have created, and clone each of the projects from your github account.
 ```bash
-> git clone git@github.com:github-user-name/CKAN-core.git
-> git clone git@github.com:github-user-name/CKAN-cmdline.git
-> git clone git@github.com:github-user-name/CKAN-GUI.git
+> git clone git@github.com:github-user-name/CKAN
 ```
 
-Then add CKAN as a remote upstream (using HTTPS to prevent accidental pushes) for each of the sub-projects. Starting with CKAN-core, go into the folder and execute:
+It's recommended you add the main CKAN repo as a remote upstream (using HTTPS to prevent accidental pushes):
+
 ```bash
-> git remote add upstream https://github.com/KSP-CKAN/CKAN-core.git
-```
-Next, go to the folder for CKAN-cmdline
-```bash
-> git remote add upstream https://github.com/KSP-CKAN/CKAN-cmdline.git
-```
-Finally, go to the CKAN-GUI folder
-```bash
-> git remote add upstream https://github.com/KSP-CKAN/CKAN-GUI.git
+> git remote add upstream https://github.com/KSP-CKAN/CKAN.git
 ```
 
 # Keeping up to date (Pulling)
 
-To keep your forked sub-projects up to date is pretty straight forward from here on out. For each sub-project, run the following after switching to your master branch:
+To keep your forked sub-projects up to date is pretty straight forward from here on out. Run the following after switching to your master branch:
+
 ```bash
 > git fetch upstream
 > git merge upstream/master
@@ -59,37 +45,24 @@ To git@github.com:github-user-name/CKAN-project.git
    baad2a2..1dacc06  999_fix_thing -> 999_fix_thing
 ```
 
+# Pull requests
+
+When making a pull request, please:
+
+- Make sure the pull request title is human friendly without following any links. "CKAN no longer runs slowly on Sundays (#1337)" is better than just "Fixes #1337".
+- Make sure you link any relevant issues in the body. For issues in the CKAN repo, you can just use `#1337` syntax. For issues in other repos, it's `KSP-CKAN/CKAN-meta#1337`.
+- We love you most when your pull request comes with documentation and tests. We love you most of all when your pull request is documentation and tests on existing code.
+
+When merging a pull request, make sure:
+
+- A human has tested the changes by building and running the client.
+- A human has reviewed the code.
+- They can be different humans. Hence if you've done one, but not the other, please comment this in the pull request body.
+
 # Compiling
 
 ## Linux, command-line
-Go to the folder containing all the sub-projects and create a new file called ```build.sh```
 
-Paste the following code into the file:
-```
-#!/bin/sh
-xbuild CKAN-core/CKAN-core.sln
-xbuild CKAN-cmdline/CKAN-cmdline.sln
-xbuild CKAN-GUI/CKAN-GUI.sln
+Type `make`. You'll get a `ckan.exe` and `netkan.exe` in the top level folder.
 
-nunit-console --exclude=FlakyNetwork CKAN-core/Tests/bin/Debug/Tests.dll
-nunit-console --exclude=FlakyNetwork CKAN-GUI/Tests/bin/Debug/Tests.dll
-
-chmod a+x CKAN-core/packages/ILRepack.1.25.0/tools/ILRepack.exe
-CKAN-core/packages/ILRepack.1.25.0/tools/ILRepack.exe /target:exe /out:ckan.exe CKAN-cmdline/bin/Debug/CmdLine.exe CKAN-cmdline/bin/Debug/CKAN-GUI.exe CKAN-cmdline/bin/Debug/ChinhDo.Transactions.dll CKAN-cmdline/bin/Debug/CKAN.dll CKAN-cmdline/bin/Debug/CommandLine.dll CKAN-cmdline/bin/Debug/ICSharpCode.SharpZipLib.dll CKAN-cmdline/bin/Debug/log4net.dll CKAN-cmdline/bin/Debug/Newtonsoft.Json.dll
-```
-Executing this file will build each sub-project, run the testcases (There is at the time of writing this no tests for the cmdline), and packages the result into ```ckan.exe```.
-
-# Testing
-
-Use `NUnit` to test the compiled code. This is an important step to perform before pushing code to the main repository or submitting a pull request.
-
-## Linux, command-line
-
-`NUnit` is accessible via `nunit-console`. To run the test cases, execute
-```bash
-> nunit-console /path/to/sub-project/Tests/bin/Debug/Tests.dll 
-NUnit-Console version 2.6.0.0
-...
-Tests run: 78, Errors: 0, Failures: 0, Inconclusive: 4, Time: 3.714873 seconds
-  Not run: 0, Invalid: 0, Ignored: 0, Skipped: 0
-```
+Type `make test` to make with tests.
