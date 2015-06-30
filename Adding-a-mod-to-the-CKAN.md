@@ -14,6 +14,11 @@ It's recommended that you go to the [CKAN release page](https://github.com/KSP-C
 
 You will need both `ckan.exe` and `netkan.exe` to verify a .netkan file. If you're generating a .ckan file (if the mod isn't hosted by KerbalStuff or GitHub) then you don't need `netkan.exe`.
 
+**Quick Downloads**
+
+* [`ckan.exe`](https://github.com/KSP-CKAN/CKAN/releases)
+* [`netkan.exe`](https://ckan-travis.s3.amazonaws.com/netkan.exe)
+
 ## Quickstart
 
 If you're doing the work yourself to add the mod to the CKAN: thank you. Here's a straightforward guide to get you on the way:
