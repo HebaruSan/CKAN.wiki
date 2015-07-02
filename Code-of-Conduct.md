@@ -58,6 +58,8 @@ IRC: pjf on irc.esper.net or irc.freenode.org
 
 Twitter: @pjf
 
+KSP forums: pjf
+
 Email: paul.j.fenwick (at) gmail (dot) com
 
 ## 10.‎ ‏License‭ ‬and‭ ‬attribution
