@@ -7,7 +7,7 @@ Build-requirements for the various platforms, including Linux, are [here](https:
 *1) Clone the repo:*
 
 ```
-git clone https://github.com/KSP-CKAN/CKAN```
+git clone https://github.com/KSP-CKAN/CKAN.git
 cd CKAN
 ```
 
