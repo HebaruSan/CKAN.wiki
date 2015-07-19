@@ -40,11 +40,11 @@ as well as the steps necessary to perform a complete installation. The metadata 
 
 The core of CKAN contains all the code necessary to facilitate basic package management operations such as communicating with a CKAN repository and installing modules.
 
-You can find all relevant code for this section in [master/CKAN/CKAN](https://github.com/KSP-CKAN/CKAN/tree/master/CKAN/CKAN).
+You can find all relevant code for this section in [master/CKAN/Core](https://github.com/KSP-CKAN/CKAN/tree/master/Core).
 
 [Here is a graph that contains all of the core classes and their relationships](http://i.imgur.com/o9jQxau.png). Don't be intimidated by the amount of classes, CKAN's core is very understandable when you are aware of the important stuff. So, here's the important stuff (in no particular order):
 
-#### Module ([Module.cs](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN/CKAN/Module.cs))
+#### Module ([Module.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Types/Module.cs))
 * A base class for modules. 
 * Strongly- typed representation of CKAN metadata.
 * Modules are uniquely identified by their `string identifier` field, two different mods cannot have the same identifier (this is enforced at repository level)
@@ -55,24 +55,24 @@ Console.WriteLine(mod.download);
 ```
 will print the download URL for a mod. Note that optional fields in the schema can result in `null` values, so remember to check!
 
-#### CkanModule ([Module.cs](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN/CKAN/Module.cs))
+#### CkanModule ([Module.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Types/Module.cs))
 * A concrete instance of a CKAN module.
 * Inherits from `Module` and allows converting JSON to a CkanModule and vice versa.
 * Available `CkanModule`s are generated at run-time by JSON- parsing repository- obtained .ckan metadata files and are located in the `Registry`.
 * This class will probably get merged with Module as we [phase out bundles](https://github.com/KSP-CKAN/CKAN/issues/113)
 
-#### Registry ([Registry.cs](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN/CKAN/Registry.cs))
+#### Registry ([Registry.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Registry/Registry.cs))
 * Represents a database of modules
 * The two important fields are two dictionaries - `available_modules` and `installed_modules`. Both are indexed by a module identifier. 
-* `available_modules` is a dictionary mapping a `string` module identifier to an `AvailableModule` ([AvailableModule.cs](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN/CKAN/AvailableModule.cs)) instance. This is the list of all modules currently available in the repository. `AvailableModule` is a helper class that tracks module versions. This allows multiple versions of a single mod to co-exist in the repository. A call to `AvailableModule.Latest(KSPVersion kspVersion)` will produce a CkanModule compatible with the given KSP version (or throw if no such version exists)
-* `installed_modules` tracks all CKAN installed modules. It uses the `InstalledModule`([InstalledModule.cs](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN/CKAN/InstalledModule.cs)) class which contains a list of installed files and a `Module` instance.
+* `available_modules` is a dictionary mapping a `string` module identifier to an `AvailableModule` ([AvailableModule.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Registry/AvailableModule.cs)) instance. This is the list of all modules currently available in the repository. `AvailableModule` is a helper class that tracks module versions. This allows multiple versions of a single mod to co-exist in the repository. A call to `AvailableModule.Latest(KSPVersion kspVersion)` will produce a CkanModule compatible with the given KSP version (or throw if no such version exists)
+* `installed_modules` tracks all CKAN installed modules. It uses the `InstalledModule`([InstalledModule.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Registry/InstalledModule.cs)) class which contains a list of installed files and a `Module` instance.
 
-#### RegistryManager ([RegistryManager.cs](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN/CKAN/RegistryManager.cs))
+#### RegistryManager ([RegistryManager.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Registry/RegistryManager.cs))
 * Singleton, use RegistryManager.Instance()
 * Holds the current registry and provides methods for serialization
 * In most cases you will need the `registry` field which is the current `Registry`
 
-####  ModuleInstaller ([ModuleInstaller.cs](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN/CKAN/ModuleInstaller.cs))
+####  ModuleInstaller ([ModuleInstaller.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/Registry/RegistryManager.cs))
 * Singleton, use ModuleInstaller.Instance
 * Contains all the logic for installing, updating and uninstalling modules
 * Important public functions are `IsCached`, `InstallList`, `Uninstall`
@@ -96,7 +96,7 @@ will print the download URL for a mod. Note that optional fields in the schema c
 * `OpenFileWrite` returns a `TransactionalFileWriter` object, you can use its `Stream` property to get a `FileStream` instance which you can write to.
 * Isn't actually atomic, most filesystems and/ or hardware don't support it. It just queues all operations and then executes them at once on `Commit()`
 
-#### User ([User.cs](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN/CKAN/User.cs))
+#### User ([User.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/User.cs))
 * The User class allows interaction with the User from core code
 * Works in both the command-line and GUI clients 
 * `WriteLine` displays a message to the user
@@ -110,7 +110,7 @@ We use log4net for logging.
 
 ### Command-line client
 
-The command-line client resides in [CmdLine/Main.cs](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN/CmdLine/Main.cs). This is the place to look if you wish to know how a particular feature works or if you're just starting to read the code.
+The command-line client resides in [CmdLine/Main.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Cmdline/Main.cs). This is the place to look if you wish to know how a particular feature works or if you're just starting to read the code.
 
 ### GUI client
 The GUI client is sadly much more complicated than the command-line one, mostly because 90% of it is interface code with WindowsForms and the window designs themselves. The GUI is done in Visual Studio and although there are other WindowsForms editors, they have not been tested with CKAN (tell us if they work :P). 
