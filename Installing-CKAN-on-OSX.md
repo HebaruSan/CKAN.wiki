@@ -30,6 +30,8 @@ After launching, go to the top of the CKAN window and click Settings>KSP Command
 
 to ./KSP.app/Contents/MacOS/KSP ![](http://i.imgur.com/71toxpF.png)
 
+_NOTE_: On OSX Yosemite, this needs to be `./KSP.app --args -single-instance`, per [this support issue](https://github.com/KSP-CKAN/CKAN/issues/1326#issuecomment-125541306).
+
 You can verify that this is the correct path by going to your Kerbal Space Program folder, usually /Users/username/Library/Application Support/Steam/SteamApps/common/Kerbal Space Program ![](http://i.imgur.com/VU52ZUb.png)
 
 Right clicking KSP and choosing "Show Package Contents" ![](http://i.imgur.com/1dPO5fs.png)
