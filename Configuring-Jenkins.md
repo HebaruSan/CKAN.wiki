@@ -12,6 +12,11 @@ jenkins-slave-1~# docker.io commit (somehash) jenkins-1
 
 Obviously you'll need access to `jenkins-slave-1` to do this. Contact nlight or pjf for permissions.
 
+Once you're happy with the changes, push a copy of the image up to up to S3 with the following script
+```
+root@ckan-ci:~# scripts/backup-docker.sh
+```
+
 ## Restarting docker slaves
 
 Docker Slaves are spawned on demand, this is no longer necessary.
