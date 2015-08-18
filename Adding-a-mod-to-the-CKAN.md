@@ -25,7 +25,7 @@ If you're doing the work yourself to add the mod to the CKAN: thank you. Here's 
 
 Step 1. Create the metadata file. Start by finding the guide that matches the hosting solution the mod uses.
 - Mods on KerbalStuff can start [here](#kerbalstuff-guide)
-- Mods on GitHub can start [here](#github-guide) (Mods on KerbalStuff and GitHub should follow the KerbalStuff guide)
+- Mods on GitHub can start [here](#github-guide) (Mods hosted on both KerbalStuff and GitHub should follow the KerbalStuff guide)
 - Mods on neither KerbalStuff nor GitHub can start [here](#other-host-guide)
 
 Step 2. Verify the metadata file. See [Verifying Metadata Files section](#verifying-metadata-files)
