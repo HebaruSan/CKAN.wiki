@@ -38,7 +38,7 @@ While we *love* submissions of new CKAN files, it's also completely fine to [req
 
 Because the mod is hosted on KerbalStuff, once you set up the .netkan file the first time, you'll never need to update it since CKAN can get required information from the KerbalStuff API, including author and latest version.
 
-Copy paste the following into a new file titled <identifier>.netkan (see later for how to choose an identifier):
+Copy paste the following into a new file titled `<identifier>.netkan` (see later for how to choose an identifier):
 
     {
         "spec_version" : 1,
@@ -65,7 +65,7 @@ If the mod has "Dependencies or Recommended Companion Mods", see the [section](#
 
 ## GitHub guide
 
-Copy paste the following into a new file titled <identifier>.netkan (see later for how to choose an identifier):
+Copy paste the following into a new file titled `<identifier>.netkan` (see later for how to choose an identifier):
 
     {
         "spec_version" : 1,
@@ -106,7 +106,7 @@ If the mod has "Dependencies or Recommended Companion Mods", see the [section](#
 
 If the mod uses a hosting solution other than KerbalStuff or Github, it might still be possible to include it in the CKAN as long as the hosting allows automated downloads and you are willing to fill in a little bit of information.
 
-Copy paste the following into a new file titled `<identifier>.ckan` (see later for how to choose an identifier):
+Copy paste the following into a new file titled `<identifier>-<version>.ckan` (see later for how to choose an identifier):
 
     {
     	"spec_version": 1,
