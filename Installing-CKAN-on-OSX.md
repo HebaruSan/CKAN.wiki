@@ -2,7 +2,7 @@ This guide assume that you run the latest version of OS X and that your download
 
 * Download and install ~~[the latest build of Mono for Mac](http://www.mono-project.com/download/#download-mac)~~ [Mono 3] (http://download.mono-project.com/archive/3.12.1/macos-10-x86/MonoFramework-MDK-3.12.1.macos10.xamarin.x86.pkg)
 
-* Get the latest version of CKAN from [the releases page](http://ksp-ckan.org/releases)
+* Get the latest version of CKAN from [the releases page](https://github.com/KSP-CKAN/CKAN/releases)
 
 * Press Cmd+Spacebar on your keyboard, write "Terminal" and the press Enter
 
