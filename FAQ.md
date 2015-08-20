@@ -37,7 +37,12 @@ Believe it or not, this is the most reliable way to find your KSP version number
 
 ### I've indexed my mod on the CKAN. Is there a graphic I can use to show this?
 
-Yes! Try this one: [![](https://github.com/KSP-CKAN/CKAN/blob/master/GUI/assets/ckan-indexed-100.png)](https://github.com/KSP-CKAN/CKAN/blob/master/GUI/assets/ckan-indexed-100.png)
+Yes! Try this one: [![](https://img.shields.io/badge/CKAN-Indexed-brightgreen.svg)](https://github.com/KSP-CKAN/CKAN/blob/master/GUI/assets/ckan-indexed-100.png)
+
+If you want to add this notice to your forum thread, you can use the following line to add the graphic:
+```
+[URL="http://forum.kerbalspaceprogram.com/threads/100067"][IMG]https://img.shields.io/badge/CKAN-Indexed-brightgreen.svg[/IMG][/URL]
+```
 
 ### I've just hit the 'submit to CKAN' button on KerbalStuff. Now what?
 
