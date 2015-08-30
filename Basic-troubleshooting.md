@@ -15,6 +15,8 @@ This page will supply you with basic troubleshooting advice to get CKAN running 
 
 - As of version 1.6.6 CKAN requires a libcurl library under Linux which can be installed via apt-get in Debian derivatives and is named `libcurl4-openssl-dev`. In Fedora derivatives or other dists using RPM use `yum install libcurl-devel`
 
+- Later versions of CKAN requires .NET 4.5 when ran under Windows, make sure you have it installed and updated.
+
 ## I'm on Unix, I cannot run .exe files!
 
 You can with this one, because ckan is magic! More seriously, the ckan client is built using [Mono](http://www.mono-project.com/), which makes it a cross-platform executable.
