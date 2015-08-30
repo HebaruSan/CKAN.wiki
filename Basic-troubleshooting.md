@@ -15,14 +15,6 @@ This page will supply you with basic troubleshooting advice to get CKAN running 
 
 - As of version 1.6.6 CKAN requires a libcurl library under Linux which can be installed via apt-get in Debian derivatives and is named `libcurl4-openssl-dev`. In Fedora derivatives or other dists using RPM use `yum install libcurl-devel`
 
-## CKAN GUI starts but I can't see any GUI, where is it?
-
-At seemingly random times CKAN GUI likes to set the positional values of the window to -32000, -32000. To get your GUI back you need to locate CKANs GUIConfig.xml and manually edit the `MainWindowPos` to 0, 0.
-
-The GUIConfig.xml file resides in your KSP root directoy in the CKAN folder.
-
-*NOTE: If you are able to reliably reproduce this issue please head over to https://github.com/KSP-CKAN/CKAN/issues/794 and help us resolve this issue*
-
 ## I'm on Unix, I cannot run .exe files!
 
 You can with this one, because ckan is magic! More seriously, the ckan client is built using [Mono](http://www.mono-project.com/), which makes it a cross-platform executable.
