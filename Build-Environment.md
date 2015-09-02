@@ -38,6 +38,14 @@ If you using Visual Studio Community or happen to have access to a license for V
 
 ## Mac
 
-**Help us, Mac users! How do you get started with mono development?**
+The simplest way to begin CKAN development on OSX is with Xamarin Studio.
 
-Both [MonoDevelop](http://monodevelop.com/Download) and [NUnit](http://nunit.com/index.php?p=download) are available for OSX from their respective websites.
+The first step is to download [Xamarin](http://xamarin.com/download) for OS X
+
+Once that has downloaded, open the dmg and run `Install Xamarin.app` which will guide you through installing the necessary components. After agreeing to the Xamarin license you are given a list of additional components to install, the only necessary one for building the CKAN is `Xamarin.Mac`.
+
+After this you be shown a list of prerequisites that will be installed, these should be `Mono.Framework`, `Xamarin Studio`, and `Xamarin.Mac`. There might be more prerequisities if you selected other components earlier but these three are the necessary ones.
+
+Once the installer is finished open `Xamarin Studio.app` and drag `CKAN.sls` onto the Dock icon or open `CKAN.sls` through the *File/Open* menu item.
+
+This will open the CKAN project in Xamarin Studio, you can then build and run the different parts of the CKAN separately or the whole project by selecting them in the project browser on the left of Xamarin Studio
