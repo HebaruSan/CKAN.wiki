@@ -1,4 +1,4 @@
-* Download the latest CKAN version from [the releases page](http://ksp-ckan.org/releases)
+* Download the latest CKAN version from [the releases page](https://github.com/KSP-CKAN/CKAN/releases)
 
 * Run ckan.exe
 
