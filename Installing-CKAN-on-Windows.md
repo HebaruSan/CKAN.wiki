@@ -1,3 +1,5 @@
+* Make sure you have [.NET 4.5](https://www.microsoft.com/en-au/download/details.aspx?id=30653) installed
+
 * Download the latest CKAN version from [the releases page](https://github.com/KSP-CKAN/CKAN/releases)
 
 * Run ckan.exe
