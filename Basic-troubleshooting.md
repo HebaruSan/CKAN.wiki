@@ -33,7 +33,7 @@ This can be due to many reasons:
 *Some mod developers use their own hosting solutions which might have slower upload or be under heavy load. You can see what sources CKAN download mods from in the installation window during the installation process.
 
 ## I get errors when I attempt to download mods
-All mods you download through CKAN are hosted on pages outside of CKANs control. These include Kerbalstuff, Github and a variety of more or less private solutions. If a mod repeatedly fail to download the page supplying it might be down. If you get many failed downloads in a short time a good first step is to check if www.Kerbalstuff.com is up since that is one of the primary suppliers of mods through CKAN.
+All mods you download through CKAN are hosted on pages outside of CKANs control. These include SpaceDock, Github and a variety of more or less private solutions. If a mod repeatedly fail to download the page supplying it might be down. If you get many failed downloads in a short time a good first step is to check if www.spacedock.info is up since that is one of the primary suppliers of mods through CKAN.
 
 ## When attempting to download and install a lot of mods I get 403 errors
 If these errors are pointed towards Github adresses it's because github has a limit of downloads per amount of time. If you're on a fast connection (or unlucky) you might hit that limit. All finished downloads will be cached within CKAN and the easiest way to get around the 403s is to wait some time and then attempt the installation again. 403s will make CKAN stop the installation of all mods in the current batch as to make sure that your GameData folder isn't corrupted.
