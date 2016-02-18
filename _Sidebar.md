@@ -15,7 +15,6 @@
 - [[Build Environment]]
 - [[New Developers' Guide]]
 - [[Developers' Guide]]
-- [[Returning developers information]]
 - [[Issues workflow]]
 - [[Workflow]]
 - [[Metadata labeling guide]]
