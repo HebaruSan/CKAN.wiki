@@ -7,9 +7,7 @@ If you want to share your currently modlist with someone or take a snapshot of t
 ### The easy way (recommended)
 *Install the mods you want your metapackage to contain
 
-*Go to the CKAN folder within your KSP root directory and copy installed-default.ckan
-
-*Paste the file wherever you want and change the name to something of your choosing
+*In the CKAN client click File->Export installed mods->Joy and happyness for all
 
 ### The custom handcrafted way
 
