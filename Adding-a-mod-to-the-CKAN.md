@@ -1,6 +1,6 @@
 This page is a wiki; please feel free to contribute, and **be bold** with your edits!
 
-Adding a mod to the CKAN is simply a matter of writing a small [JSON](http://en.wikipedia.org/wiki/JSON) file to describe the mod, its relationship with other mods, and the installation process. If you're releasing on KerbalStuff, or if the mod is packaged in the usual fashion, then the process is even easier!
+Adding a mod to the CKAN is simply a matter of writing a small [JSON](http://en.wikipedia.org/wiki/JSON) file to describe the mod, its relationship with other mods, and the installation process. If you're releasing on SpaceDock, or if the mod is packaged in the usual fashion, then the process is even easier!
 
 **NOTE TO MOD AUTHORS: You don't need to include the metadata file in your mod:** in fact, we advise you *not* to include it in your package: you should instead submit it to the [NetKAN](https://github.com/KSP-CKAN/NetKAN) repository. We are happy to receive pull requests!
 
@@ -12,7 +12,7 @@ You can also check out the [forum thread](http://forum.kerbalspaceprogram.com/th
 
 It's recommended that you go to the [CKAN release page](https://github.com/KSP-CKAN/CKAN/releases) and download the latest `ckan.exe`. You'll also need the [latest `netkan.exe`](https://ckan-travis.s3.amazonaws.com/netkan.exe), which is periodically updated by our build system. These utilities require a Mono/.NET 4.5 environment (and libcurl on linux/mac) to run, and hence are compatible with Windows, Linux, and Mac!
 
-You will need both `ckan.exe` and `netkan.exe` to verify a .netkan file. If you're generating a .ckan file (if the mod isn't hosted by KerbalStuff or GitHub) then you don't need `netkan.exe`.
+You will need both `ckan.exe` and `netkan.exe` to verify a .netkan file. If you're generating a .ckan file (if the mod isn't hosted by SpaceDock or GitHub) then you don't need `netkan.exe`.
 
 **Quick Downloads**
 
@@ -24,9 +24,9 @@ You will need both `ckan.exe` and `netkan.exe` to verify a .netkan file. If you'
 If you're doing the work yourself to add the mod to the CKAN: thank you. Here's a straightforward guide to get you on the way:
 
 Step 1. Create the metadata file. Start by finding the guide that matches the hosting solution the mod uses.
-- Mods on KerbalStuff can start [here](#kerbalstuff-guide)
-- Mods on GitHub can start [here](#github-guide) (Mods hosted on both KerbalStuff and GitHub should follow the KerbalStuff guide)
-- Mods on neither KerbalStuff nor GitHub can start [here](#other-host-guide)
+- Mods on SpaceDock can start [here](#spacedock-guide)
+- Mods on GitHub can start [here](#github-guide) (Mods hosted on both SpaceDock and GitHub should follow the SpaceDock guide)
+- Mods on neither SpaceDock nor GitHub can start [here](#other-host-guide)
 
 Step 2. Verify the metadata file. See [Verifying Metadata Files section](#verifying-metadata-files)
 
@@ -34,16 +34,16 @@ Step 3. Submit the mod to the CKAN repository. See [Submitting section](#submitt
 
 While we *love* submissions of new CKAN files, it's also completely fine to [request a mod](https://github.com/KSP-CKAN/NetKAN/issues/new) be added. If you're the author of said mod, please make sure you mention that. If you know the author is on github, it's polite to tag them in the request when you open it.
 
-## KerbalStuff guide
+## SpaceDock guide
 
-Because the mod is hosted on KerbalStuff, once you set up the .netkan file the first time, you'll never need to update it since CKAN can get required information from the KerbalStuff API, including author and latest version.
+Because the mod is hosted on SpaceDock, once you set up the .netkan file the first time, you'll never need to update it since CKAN can get required information from the SpaceDock API, including author and latest version.
 
 Copy paste the following into a new file titled `<identifier>.netkan` (see later for how to choose an identifier):
 
     {
         "spec_version" : 1,
         "identifier"   : "<identifier>",
-        "$kref"        : "#/ckan/kerbalstuff/<ksid>",
+        "$kref"        : "#/ckan/spacedock/<ksid>",
         "x_netkan_license_ok": true
     }
 
@@ -53,11 +53,11 @@ You need to change `<identifier>` to a short, unique, name for the mod that will
 
 **This is very important so it will be repeated: the identifier *should* be the same name as the directory you wish to copy to GameData**: if this is not the case, you will need to add more information into the .netkan file in order to tell CKAN where to install files to. See the "Special Installations" [section](#special-installations).
 
-The `<ksid>` should be replaced with the KerbalStuff ID of the mod. This is an integer number and you can find it in the URL of the mod's page:
+The `<ksid>` should be replaced with the SpaceDock ID of the mod. This is an integer number and you can find it in the URL of the mod's page:
 
-	kerbalstuff.com/mod/<ksid>/YourModName
+	spacedock.info/mod/<ksid>/YourModName
 
-The "x_netkan_license_ok" relates to the CKAN bots checking KerbalStuff's API for licensing information. There should be no need to change this.
+The "x_netkan_license_ok" relates to the CKAN bots checking SpaceDocks's API for licensing information. There should be no need to change this.
 
 If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-avc-support)
 
@@ -104,7 +104,7 @@ If the mod has "Dependencies or Recommended Companion Mods", see the [section](#
 
 ## Other Host Guide
 
-If the mod uses a hosting solution other than KerbalStuff or Github, it might still be possible to include it in the CKAN as long as the hosting allows automated downloads and you are willing to fill in a little bit of information.
+If the mod uses a hosting solution other than SpaceDock or Github, it might still be possible to include it in the CKAN as long as the hosting allows automated downloads and you are willing to fill in a little bit of information.
 
 Copy paste the following into a new file titled `<identifier>-<version>.ckan` (see later for how to choose an identifier):
 
@@ -141,7 +141,7 @@ You will also have to choose the appropriate license that the mod is under for "
 
 Each version of the mod will require manually inputting the "download" location. Simply replace `<download_url>` with the direct link to the mod's .zip
 
-Our bots will not be able to pick up new releases automatically for these mods. Therefore mods not hosted on KerbalStuff or GitHub should submit the .ckan files to the CKAN-meta repository.
+Our bots will not be able to pick up new releases automatically for these mods. Therefore mods not hosted on SpaceDock or GitHub should submit the .ckan files to the CKAN-meta repository.
 
 If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-avc-support)
 
@@ -155,7 +155,7 @@ If the distribution contains a valid `.version` file for [KSP-AVC](http://forum.
 
     "$vref" : "#/ckan/ksp-avc"
 
-This is particularly useful for Github (which doesn't natively provide KSP version information) and for KerbalStuff (which doesn't allow for a range of KSP versions to be supported). You should leave out the `ksp_version` field if you do this.
+This is particularly useful for Github (which doesn't natively provide KSP version information) and for SpaceDock (which doesn't allow for a range of KSP versions to be supported). You should leave out the `ksp_version` field if you do this.
 
 ## Dependencies or Recommended Companion Mods
 
@@ -168,7 +168,7 @@ If the mod depends on another mod, you can easily tell CKAN by adding just a few
     {
         "spec_version" : 1,
         "identifier"   : "<identifier>",
-        "$kref"        : "#/ckan/kerbalstuff/<ksid>",
+        "$kref"        : "#/ckan/spacedock/<ksid>",
 
         "depends": [
             { "name": "ModIdentifier" },
@@ -197,7 +197,7 @@ If the mod has some more elaborate installation instructions, you can use an "in
     {
         "spec_version" : 1,
         "identifier"   : "<identifier>",
-        "$kref"        : "#/ckan/kerbalstuff/<ksid>",
+        "$kref"        : "#/ckan/spacedock/<ksid>",
 
         "install": [
             {
@@ -242,7 +242,7 @@ The paths are resolved as follows:
 
 ## Verifying Metadata Files
 
-**Start here if you created a .netkan file (if the mod is hosted on KerbalStuff or GitHub)**
+**Start here if you created a .netkan file (if the mod is hosted on SpaceDock or GitHub)**
 
 You've created the .netkan file, and now you need test to see if it works. You'll be using the `netkan.exe` utility which will verify the file and generate the metadata for the mod. This is a command-line only program, and you can run it simply by providing the module's name:
 
@@ -252,7 +252,7 @@ This will produce a `.ckan` file (the mod's metadata) in the same directory. You
 
 Having inflated the metadata using the `netkan` tool, you can try installing the mod:
 
-**Start here if you created a .ckan file (if the mod isn't hosted on KerbalStuff or Github)**
+**Start here if you created a .ckan file (if the mod isn't hosted on SpaceDock or Github)**
 
 You can use the `ckan` GUI to test installing the mod: `File -> Install from .ckan`
 
@@ -268,9 +268,9 @@ If that worked, great! The mod is now officially compatible with the CKAN: the n
 
 ## Submitting
 
-Mods on KerbalStuff and GitHub and created both a .netkan and .ckan: If you've got everything working, then [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) and include a copy of the .netkan! If you're familiar with git and github, then we love pull-requests even more!
+Mods on SpaceDock and GitHub and created both a .netkan and .ckan: If you've got everything working, then [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) and include a copy of the .netkan! If you're familiar with git and github, then we love pull-requests even more!
 
-Mods on neither KerbalStuff nor GitHub and created only a .ckan: 
+Mods on neither SpaceDock nor GitHub and created only a .ckan: 
 If you've got everything working, then [open an issue on the CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta/issues/new) and include a copy of the .ckan! If you're familiar with git and github, then we love pull-requests even more!
 
 Not sure what pull-requests are but want to learn? See the [Pull Requests section](#pull-requests)
@@ -310,7 +310,7 @@ You can also check out the [forum thread](http://forum.kerbalspaceprogram.com/th
 
 ## Pull Requests
 
-KerbalStuff and GitHub-hosted mods will upload .netkan files to /KSP-CKAN/NetKAN while mods hosted elsewhere will upload .ckan files to /KSP-CKAN/CKAN-meta -- this example will use a .netkan example (a .ckan will just change the relevant parts).
+SpaceDock and GitHub-hosted mods will upload .netkan files to /KSP-CKAN/NetKAN while mods hosted elsewhere will upload .ckan files to /KSP-CKAN/CKAN-meta -- this example will use a .netkan example (a .ckan will just change the relevant parts).
 
 Submitting files via pull requests makes things a little easier on our end. Here's the easiest way to submit one simply using a web browser.
 
