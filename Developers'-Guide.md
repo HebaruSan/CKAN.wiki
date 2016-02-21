@@ -6,17 +6,13 @@ We use the [fork and pull](https://help.github.com/articles/using-pull-requests/
 
 ## Style
 
-In general, for the CKAN we use:
+Follow the [Framework Design Guidelines](https://msdn.microsoft.com/en-us/library/ms229042%28v=vs.110%29.aspx). In general this means:
 
-- `MethodsLikeThis()`
-- `ClassesLikeThis { }`
-- `attributes_and_vars_like_this`
-- `method_parameters_like_this`
-- 4 space indent
-- <s>K&R braces</s> Those funny Microsoft braces all the IDEs love.
-- Prefer `internal` methods over `private` ones. Internal ones can be tested.
-- [the Microsoft C# Coding Conventions](http://msdn.microsoft.com/en-us/library/ff926074.aspx)
-- Above all, be consistent, even if it means breaking the above rules.
+- `PascalCase` type names
+- `PascalCase` method names
+- `PascalCase` public fields
+- `_underscoreCamelCase` private fields
+- `camelCase` local variables
 
 # Coding Goals
 
