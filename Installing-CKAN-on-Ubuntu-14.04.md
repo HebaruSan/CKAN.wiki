@@ -1,7 +1,7 @@
 * Install Mono.
 ```
-sudo apt-get update
-sudo apt-get install mono-complete
+Follow the instructions on http://www.mono-project.com/docs/getting-started/install/linux
+The version on Mono on the Ubuntu repositories is out of date and will not run CKAN properly.
 ```
 
 * Import certificates
@@ -22,6 +22,4 @@ sudo apt-get install libcurl4-openssl-dev
 ```
 
 ### Notes:
-* Go to the Mono project and add their repository, as per the instructions on http://www.mono-project.com/docs/getting-started/install/linux/ for more recent versions.
-
 * On some systems CKAN might present an error/warning about not being able to set x locale modifiers. This can be fixed by running `/usr/local/bin/mono LC_ALL=en_US.UTF-8 mono ckan.exe`*
