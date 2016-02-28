@@ -2,6 +2,7 @@
 
 First, follow the instructions on [the Mono-Project Getting Started page](http://www.mono-project.com/docs/getting-started/install/linux) to add the mono-Project repository (the version of Mono on the Ubuntu repositories is out of date and will not run CKAN properly). Then,
 ```
+sudo apt-get update
 sudo apt-get install mono-complete
 ```
 
