@@ -22,6 +22,8 @@ brew install ckan
 ckan help
 ```
 
+Note that installing via homebrew does not actually work (see [this issue](https://github.com/KSP-CKAN/CKAN/issues/1501)) as of 2016-Mar-31. Installing via the direct links above does work as expected.
+
 Note that on some macs the loading of CKAN can generate spamming of Fontconfig warnings about not having a valid region tag and ignoring UTF-8 in the terminal. If this is the case the following line can be used instead of mono ckan.exe
 ```
 LC_CTYPE="en_US.UTF-8" && mono ckan.exe
