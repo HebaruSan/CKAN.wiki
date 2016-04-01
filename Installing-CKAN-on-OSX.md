@@ -1,8 +1,8 @@
 This guide assume that you run the latest version of OS X and that your downloads go into the default "Downloads" directory.
 
-* Download and install ~~[the latest build of Mono for Mac](http://www.mono-project.com/download/#download-mac)~~ [Mono 3] (http://download.mono-project.com/archive/3.12.1/macos-10-x86/MonoFramework-MDK-3.12.1.macos10.xamarin.x86.pkg)
-
-_NOTE_: On OS X El Capitan you should download and install [Mono 4](http://download.mono-project.com/archive/4.2.1/macos-10-universal/MonoFramework-MDK-4.2.1.102.macos10.xamarin.universal.pkg)
+* Download and install Mono
+[Mono 3] (http://download.mono-project.com/archive/3.12.1/macos-10-x86/MonoFramework-MDK-3.12.1.macos10.xamarin.x86.pkg) (for Yosemite users)
+[Mono 4](http://download.mono-project.com/archive/4.2.1/macos-10-universal/MonoFramework-MDK-4.2.1.102.macos10.xamarin.universal.pkg) (for El Capitan users)
 
 * Get the latest version of CKAN from [the releases page](https://github.com/KSP-CKAN/CKAN/releases)
 
@@ -15,14 +15,13 @@ cd Downloads
 mono ckan.exe
 ```
 
-Alternatively, install via Homebrew
+Alternatively, install via Homebrew 
+_NOTE_: Mono 3 will be installed, which is **not compatible** with CKAN under **El Capitan**(see [this issue](https://github.com/KSP-CKAN/CKAN/issues/1501))
 ```
 brew tap homebrew/games
 brew install ckan
 ckan help
 ```
-
-Note that installing via homebrew does not actually work (see [this issue](https://github.com/KSP-CKAN/CKAN/issues/1501)) as of 2016-Mar-31. Installing via the direct links above does work as expected.
 
 Note that on some macs the loading of CKAN can generate spamming of Fontconfig warnings about not having a valid region tag and ignoring UTF-8 in the terminal. If this is the case the following line can be used instead of mono ckan.exe
 ```
