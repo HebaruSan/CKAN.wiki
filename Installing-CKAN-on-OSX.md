@@ -1,10 +1,10 @@
-This guide assume that you run the latest version of OS X and that your downloads go into the default "Downloads" directory.
+This guide assume that your downloads go into the default "Downloads" directory.
 
 * Download and install Mono
 
-[Mono 3] (http://download.mono-project.com/archive/3.12.1/macos-10-x86/MonoFramework-MDK-3.12.1.macos10.xamarin.x86.pkg) (for Yosemite users)
+>[Mono 3] (http://download.mono-project.com/archive/3.12.1/macos-10-x86/MonoFramework-MDK-3.12.1.macos10.xamarin.x86.pkg) (for Yosemite users)
 
-[Mono 4](http://download.mono-project.com/archive/4.2.1/macos-10-universal/MonoFramework-MDK-4.2.1.102.macos10.xamarin.universal.pkg) (for El Capitan users)
+>[Mono 4](http://download.mono-project.com/archive/4.2.1/macos-10-universal/MonoFramework-MDK-4.2.1.102.macos10.xamarin.universal.pkg) (for El Capitan users)
 
 * Get the latest version of CKAN from [the releases page](https://github.com/KSP-CKAN/CKAN/releases)
 
@@ -19,7 +19,7 @@ mono ckan.exe
 
 Alternatively, install via Homebrew
 
-_NOTE_: Mono 3 will be installed, which is **not compatible** with CKAN under **El Capitan**(see [this issue](https://github.com/KSP-CKAN/CKAN/issues/1501))
+_NOTE_: An earlier version of Mono will be installed, which is **not compatible** with CKAN under **El Capitan** (see [this issue](https://github.com/KSP-CKAN/CKAN/issues/1501))
 ```
 brew tap homebrew/games
 brew install ckan
