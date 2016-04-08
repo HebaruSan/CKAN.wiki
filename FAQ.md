@@ -12,6 +12,10 @@ You could be using an older version of the .NET framework. The CKAN GUI requires
 
 By using mono. Simply run `mono ckan.exe` on the command-line.
 
+On Linux, if you have binutils setup to handle Mono programs you can run ckan.exe by typing it in the command prompt.
+
+On most Linux desktops you can launch ckan by right clicking on it and selecting "run with Mono Runtime."  You can also create a program link ".desktop" file for it if you wish.
+
 ### Can I import/export my list of mods?
 
 Yes! You should find a `CKAN/installed-default.ckan` file under your KSP directory. This contains everything you've currently got installed. If you're using a recent CKAN release, you can also use `File -> Export Installed Mods...` from the GUI, allowing you to export a file to a location of your choice.
