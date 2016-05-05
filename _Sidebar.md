@@ -21,7 +21,6 @@
 - [[Logging and user interaction]]
 - [[Releasing a new CKAN client]]
 - [[Checkpoint]], our IRC bot
-- [[NetKAN merge checklist]]
 - [[Configuring Jenkins]]
 
 ### Guides
