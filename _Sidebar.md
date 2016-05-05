@@ -20,7 +20,7 @@
 - [[Metadata labeling guide]]
 - [[Logging and user interaction]]
 - [[Releasing a new CKAN client]]
-- [[Checkpoint]], our IRC bot
+- [[Qboid]], our IRC bot
 - [[Configuring Jenkins]]
 
 ### Guides
