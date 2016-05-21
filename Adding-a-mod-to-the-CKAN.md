@@ -2,9 +2,7 @@ Before anything else, **thank you** for wanting to contribute to CKAN.
 
 This page is a wiki; please feel free to contribute, and **be bold** with your edits!
 
-Adding a mod to the CKAN is simply a matter of writing a small [JSON](http://en.wikipedia.org/wiki/JSON) file to describe the mod, its relationship with other mods, and the installation process. If you're releasing on SpaceDock, or if the mod is packaged in the usual fashion, then the process is even easier!
-
-**NOTE TO MOD AUTHORS: You don't need to include the metadata file in your mod:** in fact, we advise you *not* to include it in your package: you should instead submit it to the [NetKAN](https://github.com/KSP-CKAN/NetKAN) repository. We are happy to receive pull requests!
+Adding a mod to the CKAN is simply a matter of writing a small [JSON](http://en.wikipedia.org/wiki/JSON) file to describe the mod, its relationship with other mods, and the installation process. If the mod is released on SpaceDock, or if the mod is packaged in the usual fashion, then the process is even easier!
 
 If you need a hand to write or submit your file, feel free to hop on IRC ([#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan)) or [open a new issue](https://github.com/KSP-CKAN/NetKAN/issues/new) on NetKAN and we'll be happy to help you!
 
