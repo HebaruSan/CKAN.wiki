@@ -45,13 +45,20 @@ Version 1.0.2
 
 Believe it or not, this is the most reliable way to find your KSP version number, regardless of platform or build status.
 
-### I'm a mod author and I've just hit the 'submit to CKAN' button on SpaceDock. Now what?
 
-Thank you! We love getting new mods! Hitting the button sends us an automated [pull request](https://github.com/KSP-CKAN/NetKAN/pulls), although these only have the most bare-bones of details and still require a human to review and adjust, which can sometimes take a while.
+### How do mods become available via the CKAN?
+
+They need to be indexed using a simple metadata file. These metadata files are hosted on the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository: anyone can contribute to it to make more mods available (when possible, it's courteous to inform a mod author that you're adding it).
+
+For mods that are distributed through a site that gives us API access, this can be as simple as writing only a few lines. See [[adding a mod to the CKAN]] for more information.
 
 ### A mod I want to see on CKAN isn't there, what can I do?
 
 Anyone is able to add a mod to CKAN we have a [[detailed guide|Adding a mod to the CKAN]] to do just that, although it's also recommended to hop on our [IRC channel](https://www.esper.net/publicirc.php#ckan) if you need a hand.
+
+### I'm a mod author and I've just hit the 'submit to CKAN' button on SpaceDock. Now what?
+
+Hitting the button sends us an automated [pull request](https://github.com/KSP-CKAN/NetKAN/pulls), although these only have the most bare-bones of details and still require a human to review and adjust, which can sometimes take a while.
 
 ### My mod is indexed on CKAN. Is there a graphic I can use to show this?
 
