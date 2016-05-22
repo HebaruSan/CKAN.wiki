@@ -4,6 +4,12 @@ This page is a wiki; please feel free to contribute, and **be bold** with your e
 
 If your question isn't answered here, try our [IRC channel](https://www.esper.net/publicirc.php#ckan) which is often filled with helpful people! Just be patient in waiting for a response.
 
+### Why do I need the CKAN? Can't I just go to the forums/Curse/SpaceDock to download mods?
+
+CKAN is a tool of convenience and the time it saves is proportional to how much modding you do. If you have 1 mod installed then it only takes a a minute or 2 to check if that mod has a new release and to update it. But if you have 5, 10, 50, 150, or 250 mods then each mod taking 2-3 minutes can *really* add up. Especially if any of those mods have mods that they depend on in order to function properly.
+
+In 1 click of the refresh button CKAN will scan hundreds of mods  in seconds and inform you of any updates available to your installed mods. With a few more clicks it will update those mods all while making sure the mods are installed properly and making sure there are no conflicts between mods.
+
 ### I'm on Windows, and get an error when I click on any mod.
 
 You could be using an older version of the .NET framework. The CKAN GUI requires [.NET 4.5](https://www.microsoft.com/en-au/download/details.aspx?id=30653) to run on Windows.
@@ -39,6 +45,14 @@ Version 1.0.2
 
 Believe it or not, this is the most reliable way to find your KSP version number, regardless of platform or build status.
 
+### I'm a mod author and I've just hit the 'submit to CKAN' button on SpaceDock. Now what?
+
+Thank you! We love getting new mods! Hitting the button sends us an automated [pull request](https://github.com/KSP-CKAN/NetKAN/pulls), although these only have the most bare-bones of details and still require a human to review and adjust, which can sometimes take a while.
+
+### A mod I want to see on CKAN isn't there, what can I do?
+
+Anyone is able to add a mod to CKAN we have a [[detailed guide|Adding a mod to the CKAN]] to do just that, although it's also recommended to hop on our [IRC channel](https://www.esper.net/publicirc.php#ckan) if you need a hand.
+
 ### My mod is indexed on CKAN. Is there a graphic I can use to show this?
 
 Yes! Try this one: [![](https://img.shields.io/badge/CKAN-Indexed-brightgreen.svg)](https://github.com/KSP-CKAN/CKAN/blob/master/GUI/assets/ckan-indexed-100.png)
@@ -48,19 +62,11 @@ If you want to add this notice to your forum thread, you can use the following l
 [URL="http://forum.kerbalspaceprogram.com/threads/100067"][IMG]https://img.shields.io/badge/CKAN-Indexed-brightgreen.svg[/IMG][/URL]
 ```
 
-### I've just hit the 'submit to CKAN' button on KerbalStuff. Now what?
+### I want the newest version of mod X but CKAN only provides the previous one
 
-Thank you! We love getting new mods! Hitting the button sends us an automated [pull request](https://github.com/KSP-CKAN/NetKAN/pulls), although these only have the most bare-bones of details and still require a human to review and adjust, which can sometimes take a while. If you want to be that human, we have a [[detailed guide|Adding a mod to the CKAN]] for writing an indexing file that our bot can use (aka a .netkan file), although I'd also recommend hopping on our [IRC channel](https://www.esper.net/publicirc.php#ckan) if you need a hand, since that's where we coordinate most of our day-to-day efforts.
+If you know of a mod that has a new release but CKAN doesn't seem to know about it please [tell us](https://github.com/KSP-CKAN/NetKAN/issues/new).
 
-### Why do I need the CKAN? Can't I just go to the forums/Curse/SpaceDock to download mods?
-
-CKAN is a tool of convenience and the time it saves is proportional to how much modding you do. If you have 1 mod installed then it only takes a a minute or 2 to check if that mod has a new release and to update it. But if you have 5, 10, 50, 150, or 250 mods then each mod taking 2-3 minutes can *really* add up. Especially if any of those mods have mods that they depend on in order to function properly.
-
-In 1 click of the refresh button CKAN will scan hundreds of mods  in seconds and inform you of any updates available to your installed mods. With a few more clicks it will update those mods all while making sure the mods are installed properly and making sure there are no conflicts between mods.
-
-### I want the newest version of mod X but CKAN only provide the previous one
-
-CKAN employ bots to regularly check for updates of the indexed mods. Sometimes this doesn't work as well or fast as one might hope. Normally you will be able to see the update within hours of it hitting the repository the bots check for info (normally Github or SpaceDock). Some mods are maintained via other solutions and if that is the case it might be longer before CKAN indexes the new version. If you have seen a mod go without updates for a prolonged period of time even though a new version is available please [tell us](https://github.com/KSP-CKAN/CKAN/issues/new).
+There are 2 major cases that cause us to not have information on new releases. Either the mod is hosted on a website that doesn't allow our bots to check for new releases, or the mod has failed to be automatically indexed. There are many possible causes and for a lot of those causes we get automatic notifications, but there are still some we currently don't.
 
 ### How do mods become available via the CKAN?
 
