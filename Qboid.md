@@ -1,6 +1,6 @@
 # Qboid
 
-Qboid is a friendly bot by @eggrobin who occupies the channel
+Qboid is a friendly bot by @Thomas who occupies the channel
 and handles matters such as expanding links and looking up bugs.
 
 ## Looking up issues
