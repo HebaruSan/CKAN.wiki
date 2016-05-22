@@ -12,7 +12,7 @@ Ensure the mod you want to add hasn't already been added into CKAN. Under some c
 
 It's recommended that you go to the [CKAN release page](https://github.com/KSP-CKAN/CKAN/releases) and download the latest `ckan.exe`. You'll also need the [latest `netkan.exe`](https://ckan-travis.s3.amazonaws.com/netkan.exe), which is periodically updated by our build system. These utilities require a Mono/.NET 4.5 environment (and libcurl on linux/mac) to run, and hence are compatible with Windows, Linux, and Mac!
 
-You will need both `ckan.exe` and `netkan.exe` to verify a .netkan file. If you're generating a .ckan file (if the mod isn't hosted by SpaceDock or GitHub) then you don't need `netkan.exe`.
+You will need both `ckan.exe` and `netkan.exe` to verify a .netkan file.
 
 **Quick Downloads**
 
