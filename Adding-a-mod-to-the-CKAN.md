@@ -209,9 +209,9 @@ If the mod has some more elaborate installation instructions, you can use an "in
         ]
     }
 
-In this case if a .zip file has a path to the mod of `GameData/MyAuthorName/MyMod` the `MyMod` folder will be installed to the user as `GameData/MyAuthorName/MyMod`. In some cases directory structures aren't important. For example if the .zip file has a path to the mod of `hello/world/MyMod` then you would want "file" : "hello/world/MyMod" so that the "MyMod" folder from the zip is installed directly to the "GameData" folder for the user.
+In this case if a .zip file has a path to the mod of `GameData/MyAuthorName/MyMod` the `MyMod` folder will be installed to the user as `GameData/MyAuthorName/MyMod`. In some cases directory structures aren't important. For example if the .zip file has a path to the mod of `hello/world/MyMod` then you would want `"file" : "hello/world/MyMod"` so that the "MyMod" folder from the zip is installed directly to the "GameData" folder for the user.
 
-You can have multiple install sections if you need to install multiple parts and have ship files to copy:
+You can have multiple install sections if you need to install multiple parts and/or have ship files to copy:
 
         "install": [
             {
@@ -299,7 +299,7 @@ Of course, the module authors needn't split their configuration from their conte
 
 ## Additional Resources
 
-If you need a hand to write or submit the file, feel free to hop on IRC ([#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan)) or [open a new issue](https://github.com/KSP-CKAN/CKAN-meta/issues/new) on CKAN-meta and we'll be happy to help you!
+If you need a hand to write or submit the file, feel free to hop on IRC ([#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan)) or [open a new issue](https://github.com/KSP-CKAN/NetKAN/issues/new) in the NetKAN repository and we'll be happy to help you!
 
 You can also check out the [forum thread](http://forum.kerbalspaceprogram.com/threads/100067) that contains more information and discussion.
 
