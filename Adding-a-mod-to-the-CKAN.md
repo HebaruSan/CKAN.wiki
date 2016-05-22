@@ -30,7 +30,7 @@ Step 2. Verify the metadata file. See [Verifying Metadata Files section](#verify
 
 Step 3. Submit the mod to the CKAN repository. See [Submitting section](#submitting)
 
-While we *love* submissions of new CKAN files, it's also completely fine to [request a mod](https://github.com/KSP-CKAN/NetKAN/issues/new) be added. If you're the author of said mod, please make sure you mention that. If you know the author is on GitHub, it's polite to tag them in the request when you open it.
+While we *love* submissions of new .netkan files, it's also completely fine to [request a mod](https://github.com/KSP-CKAN/NetKAN/issues/new) be added. If you're the author of said mod, please make sure you mention that. If you know the author is on GitHub, it's polite to tag them in the request when you open it.
 
 ## SpaceDock guide
 
@@ -178,9 +178,9 @@ If the mod has relationships to other mods, you can easily tell CKAN by adding j
 
 **Dependencies**
 
-With a `depends` relationship hen a user tries to install the mod using CKAN, its dependencies will be also be automatically installed. CKAN won't install a mod unless it can resolve all of its dependencies. When a mod is uninstalled all mods that have a `depends` relationship to that mod will also be uninstalled.
+With a `depends` relationship when a user tries to install the mod using CKAN, its dependencies will be also be automatically installed. CKAN won't install a mod unless it can resolve all of its dependencies. When a mod is uninstalled all mods that have a `depends` relationship to that mod will also be uninstalled.
 
-**NOTE TO MOD AUTHORS**: While you may bundle your dependencies with your mod for regular users, you should use an explicit `depends` relationship rather than getting the CKAN client to install bundled files. Doing so will not only prevent users from upgrading your dependencies, but will also prevent other mods from using them.
+Sometimes dependencies are bundled with a mod for regular users. In these cases you should use an explicit `depends` relationship rather than getting the CKAN client to install bundled files. Doing so will not only prevent users from upgrading dependencies, but will also prevent other mods from using them.
 
 Remember to make sure to specify the mod's `identifier` in the "name" field, or CKAN won't be able to resolve the dependency. You can look at the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository to find out what mods are supported and find their identifier.
 
