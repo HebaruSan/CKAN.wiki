@@ -5,7 +5,7 @@ and handles matters such as expanding links and looking up bugs.
 
 ## Looking up issues
 
-Checkpoint will automatically expand references like `#12` or
+Qboid will automatically expand references like `#12` or
 `ckan-meta#4` to their issues on github.
 
 Send Qboid a message with `!help` for help.
