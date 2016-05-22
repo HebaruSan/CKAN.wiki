@@ -86,14 +86,8 @@ To see the full list of available commands, just run
 
 	ckan.exe help
 
-## Known errors
-* On attempting to start the program an error message is recived which contains 'System.IO.FileNotFoundException: Could not load file or assembly 'System.Windows.Forms,'
+## Known issues
 
-    This can be caused by mono being installed without the full set of libraries. A solution for Debian distros is to install the mono-complete package by use of the command 
-    - sudo apt-get install mono-complete
-
-* After choosing one or more mods an empty list of recommendations or suggestions open up in the GUI.
-
-    This is caused by mods recommending or suggesting mods that are not available for your version of the game. CKAN will only show mods compatible with the currently active installation and as such generates an empty list.
+You can [click here](https://github.com/KSP-CKAN/CKAN/issues?q=is%3Aopen+is%3Aissue+label%3Abug) to see a list of all issues we're currently tracking that we have confirmed as bugs. To see all issues (confirmed and unconfirmed bugs alike) [click here](https://github.com/KSP-CKAN/CKAN/issues).
 
 If you have any trouble, remember that we are happy to help you on the [IRC channel](http://webchat.esper.net/?channels=ckan)!
