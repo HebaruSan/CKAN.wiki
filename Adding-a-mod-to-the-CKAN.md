@@ -10,6 +10,8 @@ If you need a hand to write or submit your file, feel free to hop on IRC ([#ckan
 
 Ensure the mod you want to add hasn't already been added into CKAN. Under some circumstances the CKAN client "hides" mods so can be unreliable. Performing a couple searches (search bar at the top of the page) of the [CKAN metadata repository](https://github.com/KSP-CKAN/CKAN-meta) for the mod's name, spacedock page, github page and/or author name is a good way to check.
 
+Also be aware that some mod authors (e.g. [RoverDude](https://github.com/BobPalmer/CKAN)) manage their own metadata files. In this case it may be more appropriate to make a pull request on the mod author's repository to add the new .netkan and then subsequently create a pull request (or let the author make a pull request) in the [metadata repository](https://github.com/KSP-CKAN/NetKAN) using the `$kref` string followed by a link (see the CKAN specification for more details) to the actual .netkan in the author's repo. (See the [submitting section](#submitting) for more information.)
+
 It's recommended that you go to the [CKAN release page](https://github.com/KSP-CKAN/CKAN/releases) and download the latest `ckan.exe`. You'll also need the [latest `netkan.exe`](https://ckan-travis.s3.amazonaws.com/netkan.exe), which is periodically updated by our build system. These utilities require a Mono/.NET 4.5 environment (and libcurl on linux/mac) to run, and hence are compatible with Windows, Linux, and Mac!
 
 **Quick Downloads**
