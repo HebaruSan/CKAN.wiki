@@ -60,6 +60,8 @@ Metapackages will solve dependencies for mods within them. The above example als
 
 Metapackages will not show suggestions and recommendations from the mods within them.
 
+You can validate your file online with http://www.jsonschemavalidator.net/ (Schema: SchemaStore.org -> KSP-CKAN)
+
 #### Expanding your custom metapackage
 
 Apart from doing a blunt install of a list of mods you can add choices using the `"recommends"` and `"suggests"` keywords. Keeping the earlier example we add in recommendations for Deadly Reentry and Intake Build aid as well as suggestions for B9 and Firespitter. The metapackage would then look like this:
