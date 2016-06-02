@@ -8,7 +8,7 @@ If you need a hand to write or submit your file, feel free to hop on IRC ([#ckan
 
 ## Before you start
 
-Ensure the mod you want to add hasn't already been added into CKAN. Under some circumstances the CKAN client "hides" mods so can be unreliable. Performing a couple searches (search bar at the top of the page) of the [CKAN metadata repository](https://github.com/KSP-CKAN/CKAN-meta) for the mod's name, spacedock page, github page and/or author name is a good way to check.
+Ensure the mod you want to add hasn't already been added into CKAN. Under some circumstances the CKAN client "hides" mods so can be unreliable. Performing a couple searches (search bar at the top of the page) of the [CKAN metadata repository](https://github.com/KSP-CKAN/CKAN-meta) and the [NetKAN repository](https://github.com/KSP-CKAN/NetKAN) for the mod's name, spacedock page, github page and/or author name is a good way to check.
 
 Also be aware that some mod authors (e.g. [RoverDude](https://github.com/BobPalmer/CKAN)) manage their own metadata files. In this case it may be more appropriate to make a pull request on the mod author's repository to add the new .netkan and then subsequently create a pull request (or let the author make a pull request) in the [metadata repository](https://github.com/KSP-CKAN/NetKAN) using the `$kref` string followed by a link (see the [CKAN specification](https://github.com/KSP-CKAN/CKAN/blob/master/Spec.md#kref) for more details) to the actual .netkan in the author's repo. (See the [submitting section](#submitting) for more information.)
 
@@ -268,7 +268,7 @@ If that worked, great! The mod is now officially compatible with the CKAN: the n
 
 ## Submitting
 
-You can now [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) and include a copy of the .netkan or if you're familiar with git and GitHub, then we love pull-requests even more! If you send a pull-request and the tests come back negative that's normal. `netkan.exe` and `ckan.exe` weren't built as or meant to be a full test suite. Common errors that will get past user tools but not Jenkins include invalid JSON structure (an extra or missing comma) and the name of a `.netkan` not being identical to the `identifier`. If you're able to read the console output from the bot: excellent. If not don't fret a member of the team will inform you of changes that are required.
+You can now [open an issue on the NetKAN](https://github.com/KSP-CKAN/NetKAN/issues/new) and include a copy of the .netkan or if you're familiar with git and GitHub, then we love pull-requests (to [NetKAN](https://github.com/KSP-CKAN/NetKAN), **not** CKAN-meta) even more! If you send a pull-request and the tests come back negative that's normal. `netkan.exe` and `ckan.exe` weren't built as or meant to be a full test suite. Common errors that will get past user tools but not Jenkins include invalid JSON structure (an extra or missing comma) and the name of a `.netkan` not being identical to the `identifier`. If you're able to read the console output from the bot: excellent. If not don't fret a member of the team will inform you of changes that are required.
 
 Not sure what pull-requests are but want to learn? See the [Pull Requests section](#pull-requests)
 
