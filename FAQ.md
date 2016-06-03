@@ -48,7 +48,7 @@ Believe it or not, this is the most reliable way to find your KSP version number
 
 ### How do mods become available via the CKAN?
 
-They need to be indexed using a simple metadata file. These metadata files are hosted on the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository: anyone can contribute to it to make more mods available (when possible, it's courteous to inform a mod author that you're adding it).
+They need to be indexed using a simple metadata file. These metadata files are hosted on the [NetKAN](https://github.com/KSP-CKAN/NetKAN) repository (a bot then automatically uses those .netkan files to create metadata files in the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository as mods are added to the NetKAN repository or updated): anyone can contribute to it to make more mods available (when possible, it's courteous to inform a mod author that you're adding it).
 
 For mods that are distributed through a site that gives us API access, this can be as simple as writing only a few lines. See [[adding a mod to the CKAN]] for more information.
 
