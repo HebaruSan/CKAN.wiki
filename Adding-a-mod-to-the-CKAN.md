@@ -19,6 +19,10 @@ It's recommended that you go to the [CKAN release page](https://github.com/KSP-C
 * [`ckan.exe`](https://github.com/KSP-CKAN/CKAN/releases)
 * [`netkan.exe`](https://ckan-travis.s3.amazonaws.com/netkan.exe)
 
+### Tips
+
+Using a capable text editor can help you create valid JSON (the data format used for .ckan and .netkan files). GitHub's own [Atom](https://atom.io/) editor has two useful plugins, [atom-linter](https://github.com/steelbrain/atom-linter) and [linter-jsonlint](https://atom.io/packages/linter-jsonlint), which—when both are installed—will warn you about any errors. (Make sure you select JSON as the grammar to use when editing .ckan and .netkan files.)
+
 ## Quickstart
 
 Here's a straightforward guide to get you on the way:
