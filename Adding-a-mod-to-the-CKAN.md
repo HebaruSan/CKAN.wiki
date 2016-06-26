@@ -10,7 +10,7 @@ If you need a hand to write or submit your file, feel free to hop on IRC ([#ckan
 
 Ensure the mod you want to add hasn't already been added into CKAN. Under some circumstances the CKAN client "hides" mods so can be unreliable. Performing a couple searches (search bar at the top of the page) of the [CKAN metadata repository](https://github.com/KSP-CKAN/CKAN-meta) and the [NetKAN repository](https://github.com/KSP-CKAN/NetKAN) for the mod's name, spacedock page, github page and/or author name is a good way to check. (You should also try looking in the CKAN app and searching while your filter is set to "all", and/or [search this page](https://janbrohl.pythonanywhere.com/ckan/).)
 
-Make sure you [check the opt-out list](https://github.com/KSP-CKAN/CKAN/blob/d419caee9826b5065b4fb06475b72f15de6c4a28/policy/Opt-out-list.md) before proceeding.
+(Hopefully) temporary important information: Make sure you [check the opt-out list](https://github.com/KSP-CKAN/CKAN/blob/d419caee9826b5065b4fb06475b72f15de6c4a28/policy/Opt-out-list.md) before proceeding.
 
 Also be aware that some mod authors (e.g. [RoverDude](https://github.com/BobPalmer/CKAN)) manage their own metadata files. In this case it may be more appropriate to make a pull request on the mod author's repository to add the new .netkan and then subsequently create a pull request (or let the author make a pull request) in the [metadata repository](https://github.com/KSP-CKAN/NetKAN) using the `$kref` string followed by a link (see the [CKAN specification](https://github.com/KSP-CKAN/CKAN/blob/master/Spec.md#kref) for more details) to the actual .netkan in the author's repo. (See the [submitting section](#submitting) for more information.)
 
