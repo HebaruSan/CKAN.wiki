@@ -2,7 +2,7 @@ Building CKAN from master is very simple, but may be non- obvious to new users. 
 
 *Build Requirements*
 
-Build-requirements for the various platforms, including Linux, are [here](https://github.com/KSP-CKAN/CKAN-support/wiki/Build-Environment).
+Build-requirements for the various platforms, including Linux, are [here](https://github.com/KSP-CKAN/CKAN/wiki/Build-Environment).
 
 *1) Clone the repo:*
 
