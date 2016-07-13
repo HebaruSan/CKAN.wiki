@@ -1,32 +1,41 @@
-***How to make releases using the new build system***
+## When merging pull requests
 
-While not super-automated like the last system was, we do now have a relatively nice way to make new releases using the ckan-release-promoter.py tool. Here is a step-by-step guide on how to do that.
+Merging pull requests is a great time up update `CHANGELOG.md`. You can do this as a separate commit on master, but with a bit of git-fu you can update it as part of the merge commit itself!
 
-1) Pick [a release from CKAN-nighly](https://github.com/KSP-CKAN/CKAN-nightly/releases) that you want to promote to an official release and copy its Jenkins build URL from the release description. For example, if I choose [jenkins-CKAN-152](https://github.com/KSP-CKAN/CKAN-nightly/releases/tag/jenkins-CKAN-152) I will need "http://ci.ksp-ckan.org:8080/job/CKAN/152/"
-
-2) Git clone https://github.com/KSP-CKAN/CKAN.git and navigate to CKAN/bin. If this is the first time you're running the CKAN build tools you should run `pip install -r requirements.txt` to install all dependencies.
-
-3) Run `python ckan-release-promoter.py <args>`, where the necessary arguments are described below:
-
-`--user USER` - Your GitHub username
-
-`--token TOKEN` - Your GitHub password (or app. token)
-
-`--repository REPOSITORY` - Target repository, you want this set to `KSP-CKAN/CKAN` for now
-
-`--jenkins-build URL` - The build URL from step 1
-
-`--release-version VERSION` - The CKAN version to stamp the .exe with, should be in the format vX.Y.Z e.g. v1.5.1
-
-`--name NAME` - The name of the release e.g. "Galactic Center"
-
-`--draft` - Optional, post the release as a draft, defaults to false
-
-`--prerelease` - Optional, post the release as a pre-release, defaults to false
-
-Here is a working example (GitHub token masked out):
 ```
-python ckan-release-promoter.py --user AlexanderDzhoganov --token *** --repository KSP-CKAN/CKAN --jenkins-build http://ci.ksp-ckan.org:8080/job/CKAN/151/ --release-version v1.5.2 --name "Galactic Center"
+$ git checkout master
+$ git merge someuser/somebranch --no-commit   # This merges your PR, but doesn't commit it.
+$ vim CHANGELOG.md                            # Or whatever your favourite editor is, if not vim.
+$ git add CHANGELOG.md
+$ git commit                                  # This commits the merge, *and* your changes to CHANGELOG.md
+$ git push
 ```
 
-4) If everything was successful you should see the new release in the GitHub releases page. At this point you should edit the body text and whatever else you want.
+This has the advantage that if the merge is undone, so is the changelog entry. 
+
+Making sure the changelog is up-to-date is important for our next step, which is...
+
+## Making a release!
+
+CKAN releases are mostly automated, but the full process is:
+
+1. Go to [draft a new release](https://github.com/KSP-CKAN/CKAN/releases/new), fill in the version (don't forget the leading `v`; eg `v1.2.3`), and title (which is a cool release name of your choosing).
+2. We traditionally have a release picture that relates to the title. The textbox at the bottom lets you upload a picture. While it looks funny, you can use the standard `[title](url)` markdown syntax to make a link, except instead of a title you have a the image reference (`![](url...)`). If you're unsure, look at the text of a [previous release](https://github.com/KSP-CKAN/CKAN/releases/edit/v1.18.0) to see what it looks like.
+3. Have a line of three dashes (`---`) by themselves, with a blank line on either side, after the release image. The updater program expects to see this, so it doesn't include the image in the text-only release notes.
+4. Copy'n'paste in the release notes for this version, usually from the changelog. Add extra notes if necessary.
+5. Add another line of three dashes, and provide attribution for the release image. Again, the updater program expects to see this.
+6. Hit the release button and celebrate!
+
+You do not need to build the binary. [Travis](https://travis-ci.org/KSP-CKAN/CKAN) will see the new tag, build a binary, run it through tests, and upload the assets when complete. Once they're uploaded, the client updater will show a new release is available to users and ask if they wish to upgrade.
+
+## After the release
+
+1. Update the IRC channel topic with the version of the new release.
+1. Update the forum thread topic with the version and date of the new release.
+1. Post in the forum with release notes and a link to the releases page.
+1. Start a new "unreleased" stub in the changelog file.
+1. Congratulate yourself on a job well done!
+
+## Improvements that can be made to the release process
+
+Right now the release project requires a human to copy'n'paste in a changelog, which is silly, because that could be done by a bot. In the future the ideal release process would simply be choosing a release name and image, and having bots do the rest.
