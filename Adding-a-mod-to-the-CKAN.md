@@ -52,7 +52,7 @@ Copy paste the following into a new file titled `<identifier>.netkan` (see later
         "spec_version" : 1,
         "identifier"   : "<identifier>",
         "$kref"        : "#/ckan/spacedock/<sdid>",
-        "x_netkan_license_ok": true
+        "license"      : "<license string>"
     }
 
 The `spec_version` is the version of CKAN required to read the metadata, you should not change this.
@@ -65,7 +65,9 @@ The `<sdid>` should be replaced with the SpaceDock ID of the mod. This is an int
 
 	spacedock.info/mod/<ksid>/YourModName
 
-The `x_netkan_license_ok` relates to the CKAN bots checking SpaceDocks's API for licensing information. This will only work if the license on the SpaceDock page exactly matches a license specified in the schema. If it does not match, the license will need to be coded in ex. `"license": "CC-BY-NC-SA-4.0". See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L321-350) for an all-inclusive list of allowable licenses.
+The license will usually need to be coded in ex. `"license": "CC-BY-NC-SA-4.0"`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L321-350) for an all-inclusive list of allowable licenses.
+
+if the license on the SpaceDock page exactly matches a license specified in the schema, you can replace the "license" line with `"x_netkan_license_ok"  : true` This tells the CKAN bot that you SpaceDocks's API for licensing information will provide an allowable license string. 
 
 If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-avc-support)
 
