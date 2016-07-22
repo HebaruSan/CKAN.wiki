@@ -2,7 +2,7 @@ This page will supply you with basic troubleshooting advice to get CKAN running 
 
 ## CKAN won't start
 
-- If you are on an OS X or Linux system first of all make sure that you have the latest version of Mono which is available [here](http://www.mono-project.com/download/)
+- If you are on an OS X or Linux system first of all make sure that you have the latest version of Mono which is available [here](http://www.mono-project.com/download/). This also applies if you are getting the `Error in autoupdate: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure` message on startup.
 
 *You can check your current version with `mono --version` in a terminal of your choice*
 
