@@ -164,7 +164,7 @@ If the distribution contains a valid `.version` file for [KSP-AVC](http://forum.
 
     "$vref" : "#/ckan/ksp-avc"
 
-You should leave out the `ksp_version` field if you use `v$ref`.
+You should leave out the `ksp_version` field if you use `$vref`.
 
 ## Dependencies or Recommended Companion Mods
 
