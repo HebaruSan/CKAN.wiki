@@ -65,7 +65,7 @@ The `<sdid>` should be replaced with the SpaceDock ID of the mod. This is an int
 
 	spacedock.info/mod/<ksid>/YourModName
 
-The license will usually need to be coded in ex. `"license": "CC-BY-NC-SA-4.0"`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L321-350) for an all-inclusive list of allowable licenses.
+The license will usually need to be coded in ex. `"license": "CC-BY-NC-SA-4.0"`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L324-355) for an all-inclusive list of allowable licenses.
 
 if the license on the SpaceDock page exactly matches a license specified in the schema, you can replace the "license" line with `"x_netkan_license_ok"  : true` This tells the CKAN bot that you SpaceDocks's API for licensing information will provide an allowable license string. 
 
@@ -81,9 +81,6 @@ Copy paste the following into a new file titled `<identifier>.netkan` (see later
         "spec_version" : 1,
         "identifier"   : "<identifier>",
         "$kref"        : "#/ckan/github/<user>/<repo>",
-        "name"         : "User-friendly name for the mod",
-        "author"	   : [ "author1", "author2", "author3" ],
-        "abstract"     : "A short description of what the mod does",
         "license"      : "CC-BY-4.0",
         "ksp_version"  : "1.0.2",
         "resources": {
@@ -99,9 +96,11 @@ If the `identifier` is not identical to the folder that should be installed you 
 	
 You will need to change `<user>` to the GitHub username, and `<repo>` to the repository name (Eg: for a mod hosted at https://github.com/pjf/DogeCoinFlag the `<user>` is `pjf` and the `<repo>` is `DogeCoinFlag` meaning `$kref` should be `#/ckan/github/pjf/DogeCoinFlag`).
 
-You will need to add the full name you want users to see for the mod under `name`, the author's name under `author` and a description that users will see under `abstract`.
+The CKAN bot will attempt to turn the Github Repository name into a nice full name, inserting spaces before uppercase letters or instead of dashes. If this is not successful, you may wish to add a `name` field containing the full name you want users to see for the mod under `name`
 
-You will also have to choose the appropriate license that the mod is under for `license`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L321-350) for an all-inclusive list of allowable licenses.
+The CKAN bot will similarly use the Repository owner to populate the author's name, which you can replace with one or more authors in an `author` tag, and if there is a readme.md in the repository, that will be used to create the mod description that users will see, which you can replace with an `abstract` tag.
+
+You will also have to choose the appropriate license that the mod is under for `license`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L324-355) for an all-inclusive list of allowable licenses.
 
 Remember, you will have to update the .netkan with the newest `ksp_version` manually when KSP updates, since Github can't provide us with this information.
 
@@ -113,9 +112,47 @@ If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-
 
 If the mod has "Dependencies or Recommended Companion Mods", see the [section](#dependencies-or-recommended-companion-mods) with that title, if not you can move on to the [Verifying Metadata Files](#verifying-metadata-files) section.
 
+## Curse Guide
+
+Because the mod is hosted on Curse, once you set up the .netkan file the first time you shouldn't need to update it since CKAN can get required information from the Curse website.
+
+Copy paste the following into a new file titled `<identifier>.netkan` (see later for how to choose an identifier):
+
+    {
+        "spec_version" : 1,
+        "identifier"   : "<identifier>",
+        "$kref"        : "#/ckan/curse/<curseid>",
+        "license"      : "<license string>",
+        "abstract"     : "A short description of what the mod does",
+        "resources": {
+            "homepage": "<url>"
+        }
+    }
+
+The `spec_version` is the version of CKAN required to read the metadata, you should not change this unless adding other elements to the netkan such as install directives.
+
+You need to change `<identifier>` to a short, unique, name for the mod that will identify the mod inside the system (end users will not see this name). It may only consist of ASCII-letters, ASCII-digits and `-` (dash) and it should match the name of the directory that you wish to copy to GameData. Ex: A mod titled "My first ever mod!! I'm so great!$##" that installs to "BestModEver" should have the identifier "BestModEver" because that's where the mod installs to.
+
+If the `identifier` is not identical to the folder that should be installed you will need to add more information into the .netkan file in order to tell CKAN where to install files to. See the "Special Installations" [section](#special-installations).
+
+The `<curseid>` should be replaced with the Curse ID of the mod. This is an integer number and you can find it in the URL of the mod's page:
+
+	mods.curse.com/ksp-mods/kerbal/<curseid>-mod-name
+
+The license will usually need to be coded in ex. `"license": "CC-BY-NC-SA-4.0"`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L324-355) for an all-inclusive list of allowable licenses.
+
+if the license on the Curse page exactly matches a license specified in the schema, you can replace the "license" line with `"x_netkan_license_ok"  : true` This tells the CKAN bot that Curse's API for licensing information will provide an allowable license string. 
+
+`resources` conveys extra information to the CKAN clients that users can see. The most useful of which is `homepage` which should be changed to the best source of information regarding the mod (usually the mod's KSP thread)
+
+If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-avc-support)
+
+If the mod has "Dependencies or Recommended Companion Mods", see the [section](#dependencies-or-recommended-companion-mods) with that title, if not you can move on to the [Verifying Metadata Files](#verifying-metadata-files) section.
+
+
 ## Other Host Guide
 
-If the mod uses a hosting solution other than SpaceDock or Github, it might still be possible to include it in the CKAN as long as the hosting allows automated downloads and you are willing to fill in a little bit of information.
+If the mod uses a hosting solution other than SpaceDock, Github or Curse, it might still be possible to include it in the CKAN as long as the hosting allows automated downloads and you are willing to fill in a little bit of information.
 
 Copy paste the following into a new file titled `<identifier>.netkan` (see later for how to choose an identifier):
 
@@ -146,7 +183,7 @@ You will need to add the full name you want users to see for the mod under `name
 
 Each new release of the mod will require manually editing the .netkan with the new `version` and each update to KSP will require the `ksp_version` to be updated.
 
-You will also have to choose the appropriate license that the mod is under for `license`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L321-350) for an all-inclusive list of allowable licenses.
+You will also have to choose the appropriate license that the mod is under for `license`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L324-355) for an all-inclusive list of allowable licenses.
 
 `resources` conveys extra information to the CKAN clients that users can see. The most useful of which is `homepage` which should be changed to the best source of information regarding the mod (usually the mod's KSP thread)
 
