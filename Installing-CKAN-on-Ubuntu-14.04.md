@@ -11,7 +11,7 @@ sudo apt-get install mono-complete
 mozroots --import --ask-remove
 ```
 
-If you get "Couldn't retrieve the file using the supplied information." as error then try,
+If you get "Couldn't retrieve the file using the supplied information." as an error then try,
 ```
 wget -q 'http://mxr.mozilla.org/seamonkey/source/security/nss/lib/ckfw/builtins/certdata.txt?raw=1' -O "/tmp/certdata.txt"
 mozroots --import --ask-remove --file /tmp/certdata.txt
