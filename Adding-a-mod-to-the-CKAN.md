@@ -65,7 +65,7 @@ The `<sdid>` should be replaced with the SpaceDock ID of the mod. This is an int
 
 	spacedock.info/mod/<ksid>/YourModName
 
-The license will usually need to be coded in ex. `"license": "CC-BY-NC-SA-4.0"`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L324-355) for an all-inclusive list of allowable licenses.
+The license will usually need to be coded in ex. `"license": "CC-BY-NC-SA-4.0"`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L332-L364) for an all-inclusive list of allowable licenses.
 
 if the license on the SpaceDock page exactly matches a license specified in the schema, you can replace the "license" line with `"x_netkan_license_ok"  : true` This tells the CKAN bot that you SpaceDocks's API for licensing information will provide an allowable license string. 
 
@@ -100,7 +100,7 @@ The CKAN bot will attempt to turn the Github Repository name into a nice full na
 
 The CKAN bot will similarly use the Repository owner to populate the author's name, which you can replace with one or more authors in an `author` tag, and if there is a readme.md in the repository, that will be used to create the mod description that users will see, which you can replace with an `abstract` tag.
 
-You will also have to choose the appropriate license that the mod is under for `license`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L324-355) for an all-inclusive list of allowable licenses.
+You will also have to choose the appropriate license that the mod is under for `license`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L332-L364) for an all-inclusive list of allowable licenses.
 
 Remember, you will have to update the .netkan with the newest `ksp_version` manually when KSP updates, since Github can't provide us with this information.
 
@@ -139,7 +139,7 @@ The `<curseid>` should be replaced with the Curse ID of the mod. This is an inte
 
 	mods.curse.com/ksp-mods/kerbal/<curseid>-mod-name
 
-The license will usually need to be coded in ex. `"license": "CC-BY-NC-SA-4.0"`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L324-355) for an all-inclusive list of allowable licenses.
+The license will usually need to be coded in ex. `"license": "CC-BY-NC-SA-4.0"`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L332-L364) for an all-inclusive list of allowable licenses.
 
 if the license on the Curse page exactly matches a license specified in the schema, you can replace the "license" line with `"x_netkan_license_ok"  : true` This tells the CKAN bot that Curse's API for licensing information will provide an allowable license string. 
 
@@ -183,7 +183,7 @@ You will need to add the full name you want users to see for the mod under `name
 
 Each new release of the mod will require manually editing the .netkan with the new `version` and each update to KSP will require the `ksp_version` to be updated.
 
-You will also have to choose the appropriate license that the mod is under for `license`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L324-355) for an all-inclusive list of allowable licenses.
+You will also have to choose the appropriate license that the mod is under for `license`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L332-L364) for an all-inclusive list of allowable licenses.
 
 `resources` conveys extra information to the CKAN clients that users can see. The most useful of which is `homepage` which should be changed to the best source of information regarding the mod (usually the mod's KSP thread)
 
