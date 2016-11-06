@@ -26,8 +26,9 @@ sudo apt-get install libcurl4-openssl-dev
 
 * Run ckan
 ```
-/usr/local/bin/mono ckan.exe
+mono ckan.exe
 ```
+(If that doesn't work, try adding `/usr/local/bin/` to `mono`.)
 
 ### Notes:
 * On some systems CKAN might present an error/warning about not being able to set x locale modifiers. This can be fixed by running `/usr/local/bin/mono LC_ALL=en_US.UTF-8 mono ckan.exe`*
