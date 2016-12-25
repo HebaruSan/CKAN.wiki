@@ -26,7 +26,7 @@ You can with this one, because ckan is magic! More seriously, the ckan client is
 You will need to install the latest Mono release in order to use the ckan client on a Unix platform.
 
 ## I installed CKAN but some mods are marked as AD and I cannot interact with them
-AD stands for AutoDetected and mean CKAN has detected the mod as already installed within your GameData folder. This stems from manually installed mods and since CKAN has not installed them it will not care for them since it cannot guarantee consistency. To make mods not be AD anymore you can manually uninstall them and then install them via CKAN instead. There exists an *alpha* version of a [migration tool](http://forum.kerbalspaceprogram.com/threads/106636) to convert AD mods into CKANs care.
+AD stands for AutoDetected and mean CKAN has detected the mod as already installed within your GameData folder. This stems from manually installed mods and since CKAN has not installed them it will not care for them since it cannot guarantee consistency. To make mods not be AD anymore you can manually uninstall them and then install them via CKAN instead.
 ## I have a very fast broadband connection but files are downloading extremely slow
 This can be due to many reasons: 
 
