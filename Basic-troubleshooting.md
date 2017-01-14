@@ -19,6 +19,12 @@ This page will supply you with basic troubleshooting advice to get CKAN running 
 
 - If you are getting a `ERROR CKAN.KSP (null) - Could not find KSP version` message and you have your ckan.exe stored somewhere other than your KSP directory, make sure you don't have a "GameData" folder in the same location. CKAN will erroneously assume there is a complete KSP installation there and fail. Put ckan.exe in its own folder and you should be right.
 
+## CKAN throws a "ModuleNotFound" Kraken every time I try to do anything
+
+CKAN may have a corrupted download of the main repository metadata. Try running this before raising a bug report:
+
+`ckan.exe update`
+ 
 ## I'm on Unix, I cannot run .exe files!
 
 You can with this one, because ckan is magic! More seriously, the ckan client is built using [Mono](http://www.mono-project.com/), which makes it a cross-platform executable.
