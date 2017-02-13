@@ -16,6 +16,10 @@ cd Downloads
 
 mono ckan.exe
 ```
+_Note that you *may* need to specify the architecture (32 bit or 64 bit)._ If plain `mono ckan.exe` does not launch the app, then try making mono more chatty. The verbose setting can be removed once you figure out how to get it running, but its error messages might make that process easier:
+```
+mono --verbose --arch=32 ckan.exe
+```
 
 Alternatively, install via Homebrew
 
@@ -39,6 +43,13 @@ to ./KSP.app/Contents/MacOS/KSP ![](http://i.imgur.com/71toxpF.png)
 _NOTE_: On OSX Yosemite, this needs to be `./KSP.app --args -single-instance`, per [this support issue](https://github.com/KSP-CKAN/CKAN/issues/1326#issuecomment-125541306).
 
 You can verify that this is the correct path by going to your Kerbal Space Program folder, usually /Users/username/Library/Application Support/Steam/SteamApps/common/Kerbal Space Program ![](http://i.imgur.com/VU52ZUb.png)
+
+_NOTE_: if you installed KSP from GOG rather than Steam, then it probably lives in /Applications/Kerbal\ Space\ Program and that folder is not navigable from the CKAN UI. The way around this is to create a link in your home directory:
+```
+cd $HOME
+ln -s /Applications/Kerbal\ Space\ Program KSP
+```
+Now a directory "KSP" will appear in your "Personal Folder" in the file navigator within CKAN.
 
 Right clicking KSP and choosing "Show Package Contents" ![](http://i.imgur.com/1dPO5fs.png)
 
