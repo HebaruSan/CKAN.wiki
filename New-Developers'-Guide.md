@@ -19,7 +19,7 @@ foo(1);
 
 In its essence, CKAN consists of a core library module ("core"), a command-line client ("the command-line") and a GUI client ("the GUI") - collectively referred to as "CKAN" and a large number of supporting tools such as parsers, validators and bots ("CKAN Tools", "the tools" or "the toolset").
 
-While CKAN itself is written exclusively in C# .NET, the toolset sports a variety of programming languages such as Perl, bash and others. Contributions to CKAN are expected to be in C#, use .NET 4.5 and be compatible with both Mono (Win32, Linux, MacOSX) and Visual Studio (Win32) environments. There is no such limitation present when contributing to the tools, they can be in any language and use any platform as long as it is [FOSS](http://en.wikipedia.org/wiki/Free_and_open-source_software) and is available on all of our development targets - modern Linux- based and Windows operating systems.
+While CKAN itself is written exclusively in C# .NET, the toolset sports a variety of programming languages such as Perl, bash and others. Contributions to CKAN are expected to be in C#, use .NET 4.5 and be compatible with both Mono (Win32, Linux, MacOSX) and Visual Studio (Win32) environments. There is no such limitation present when contributing to the tools, they can be in any language and use any platform as long as it is [FOSS](http://en.wikipedia.org/wiki/Free_and_open-source_software) and is available on all of our development targets - modern Linux-based and Windows operating systems.
 
 ### Glossary
 
@@ -94,7 +94,7 @@ will print the download URL for a mod. Note that optional fields in the schema c
 * Allows us to manipulate files without worrying about incomplete changes due to run- time errors.
 * You can use it by instantiating a new `FilesystemTransaction` object, then using its methods `OpenFileWrite`, `RemoveFile`, `CreateDirectory`, `DeleteDirectory`. To actually apply all the operations, call `Commit()`. It's useful to `Rollback()` if you're sure to roll back a transaction, but it's not necessary, not calling `Commit()` is enough to be sure you haven't done any damage to the user's files
 * `OpenFileWrite` returns a `TransactionalFileWriter` object, you can use its `Stream` property to get a `FileStream` instance which you can write to.
-* Isn't actually atomic, most filesystems and/ or hardware don't support it. It just queues all operations and then executes them at once on `Commit()`
+* Isn't actually atomic, most filesystems and/or hardware don't support it. It just queues all operations and then executes them at once on `Commit()`
 
 #### User ([User.cs](https://github.com/KSP-CKAN/CKAN/blob/master/Core/User.cs))
 * The User class allows interaction with the User from core code
@@ -121,9 +121,9 @@ The GUI client is sadly much more complicated than the command-line one, mostly 
 
 See also the wiki on [[Build Environment]].
 
-### Linux- based operating systems
+### Linux-based operating systems
 
-You will need at least [MonoDevelop](http://monodevelop.com/) and [Mono](http://www.mono-project.com/) to be able to open and build the CKAN.sln file. You can use `xbuild` that comes with Mono for command-line builds. To use it, run `xbuild` in the directory containing `CKAN.sln`. MonoDevelop aims to be a full C#- capable IDE similarly to Visual Studio as comes with an editor, compiler and debugger.
+You will need at least [MonoDevelop](http://monodevelop.com/) and [Mono](http://www.mono-project.com/) to be able to open and build the CKAN.sln file. You can use `xbuild` that comes with Mono for command-line builds. To use it, run `xbuild` in the directory containing `CKAN.sln`. MonoDevelop aims to be a full C#- capable IDE similarly to Visual Studio and comes with an editor, compiler and debugger.
 
 ### Windows
 
