@@ -11,10 +11,10 @@ git clone https://github.com/KSP-CKAN/CKAN.git
 cd CKAN
 ```
 
-*2) Type make:*
+*2) Run cake build script:*
 
 ```
-make
+./build
 ```
 
-If nothing failed, the new `ckan.exe` will reside in the current working directory. You can also `make test` to build with tests.
+If nothing failed, the new `ckan.exe` will reside in the `CKAN/_build/` directory. You can also `./build test` to build with NUnit tests.
