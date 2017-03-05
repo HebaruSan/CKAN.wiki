@@ -1,8 +1,8 @@
 # User guide
 
-In this page you will learn how to install CKAN and use it to install your first mod. Please note that CKAN is still under active development, and the information on this page might be out of date.
+In this page you will learn how to install CKAN and use it to install your first mod. Please note that CKAN is still under active development and that the information on this page might be out of date.
 
-The CKAN client is heavily inspired by the many package management utilities available on unix platforms: you might be already familiar with one of them.
+The CKAN client is heavily inspired by the many package management utilities available on Unix platforms: you might be already familiar with one of them.
 
 ## Installing the client
 
@@ -17,9 +17,9 @@ Note: Mono, like .Net, runs on a VM platform similar to (and inspired by) JVM. M
 Just place the executable in any folder you like: the client can manage all your KSP installations from anywhere on your disk, so you don't have to worry about its location.
 
 NOTES: 
-* If you're running Ubuntu 14.04 please check out our [[Installing CKAN on Ubuntu 14.04]] guide.
-* If you're running OSX please check out our [[Installing CKAN on OSX]] guide.
-* If you're running Archlinux you can use [ckan](https://aur.archlinux.org/packages/ckan) or [ckan-git](https://aur.archlinux.org/packages/ckan-git) from [AUR](https://aur.archlinux.org/)
+* If you're running Ubuntu 14.04, please check out our [[Installing CKAN on Ubuntu 14.04]] guide.
+* If you're running OSX, please check out our [[Installing CKAN on OSX]] guide.
+* If you're running Archlinux, you can use [ckan](https://aur.archlinux.org/packages/ckan) or [ckan-git](https://aur.archlinux.org/packages/ckan-git) from [AUR](https://aur.archlinux.org/)
 
 ## Using the client
 
@@ -46,7 +46,7 @@ When you first launch CKAN, it will ask if you want to use auto-updates which is
 
 ![Refresh button](http://i.imgur.com/32vaVmF.png)
 
-To install (or remove) a mod, just tick (or untick) the corresponding checkbox. In the picture USI Freight Transport Technologies have been choosen. A new tab now appears called "Changeset". Take note that nothing have yet been installed.
+To install (or remove) a mod, just tick (or untick) the corresponding checkbox. In the picture, USI Freight Transport Technologies have been chosen. A new tab now appears called "Changeset". Take note that nothing have yet been installed.
 
 ![Choose mod](http://i.imgur.com/Px5zwGe.png)
 
@@ -54,11 +54,11 @@ When you click on the Changeset tab it will show the list of mods you have choos
 
 ![USI FTT changeset tab](http://i.imgur.com/3iPbGpz.png)
 
-By clicking "Apply" you will initiate the installation of the listed mods and a new tab will open up showing download progression, download speed and installation messages. After installation is complete everything will work out of the box!
+By clicking "Apply", you will initiate the installation of the listed mods and a new tab will open up showing download progression, download speed and installation messages. After installation is complete everything will work out of the box!
 
-Should anything go wrong during the installation, CKAN will make sure to revert the status of the GameData directory to its previous state, so don't worry about ruining your installation!
+Should anything go wrong during the installation, CKAN will revert the GameData directory to its previous state, so don't worry about ruining your installation!
 
-If one or more of the mods you are installing also recommends or suggests that you install other packages you will be shown a series of dialogs where you can select them: all of these are optional, so feel free to choose what you like and ignore the rest.
+If one or more of the mods you are installing also recommends that you install other packages you will be shown a series of dialogs where you can select them: all of these are optional, so feel free to choose what you like and ignore the rest.
 
 ### Using the CLI
 
