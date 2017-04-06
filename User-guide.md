@@ -31,6 +31,7 @@ While the GUI is certainly the easiest option, advanced users might feel more co
 
 ### Using the GUI
 
+![CKAN v1.22.1 main screen](https://github.com/KSP-CKAN/CKAN/blob/master/Screenshots/ckan-main-1.22.1.png)
 
 To open the GUI, just run the executable you have downloaded with no arguments to bring up the window. From here you can:
 - see all the available packages;
@@ -38,7 +39,7 @@ To open the GUI, just run the executable you have downloaded with no arguments t
 - manage and launch any KSP installation.
 - install metapackages
 
-When you first launch CKAN, it will ask if you want to use auto-updates which is recommended to always have the latest version. After that a dialog window will appear after CKAN has scanned your system to find your KSP installation directory: if for any reason it's unable to find it on its own, or if you want to manage another installation, you can just add another using the "Add new" button.
+When you first launch CKAN, it will ask if you want to use auto-updates which is recommended to always have the latest version. After that a dialog window will appear after CKAN has scanned your system to find your KSP installation directory: if for any reason it's unable to find it on its own, or if you want to manage another installation, you can just add another using the "Add new" button. Browse to your KSP installation and select the `buildID.txt` or `buildID64.txt` file, then click `Open`.
 
 ![Choose KSP install](http://i.imgur.com/iadAF2a.png)
 
