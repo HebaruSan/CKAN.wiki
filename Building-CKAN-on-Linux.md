@@ -1,18 +1,36 @@
 Building CKAN from master is very simple, but may be non- obvious to new users. This guide will explain how to build the most recent version of CKAN from source.
 
-*Build Requirements*
+## Build Requirements
 
 Build-requirements for the various platforms, including Linux, are [here](https://github.com/KSP-CKAN/CKAN/wiki/Build-Environment).
 
-*1) Clone the repo:*
+## Build process
 
+### Build from remote repository
+1. Clone the repo:
 ```
 git clone https://github.com/KSP-CKAN/CKAN.git
 cd CKAN
 ```
 
-*2) Run cake build script:*
+2. Run cake build script:
+```
+./build
+```
 
+### Build in existing repository
+1. `cd` to CKAN directory and pull the latest commit:
+```
+cd path/to/CKAN/
+git pull
+```
+
+2. Remove _build/ directory, if exists:
+```
+rm -rf _build/
+```
+
+3. Run cake build script:
 ```
 ./build
 ```
