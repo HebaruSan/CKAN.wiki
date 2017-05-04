@@ -9,6 +9,7 @@
 - [[User guide]]
 - [[Adding a mod to the CKAN]]
 - [[Basic Troubleshooting]]
+- [[Clean and reinstall process]]
 - [[Sharing a modlist (metapackages)]]
 
 ### Contributing
