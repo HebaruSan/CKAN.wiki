@@ -61,8 +61,8 @@ When merging a pull request, make sure:
 
 # Compiling
 
-## Linux, command-line
+## From a command-line
 
-Type `make`. You'll get a `ckan.exe` and `netkan.exe` in the top level folder.
+Type `./build`. You'll get a `_build` folder created, which will include `ckan.exe` and `netkan.exe` if all is successful.
 
-Type `make test` to make with tests.
+See [[Building CKAN]] for more details.
