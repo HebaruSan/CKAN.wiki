@@ -123,13 +123,15 @@ See also the wiki on [[Build Environment]].
 
 ### Linux-based operating systems
 
-You will need at least [MonoDevelop](http://monodevelop.com/) and [Mono](http://www.mono-project.com/) to be able to open and build the CKAN.sln file. You can use `xbuild` that comes with Mono for command-line builds. To use it, run `xbuild` in the directory containing `CKAN.sln`. MonoDevelop aims to be a full C#- capable IDE similarly to Visual Studio and comes with an editor, compiler and debugger.
+You will need at least [MonoDevelop](http://monodevelop.com/) and [Mono](http://www.mono-project.com/) to be able to open and build the CKAN.sln file.  MonoDevelop aims to be a full C#- capable IDE similarly to Visual Studio and comes with an editor, compiler and debugger.
+
+Run the included `build` script to download all the dependencies via the [NuGet](https://docs.microsoft.com/en-us/nuget/what-is-nuget) packaging system and build CKAN and NetKAN with the [Cake](https://cakebuild.net/) build system.
 
 ### Windows
 
 You most likely want to use [Visual Studio](http://www.visualstudio.com/). Although proprietary, the [Express version](http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx) is fully capable (same compiler as the other versions) and comes at zero cost. As an alternative, you can also use MonoDevelop on Windows.
 
-First thing you will have to do is [fork](https://help.github.com/articles/fork-a-repo/) CKAN's [master branch](https://github.com/KSP-CKAN/CKAN). 
+First thing you will have to do is [clone](https://help.github.com/articles/cloning-a-repository/) CKAN's [master branch](https://github.com/KSP-CKAN/CKAN.git). 
 
 ## Communication with other contributors
 
