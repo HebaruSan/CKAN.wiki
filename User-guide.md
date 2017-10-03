@@ -17,7 +17,7 @@ Note: Mono, like .Net, runs on a VM platform similar to (and inspired by) JVM. M
 Just place the executable in any folder you like: the client can manage all your KSP installations from anywhere on your disk, so you don't have to worry about its location.
 
 NOTES: 
-* If you're running Ubuntu 14.04, please check out our [[Installing CKAN on Ubuntu 14.04]] guide.
+* If you're running Ubuntu, please check out our [[Installing CKAN on Ubuntu]] guide.
 * If you're running OSX, please check out our [[Installing CKAN on OSX]] guide.
 * If you're running Archlinux, you can use [ckan](https://aur.archlinux.org/packages/ckan) or [ckan-git](https://aur.archlinux.org/packages/ckan-git) from [AUR](https://aur.archlinux.org/)
 
