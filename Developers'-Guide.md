@@ -48,18 +48,8 @@ There are lots of examples in the `Tests` project, and the [NUnit Quickstart](ht
 
 ### How to run NUnit tests from a Linux command line
 
-Note that the version numbers in these instructions may change over time. Check the `_build` folder to figure out the exact commands.
-
-1. `build` CKAN to ensure availability of NuGet and compile the tests.
-2. Install the latest `NUnit.Console` (your distro's version is likely to be too old):
-   ```
-   mono _build/tools/NuGet/4.1.0/nuget.exe install nunit.console
-   ```
-3. Run the tests:
-   ```
-   mono _build/lib/nuget/NUnit.ConsoleRunner.3.7.0/tools/nunit3-console.exe _build/out/CKAN.Tests/Debug/bin/CKAN.Tests.dll
-   ```
-4. A `TestResult.xml` file will be generated in the current directory containing full output of all tests.
+1. `./build test`
+2. A `TestResult.xml` file will be generated in the current directory containing full output of all tests.
 
 ## Document your code
 
