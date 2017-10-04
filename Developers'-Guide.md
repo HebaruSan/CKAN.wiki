@@ -46,6 +46,21 @@ Even if they're just placeholders. Each class should have a test file associated
 
 There are lots of examples in the `Tests` project, and the [NUnit Quickstart](http://www.nunit.org/index.php?p=quickStart&r=2.6.3) is a good place to get started.
 
+### How to run NUnit tests from a Linux command line
+
+Note that the version numbers in these instructions may change over time. Check the `_build` folder to figure out the exact commands.
+
+1. `build` CKAN to ensure availability of NuGet and compile the tests.
+2. Install the latest `NUnit.Console` (your distro's version is likely to be too old):
+   ```
+   mono _build/tools/NuGet/4.1.0/nuget.exe install nunit.console
+   ```
+3. Run the tests:
+   ```
+   mono _build/lib/nuget/NUnit.ConsoleRunner.3.7.0/tools/nunit3-console.exe _build/out/CKAN.Tests/Debug/bin/CKAN.Tests.dll
+   ```
+4. A `TestResult.xml` file will be generated in the current directory containing full output of all tests.
+
 ## Document your code
 
 * While it's ugly, the C# `<summary>...</summary>` syntax works across IDEs, and provides useful feedback to developers as to what a method does. Consider using it whenever possible.
