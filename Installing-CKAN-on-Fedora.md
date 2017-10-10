@@ -1,9 +1,9 @@
-Fedora provides an outdated version of Mono (2.x.x) while CKAN requires Mono >= 3.x.x. If you try to run CKAN with the old mono you will get an error similar to the one below:
+Fedora 22 and older provides an outdated version of Mono (2.x.x) while CKAN requires Mono >= 3.x.x. If you try to run CKAN with the old mono you will get an error similar to the one below:
 ```
 System.Windows.Forms.SplitContainer doesn't implement interface System.ComponentModel.ISupportInitialize
 ```
 
-# Installing Mono 3 on Fedora
+# Installing Mono 3 on Fedora 22 or older
 
 [The official update](http://fedoraproject.org/wiki/Changes/Mono_3.4) is still pending but you can install [the experimental one](http://copr.fedoraproject.org/coprs/elsupergomez/mono/).
 From a terminal, login as root using `su -l` and setup the COPR repository:
