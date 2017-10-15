@@ -15,6 +15,11 @@ This has the advantage that if the merge is undone, so is the changelog entry.
 
 Making sure the changelog is up-to-date is important for our next step, which is...
 
+## Before the release
+
+1. Build the final code base and test that CKAN will launch on both Windows and Linux, will install, remove and update mods.
+2. Ideally, create a Pre-release first and ask the @MacOS-Testers and @Wranglers teams to try the new client and report any issues.
+
 ## Making a release!
 
 CKAN releases are mostly automated, but the full process is:
