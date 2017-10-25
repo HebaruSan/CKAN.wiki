@@ -45,15 +45,15 @@ When you first launch CKAN, it will ask if you want to use auto-updates which is
 
 **The first thing you will want to do is to click the "Refresh" button**: this will update CKAN's registry from the online repository to refresh the list of available mods and updates.
 
-![Refresh button](http://i.imgur.com/32vaVmF.png)
+![Refresh button](https://i.imgur.com/CygwZ9p.png)
 
 To install (or remove) a mod, just tick (or untick) the corresponding checkbox. In the picture, USI Freight Transport Technologies have been chosen. A new tab now appears called "Changeset". Take note that nothing have yet been installed.
 
-![Choose mod](http://i.imgur.com/Px5zwGe.png)
+![Choose mod](https://i.imgur.com/jXa2XpA.png)
 
 When you click on the Changeset tab it will show the list of mods you have choosen as well as their dependencies. For USI Freight Transport Technologies this looks as follows.
 
-![USI FTT changeset tab](http://i.imgur.com/3iPbGpz.png)
+![USI FTT changeset tab](https://i.imgur.com/xwWn6m3.png)
 
 By clicking "Apply", you will initiate the installation of the listed mods and a new tab will open up showing download progression, download speed and installation messages. After installation is complete everything will work out of the box!
 
