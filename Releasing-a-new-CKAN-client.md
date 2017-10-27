@@ -7,7 +7,7 @@ $ git checkout master
 $ git merge someuser/somebranch --no-commit --no-ff # This merges your PR, but doesn't commit it.
 $ vim CHANGELOG.md                                  # Or whatever your favourite editor is, if not vim.
 $ git add CHANGELOG.md
-$ git commit                                        # This commits the merge, *and* your changes to CHANGELOG.md
+$ git commit -m 'Merge #<PR-Num> <Description>'     # This commits the merge, *and* your changes to CHANGELOG.md
 $ git push
 ```
 
