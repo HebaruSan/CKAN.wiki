@@ -1,6 +1,6 @@
 ## When merging pull requests
 
-Merging pull requests is a great time up update `CHANGELOG.md`. You can do this as a separate commit on master, but with a bit of git-fu you can update it as part of the merge commit itself!
+Merging pull requests is a great time to update `CHANGELOG.md`. You can do this as a separate commit on master, but with a bit of git-fu you can update it as part of the merge commit itself!
 
 ```
 $ git checkout master
