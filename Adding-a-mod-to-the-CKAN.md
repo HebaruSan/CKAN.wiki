@@ -330,6 +330,16 @@ If you need it, the complete CKAN metadata spec is available, in both [human rea
 
 # Troubleshooting
 
+## Bot status
+
+The indexing bot's most recently checked mods and error messages are listed on this page:
+
+http://status.ksp-ckan.org/
+
+This is mostly useful for mods hosted on GitHub, Curse, and SpaceDock, as mods hosted elsewhere cannot be checked for new releases automatically.
+
+Note that the status page reflects only the bot's processing, and is does not change when a mod's metadata is modified manually via pull requests on GitHub. However, such updates will be shown after the bot's next pass is completed.
+
 ## Licensing
 
 The ckan bots need to run some checks on the file before they can accept it as valid. Unfortunately, this comes with an unpleasant restriction: the file will only be accepted if the license matches one defined in the [CKAN schema](https://github.com/pjf/CKAN/blob/master/CKAN.schema).
