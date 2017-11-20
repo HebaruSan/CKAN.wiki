@@ -338,7 +338,7 @@ http://status.ksp-ckan.org/
 
 This is mostly useful for mods hosted on GitHub, Curse, and SpaceDock, as mods hosted elsewhere cannot be checked for new releases automatically.
 
-Note that the status page reflects only the bot's processing, and is does not change when a mod's metadata is modified manually via pull requests on GitHub. However, such updates will be shown after the bot's next pass is completed.
+Note that the status page reflects only the bot's processing, and does not change when a mod's metadata is modified manually via pull requests on GitHub. However, such updates will be shown after the bot's next pass is completed.
 
 ## Licensing
 
