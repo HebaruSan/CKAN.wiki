@@ -1,27 +1,31 @@
+## Installing manually
+
 This guide assume that your downloads go into the default "Downloads" directory.
 
-* Download and install Mono
+1. Download and install Mono
 
->[Mono 3] (http://download.mono-project.com/archive/3.12.1/macos-10-x86/MonoFramework-MDK-3.12.1.macos10.xamarin.x86.pkg) (for Yosemite users)
+   > [Mono 4](http://download.mono-project.com/archive/4.2.1/macos-10-universal/MonoFramework-MDK-4.2.1.102.macos10.xamarin.universal.pkg) (for El Capitan users)
 
->[Mono 4](http://download.mono-project.com/archive/4.2.1/macos-10-universal/MonoFramework-MDK-4.2.1.102.macos10.xamarin.universal.pkg) (for El Capitan users)
+   > [Mono 3](http://download.mono-project.com/archive/3.12.1/macos-10-x86/MonoFramework-MDK-3.12.1.macos10.xamarin.x86.pkg) (for Yosemite users)
 
-* Get the latest version of CKAN from [the releases page](https://github.com/KSP-CKAN/CKAN/releases)
+2. Get the latest version of CKAN from [the releases page](https://github.com/KSP-CKAN/CKAN/releases)
 
-* Press Cmd+Spacebar on your keyboard, write "Terminal" and the press Enter
+3. Press Cmd+Spacebar on your keyboard, type "Terminal" and the press Enter
 
-* In the terminal that opens write the following with an Enter keystroke after each line
-```
-cd Downloads
+4. In the terminal that opens type the following with an Enter keystroke after each line
 
-mono ckan.exe
-```
-_Note that you *may* need to specify the architecture (32 bit or 64 bit)._ If plain `mono ckan.exe` does not launch the app, then try making mono more chatty. The verbose setting can be removed once you figure out how to get it running, but its error messages might make that process easier:
-```
-mono --verbose --arch=32 ckan.exe
-```
+   ```
+   cd Downloads
+   mono ckan.exe
+   ```
 
-Alternatively, install via Homebrew
+   _Note that you *may* need to specify the architecture (32 bit or 64 bit)._ If plain `mono ckan.exe` does not launch the app, then try making mono more chatty. The verbose setting can be removed once you figure out how to get it running, but its error messages might make that process easier:
+
+   ```
+   mono --verbose --arch=32 ckan.exe
+   ```
+
+## Installing via Homebrew
 
 _NOTE_: An earlier version of Mono will be installed, which is **not compatible** with CKAN under **El Capitan** (see [this issue](https://github.com/KSP-CKAN/CKAN/issues/1501))
 ```
