@@ -166,17 +166,17 @@ Copy paste the following into a new file titled `<identifier>.netkan` (see later
 
     {
     	"spec_version": 1,
-      	"identifier"  : "<identifier>",
-      	"name"        : "User-friendly name for the mod",
-        "author"	  : [ "author1", "author2", "author3" ],
-      	"abstract"	  : "A short description of what the mod does",
-      	"version"	  : "1.2.3",
-		"ksp_version" : "1.0.2",
-      	"license"	  : "GPL-3.0",
-        "resources": {
-            "homepage": "<url>"
-        },
-      	"download": "<download_url>"
+    	"identifier"  : "<identifier>",
+    	"name"        : "User-friendly name for the mod",
+    	"author"	  : [ "author1", "author2", "author3" ],
+    	"abstract"	  : "A short description of what the mod does",
+    	"version"	  : "1.2.3",
+    	"ksp_version" : "1.0.2",
+    	"license"	  : "GPL-3.0",
+    	"resources": {
+    		"homepage": "<url>"
+    	},
+    	"download": "<download_url>"
     }
 
 Please make sure that automated downloads are possible *and* allowed by the hosting solution.
