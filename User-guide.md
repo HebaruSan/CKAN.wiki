@@ -87,6 +87,50 @@ To see the full list of available commands, just run
 
 	ckan.exe help
 
+## Logging
+
+By default CKAN does not generate a log file. To enable it, save this file to the folder where you run ckan.exe:
+
+https://github.com/KSP-CKAN/CKAN/blob/master/GUI/log4net.xml
+
+This file can be edited with a text editor such as Notepad to customize how the log is generated. All of the standard [Apache log4net settings](https://logging.apache.org/log4net/release/manual/configuration.html) are supported.
+
+### Log file name
+
+This line controls the file name to use for logs:
+
+```xml
+    <file value="./CKAN.log" />
+```
+
+By default the same log file will be appended to each time you run CKAN. It's helpful to isolate each session in its own log file; to achieve this, try replacing the above line with this:
+
+```xml
+    <file type="log4net.Util.PatternString" value="CKAN-%date{yyyy-MM-dd_HH-mm-ss}.log" />
+```
+
+### Logging levels
+
+This line controls the verbosity of the log messages:
+
+```xml
+    <level value="WARN" />
+```
+
+To change which messages are logged, change WARN to your desired level:
+
+| Level | Description |
+| --- | --- |
+| OFF | Nothing will be logged. There is not much point in using this setting. |
+| FATAL | High severity errors that require immediate termination of the program will be logged. A typical session will create a 0-byte file with this setting. |
+| ERROR | Only exceptions and error messages are logged. A typical session will create a 0-byte file with this setting. |
+| WARN | In addition to errors, warnings about unusual conditions will be logged. A typical session will create a 0-byte file with this setting. This is the default in the `log4net.xml` file linked above. |
+| INFO | Basic summary messages are logged. A typical session results in 1-300 kilobytes of logs with this setting. |
+| DEBUG | Verbose details of every operation are logged. A typical session generates 30+ MB of logs and run significantly more slowly with this setting. |
+| ALL | Drink from the firehose. |
+
+tl;dr: Use INFO.
+
 ## Known issues
 
 You can [click here](https://github.com/KSP-CKAN/CKAN/issues?q=is%3Aopen+is%3Aissue+label%3Abug) to see a list of all issues we're currently tracking that we have confirmed as bugs. To see all issues (confirmed and unconfirmed bugs alike) [click here](https://github.com/KSP-CKAN/CKAN/issues).
