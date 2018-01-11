@@ -45,6 +45,9 @@ Version 1.0.2
 
 Believe it or not, this is the most reliable way to find your KSP version number, regardless of platform or build status.
 
+### What are all these repositories, and how does it all work?
+
+See "[[How does CKAN work?]]"
 
 ### How do mods become available via the CKAN?
 
