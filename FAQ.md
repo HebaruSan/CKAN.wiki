@@ -65,12 +65,11 @@ Hitting the button sends us an automated [pull request](https://github.com/KSP-C
 
 ### My mod is indexed on CKAN. Is there a graphic I can use to show this?
 
-Yes! Try this one: [![](https://img.shields.io/badge/CKAN-Indexed-brightgreen.svg)](https://github.com/KSP-CKAN/CKAN/blob/master/GUI/assets/ckan-indexed-100.png)
+Yes! Try this one: [![CKAN Indexed badge](https://img.shields.io/badge/CKAN-Indexed-green.svg)](https://img.shields.io/badge/CKAN-Indexed-green.svg)
 
-If you want to add this notice to your forum thread, you can use the following line to add the graphic:
-```
-[URL="http://forum.kerbalspaceprogram.com/threads/100067"][IMG]https://img.shields.io/badge/CKAN-Indexed-brightgreen.svg[/IMG][/URL]
-```
+To add it to your KSP forum thread, just paste the URL into the editing box:
+
+> https://img.shields.io/badge/CKAN-Indexed-green.svg
 
 ### I want the newest version of mod X but CKAN only provides the previous one
 
