@@ -67,9 +67,9 @@ Hitting the button sends us an automated [pull request](https://github.com/KSP-C
 
 Yes! Try this one: [![CKAN Indexed badge](https://img.shields.io/badge/CKAN-Indexed-green.svg)](https://img.shields.io/badge/CKAN-Indexed-green.svg)
 
-To add it to your KSP forum thread, just paste the URL into the editing box:
+To add it to your KSP forum thread, paste the URL into the editing box and choose "Paste as plain text instead":
 
-> https://img.shields.io/badge/CKAN-Indexed-green.svg
+> https<i></i>://img.shields.io/badge/CKAN-Indexed-green.svg
 
 ### I want the newest version of mod X but CKAN only provides the previous one
 
