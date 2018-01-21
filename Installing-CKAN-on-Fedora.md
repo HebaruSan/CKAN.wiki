@@ -58,11 +58,22 @@ or
 ```
 Oh no! Our download failed with a certificate error!
 ```
+or
+```
+Error: TrustFailure (Ssl error:1000007d:SSL routines:OPENSSL_internal:CERTIFICATE_VERIFY_FAILED)
+```
 
 ### Newer solution
 
 Use the new [cert-sync tool](http://www.mono-project.com/docs/about-mono/releases/3.12.0/#cert-sync) to update mono's certificate store.
-
+```
+cert-sync /path/to/ca-bundle.crt
+```
+Which on Fedora is more precisely:
+```
+cert-sync /etc/pki/tls/certs/ca-bundle.crt
+```
+You might have to run this command as root for certificates to actually update.
 ### Older solution
 
 Run the following command (as the same user you run CKAN with) to fix that:
