@@ -58,6 +58,13 @@ or
 ```
 Oh no! Our download failed with a certificate error!
 ```
+
+### Newer solution
+
+Use the new [cert-sync tool](http://www.mono-project.com/docs/about-mono/releases/3.12.0/#cert-sync) to update mono's certificate store.
+
+### Older solution
+
 Run the following command (as the same user you run CKAN with) to fix that:
 ```
 mozroots --import --ask-remove
