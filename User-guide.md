@@ -87,6 +87,16 @@ To see the full list of available commands, just run
 
 	ckan.exe help
 
+## Choosing compatible game versions
+
+By default, CKAN requires mods to be compatible with your exact game version. However, version compatibility is a fuzzy concept, and sometimes a mod may work with more versions than are currently reflected in CKAN. If you wish to make the requirement less strict, you can select additional game versions to be considered compatible:
+
+![menu option](https://i.imgur.com/9YHGB7D.png)
+
+![compatibility popup](https://i.imgur.com/cCfeSCh.png)
+
+However, remember that KSP often breaks mod compatibility, even between minor versions! If you install mods that are not explicitly compatible with your game version, your game may become unstable or raise error messages. Use this feature at your own risk!
+
 ## Logging
 
 By default CKAN does not generate a log file. To enable it, save this file to the folder where you run ckan.exe:
