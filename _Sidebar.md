@@ -11,6 +11,7 @@
 - [[Basic Troubleshooting]]
 - [[Clean and reinstall process]]
 - [[Sharing a modlist (metapackages)]]
+- [[Adding a GitHub API authtoken]]
 
 ### Contributing
 - [[Build Environment]]
