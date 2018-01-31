@@ -17,7 +17,7 @@ CKAN v 1.24.0 adds the ability to store and use personal authorisation tokens fo
 - Launch the CKAN GUI, choosing any KSP instance you like. The tokens are not specific to a KSP instance.
 - Click on Settings -> CKAN Settings
 - In the "Authentication Tokens" box, click New
-- Enter `github.com` in the Host box
+- Enter `api.github.com` in the Host box
 - Paste the token from the GitHub "Personal access tokens" page.
 - Click "Accept"
 
