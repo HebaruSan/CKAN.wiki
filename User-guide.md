@@ -26,6 +26,7 @@ NOTES:
 There are two ways to use the client:
 - using the GUI;
 - using the command line;
+- using the [consoleui](https://github.com/KSP-CKAN/CKAN/pull/2177);
 
 While the GUI is certainly the easiest option, advanced users might feel more comfortable using the command line.
 
