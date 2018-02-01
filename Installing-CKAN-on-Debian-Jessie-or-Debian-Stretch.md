@@ -33,4 +33,13 @@ chmod 755 ckan.exe
 ./ckan.exe
 ```
 
+## Meta key bug
+An unresolved bug in mono causes a crash when pressing the meta (windows/super) key. This can be prevented by starting ckan with:
+
+```
+mono --verify-all <path/to/ckan.exe> [ckan options]
+```
+
+As of the 1.24-PRE-1 release, the .deb package installs ckan.exe at `/usr/lib/ckan/ckan.exe` (`/usr/bin/ckan` is a shell script). Please note that this method has not been extensively tested with ckan.
+
 More information on [[using the client|User guide]] is also available.
