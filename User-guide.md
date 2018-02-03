@@ -23,7 +23,7 @@ NOTES:
 
 ## Using the client
 
-There are two ways to use the client:
+There are three ways to use the client:
 - using the GUI;
 - using the command line;
 - using the [consoleui](https://github.com/KSP-CKAN/CKAN/pull/2177);
