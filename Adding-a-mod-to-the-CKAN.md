@@ -52,6 +52,18 @@ While we *love* submissions of new .netkan files, it's also completely fine to [
 
 ## SpaceDock guide
 
+### Automatic
+
+When uploading your mod, look in the bottom right corner for a checkbox labeled "Add mod to CKAN":
+
+![SpaceDock new mod screen](https://i.imgur.com/PDjnpwJ.png)
+
+![SpaceDock Add mod to CKAN checkbox](https://i.imgur.com/FvbzLjG.png)
+
+If you check this checkbox, then a request to index your mod will be generated automatically and submitted to the CKAN team for review. They might need to make changes, but your work is complete!
+
+### Manual
+
 Because the mod is hosted on SpaceDock, once you set up the .netkan file the first time you shouldn't need to update it since CKAN can get required information from the SpaceDock API.
 
 Copy paste the following into a new file titled `<identifier>.netkan` (see later for how to choose an identifier):
@@ -158,7 +170,7 @@ If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-
 If the mod has "Dependencies or Recommended Companion Mods", see the [section](#dependencies-or-recommended-companion-mods) with that title, if not you can move on to the [Verifying Metadata Files](#verifying-metadata-files) section.
 
 
-## Other Host Guide
+## Other host guide
 
 If the mod uses a hosting solution other than SpaceDock, Github or Curse, it might still be possible to include it in the CKAN as long as the hosting allows automated downloads and you are willing to fill in a little bit of information.
 
