@@ -1,40 +1,43 @@
-# Installing dependencies
+## Install dependencies
 
-Required dependencies for CKAN are mono and development libraries of libcurl
-
-```
-sudo apt-get -y install mono-complete libcurl4-openssl-dev
-```
-
-# Installing certificates
-
-Certificates needs to be imported into Mono's certificate store, mozroots can download and import trusted root certificates from Mozilla's LXR.
+Required dependencies for CKAN are mono and the development libraries of libcurl:
 
 ```
-mozroots --import
+sudo apt-get update
+sudo apt-get install mono-complete ca-certificates libcurl4-openssl-dev
 ```
 
-# Installing CKAN
+## Import certificates
 
-Download the latest `ckan.exe` from https://github.com/KSP-CKAN/CKAN/releases.
+See [[SSL certificate errors]] if you encounter errors related to certificates.
 
-Now you can start CKAN
+## Download
 
-Option 1:
+Download the [latest release of CKAN](https://github.com/KSP-CKAN/CKAN/releases/latest).
+
+## Run CKAN
+
+You can run CKAN with the Mono interpreter:
+
 ```
 mono ckan.exe
 ```
 
-Option 2:
+Or to run without including mono in the command, run this once to make ckan.exe executable:
+
 ```
-# Make ckan.exe executable (you only need to do this once)
 chmod 755 ckan.exe
-# Start ckan
+```
+
+Then you can run it directly:
+
+```
 ./ckan.exe
 ```
 
 ## Meta key bug
-An unresolved bug in mono causes a crash when pressing the meta (windows/super) key. This can be prevented by starting ckan with:
+
+An unresolved bug in mono can cause a crash when pressing the meta (windows/super) key. This can be prevented by starting ckan with:
 
 ```
 mono --verify-all <path/to/ckan.exe> [ckan options]
