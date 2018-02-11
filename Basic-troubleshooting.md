@@ -5,14 +5,13 @@ A process to work around most errors caused by changing metadata is to [[clean a
 
 - If you are on an OS X or Linux system first of all make sure that you have the latest version of Mono which is available [here](http://www.mono-project.com/download/). This also applies if you are getting the `Error in autoupdate: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure` message on startup.
 
-*You can check your current version with `mono --version` in a terminal of your choice*
+  *You can check your current version with `mono --version` in a terminal of your choice*
 
 - Try redownloading the ckan.exe and running it again. The file can be found [here](https://github.com/KSP-CKAN/CKAN/releases)
 
 - Put the ckan.exe inside your KSP root directory and try running it from there if you aren't already doing so
 
-- Under Linux or OS X you might need to update mono's certificates using the command `mozroots --import --ask-remove`. On some newer Linux distributions, the command may be `cert-sync --user /etc/pki/tls/cert.pem`.
-*NOTE: mozroots/cert-sync is user specific and as such must be ran as the same user running the commands to start CKAN*
+- Under Linux or OS X you might need to update mono's certificates. See [[SSL certificate errors]] if you encounter errors related to certificates.
 
 - As of version 1.6.6 CKAN requires a libcurl library under Linux which can be installed via apt-get in Debian derivatives and is named `libcurl4-openssl-dev`. In Fedora derivatives or other dists using RPM use `yum install libcurl-devel`
 
