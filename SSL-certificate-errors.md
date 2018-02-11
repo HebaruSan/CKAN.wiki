@@ -52,6 +52,7 @@ Fedora:
 
 ```
 sudo cert-sync /etc/pki/tls/certs/ca-bundle.crt
+cert-sync --user /etc/pki/tls/cert.pem
 ```
 
 Arch:
