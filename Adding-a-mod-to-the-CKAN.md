@@ -68,12 +68,14 @@ Because the mod is hosted on SpaceDock, once you set up the .netkan file the fir
 
 Copy paste the following into a new file titled `<identifier>.netkan` (see later for how to choose an identifier):
 
-    {
-        "spec_version" : 1,
-        "identifier"   : "<identifier>",
-        "$kref"        : "#/ckan/spacedock/<sdid>",
-        "license"      : "<license string>"
-    }
+```json
+{
+    "spec_version" : 1,
+    "identifier"   : "<identifier>",
+    "$kref"        : "#/ckan/spacedock/<sdid>",
+    "license"      : "<license string>"
+}
+```
 
 The `spec_version` is the version of CKAN required to read the metadata, you should not change this.
 
@@ -97,16 +99,18 @@ If the mod has "Dependencies or Recommended Companion Mods", see the [section](#
 
 Copy paste the following into a new file titled `<identifier>.netkan` (see later for how to choose an identifier):
 
-    {
-        "spec_version" : 1,
-        "identifier"   : "<identifier>",
-        "$kref"        : "#/ckan/github/<user>/<repo>",
-        "license"      : "CC-BY-4.0",
-        "ksp_version"  : "1.0.2",
-        "resources": {
-            "homepage": "<url>"
-        }
+```json
+{
+    "spec_version" : 1,
+    "identifier"   : "<identifier>",
+    "$kref"        : "#/ckan/github/<user>/<repo>",
+    "license"      : "CC-BY-4.0",
+    "ksp_version"  : "1.0.2",
+    "resources": {
+        "homepage": "<url>"
     }
+}
+```
 
 The `spec_version` is the version of CKAN required to read the metadata, you should not change this.
 
@@ -138,16 +142,18 @@ Because the mod is hosted on Curse, once you set up the .netkan file the first t
 
 Copy paste the following into a new file titled `<identifier>.netkan` (see later for how to choose an identifier):
 
-    {
-        "spec_version" : 1,
-        "identifier"   : "<identifier>",
-        "$kref"        : "#/ckan/curse/<curseid>",
-        "license"      : "<license string>",
-        "abstract"     : "A short description of what the mod does",
-        "resources": {
-            "homepage": "<url>"
-        }
+```json
+{
+    "spec_version" : 1,
+    "identifier"   : "<identifier>",
+    "abstract"     : "A short description of what the mod does",
+    "$kref"        : "#/ckan/curse/<curseid>",
+    "license"      : "<license string>",
+    "resources": {
+        "homepage": "<url>"
     }
+}
+```
 
 The `spec_version` is the version of CKAN required to read the metadata, you should not change this unless adding other elements to the netkan such as install directives.
 
@@ -176,20 +182,22 @@ If the mod uses a hosting solution other than SpaceDock, Github or Curse, it mig
 
 Copy paste the following into a new file titled `<identifier>.netkan` (see later for how to choose an identifier):
 
-    {
-    	"spec_version": 1,
-    	"identifier"  : "<identifier>",
-    	"name"        : "User-friendly name for the mod",
-    	"author"	  : [ "author1", "author2", "author3" ],
-    	"abstract"	  : "A short description of what the mod does",
-    	"version"	  : "1.2.3",
-    	"ksp_version" : "1.0.2",
-    	"license"	  : "GPL-3.0",
-    	"resources": {
-    		"homepage": "<url>"
-    	},
-    	"download": "<download_url>"
-    }
+```json
+{
+    "spec_version": 1,
+    "identifier"  : "<identifier>",
+    "name"        : "User-friendly name for the mod",
+    "author"	  : [ "author1", "author2", "author3" ],
+    "abstract"	  : "A short description of what the mod does",
+    "version"	  : "1.2.3",
+    "ksp_version" : "1.0.2",
+    "license"	  : "GPL-3.0",
+    "resources": {
+    	"homepage": "<url>"
+    },
+    "download": "<download_url>"
+}
+```
 
 Please make sure that automated downloads are possible *and* allowed by the hosting solution.
 
@@ -219,31 +227,54 @@ If the mod has "Dependencies or Recommended Companion Mods", see the [section](#
 
 If the distribution contains a valid `.version` file for [KSP-AVC](http://forum.kerbalspaceprogram.com/threads/79745), we can search it for information about which versions of KSP the mod works with. This is done with just one special line:
 
+```json
     "$vref" : "#/ckan/ksp-avc"
+```
 
 You should leave out the `ksp_version` field if you use `$vref`.
+
+## Internal `.ckan` files
+
+Sometimes your mod's metadata might need to change due to underlying changes in a new release. For example, a new version of your mod may depend on a particular version of another mod, or it may introduce a conflict with some mod that doesn't apply to older versions. Or you may wish to change your install paths. It can be hard to figure out the timing of such changes so that the old version is not accidentally changed and the new version is not released under the old metadata.
+
+In these cases you can put the version-specific metadata in your downloaded ZIP file, in a file with the `.ckan` extension. The indexing bot will read this file and add any properties it contains to that version's metadata. For example, if a new version requires Ringworld 0.1.0 and conflicts with TransferWindowPlanner, putting this file in the ZIP would take care of those requirements without affecting other versions:
+
+```json
+{
+    "spec_version": "v1.16",
+    "depends": [
+	{ "name": "Ringworld", "version": "0.1.0" }
+    ],
+    "conflicts": [
+	{ "name": "TransferWindowPlanner" }
+    ]
+}
+```
+
+Note that an internal `.ckan` file can only **add** properties; it cannot override or remove properties that are set in your main netkan entry!
 
 ## Dependencies or Recommended Companion Mods
 
 If the mod has relationships to other mods, you can easily tell CKAN by adding just a few lines:
 
-    {
-        "spec_version" : 1,
-        "identifier"   : "<identifier>",
-        "$kref"        : "#/ckan/spacedock/<ksid>",
+```json
+{
+    "spec_version" : 1,
+    "identifier"   : "<identifier>",
+    "$kref"        : "#/ckan/spacedock/<ksid>",
 
-        "depends": [
-            { "name": "ModuleManager" }
-        ],
-        "recommends": [
-            { "name": "RasterPropMonitor" }
-        ],
-        "suggests": [
-            { "name": "Firespitter" },
-            { "name": "KerbalEngineerRedux" }
-        ]
-        
-    }
+    "depends": [
+        { "name": "ModuleManager" }
+    ],
+    "recommends": [
+        { "name": "RasterPropMonitor" }
+    ],
+    "suggests": [
+        { "name": "Firespitter" },
+        { "name": "KerbalEngineerRedux" }
+    ]
+}
+```
 
 **Dependencies**
 
@@ -265,40 +296,44 @@ Remember to make sure to specify the mod's `identifier` in the "name" field, or 
 
 If the mod has some more elaborate installation instructions, you can use an "install stanza" to make sure everything ends up in the right place. The simplest case is when the mod name is different from the directory you need to install; for example, if an author has multiple mods installed to the same directory you could use:
 
-    {
-        "spec_version" : 1,
-        "identifier"   : "<identifier>",
-        "$kref"        : "#/ckan/spacedock/<ksid>",
+```json
+{
+    "spec_version" : 1,
+    "identifier"   : "<identifier>",
+    "$kref"        : "#/ckan/spacedock/<ksid>",
 
-        "install": [
-            {
-                "file"       : "GameData/MyAuthorName",
-                "install_to" : "GameData"
-            }
-        ]
-    }
+    "install": [
+        {
+            "file"       : "GameData/MyAuthorName",
+            "install_to" : "GameData"
+        }
+    ]
+}
+```
 
 In this case if a .zip file has a path to the mod of `GameData/MyAuthorName/MyMod` the `MyMod` folder will be installed to the user as `GameData/MyAuthorName/MyMod`. In some cases directory structures aren't important. For example if the .zip file has a path to the mod of `hello/world/MyMod` then you would want `"file" : "hello/world/MyMod"` so that the "MyMod" folder from the zip is installed directly to the "GameData" folder for the user.
 
 You can have multiple install sections if you need to install multiple parts and/or have ship files to copy:
 
-        "install": [
-            {
-                "file"       : "GameData/MyAuthorName/MyMod",
-                "install_to" : "GameData",
-                "comment"    : "This is the main install for MyMod"
-            },
-            {
-                "file"       : "GameData/TextureReplacer",
-                "install_to" : "GameData",
-                "comment"    : "This would be TextureReplacer configs for MyMod"
-            },
-            {
-                "file"       : "Extras/Ships/VAB",
-                "install_to" : "Ships",
-                "comment"    : "This would correctly install ships from the mod"
-            }
-        ]
+```json
+    "install": [
+        {
+            "file"       : "GameData/MyAuthorName/MyMod",
+            "install_to" : "GameData",
+            "comment"    : "This is the main install for MyMod"
+        },
+        {
+            "file"       : "GameData/TextureReplacer",
+            "install_to" : "GameData",
+            "comment"    : "This would be TextureReplacer configs for MyMod"
+        },
+        {
+            "file"       : "Extras/Ships/VAB",
+            "install_to" : "Ships",
+            "comment"    : "This would correctly install ships from the mod"
+        }
+    ]
+```
 
 **Please *don't* use this to install any mods bundled in the archive (like ModuleManager). This *will* cause conflicts. Please use an explicit `depends` instead (see above [section](#dependencies-or-recommended-companion-mods)).**
 
