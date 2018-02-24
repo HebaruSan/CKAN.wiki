@@ -33,9 +33,28 @@ Occasionally, these errors may happen because a download host is using an expire
 
 More often, these errors happen because your Mono certificate store is missing certificates. Fortunately, this is a problem that you can solve.
 
+As of February 2018, TLS errors can also occur for any GitHub download, including operations internal to CKAN such as registry updates. This is because GitHub now requires TLS 1.2, and making .NET or Mono use TLS 1.2 can be a challenge.
+
 ## Solutions
 
 To resolve these errors, Mono's certificate store must be updated to trust the affected download hosts, which entails adding the right certificates to your local Mono configuration. There are multiple tools available to do this, but any of them might work as long as the right certificates are added.
+
+### Install CKAN 1.24.0 or later
+
+[CKAN 1.24.0](https://github.com/KSP-CKAN/CKAN/releases/tag/1.24.0) includes changes specifically to enable TLS 1.2. No previous version of CKAN can access GitHub URLs anymore as of February 2018.
+
+### Make sure your Mono supports TLS 1.2
+
+As of February 2018, your Mono installation must support TLS 1.2 to access GitHub URLs. Mono 5.0 is recommended for this.
+
+Ubuntu:
+
+```
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
+echo "deb http://download.mono-project.com/repo/debian stable-stretch main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list
+sudo apt-get update
+sudo apt-get dist-upgrade
+```
 
 ### Importing system certificates
 
