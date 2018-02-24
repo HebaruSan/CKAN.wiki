@@ -41,7 +41,7 @@ To resolve these errors, Mono's certificate store must be updated to trust the a
 
 ### Install CKAN 1.24.0 or later
 
-[CKAN 1.24.0](https://github.com/KSP-CKAN/CKAN/releases/tag/1.24.0) includes changes specifically to enable TLS 1.2. No previous version of CKAN can access GitHub URLs anymore as of February 2018.
+[CKAN 1.24.0](https://github.com/KSP-CKAN/CKAN/releases/tag/v1.24.0) includes changes specifically to enable TLS 1.2. No previous version of CKAN can access GitHub URLs anymore as of February 2018.
 
 ### Make sure your Mono supports TLS 1.2
 
