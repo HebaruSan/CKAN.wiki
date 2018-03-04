@@ -38,14 +38,14 @@ If you using Visual Studio Community or happen to have access to a license for V
 
 ## Mac
 
-The simplest way to begin CKAN development on OSX is with Xamarin Studio.
+The simplest way to begin CKAN development on macOS is with Visual Studio for Mac, from the Xamarin project.
 
-The first step is to download [Xamarin](http://xamarin.com/download) for OS X
+* Download [Visual Studio for Mac](https://www.xamarin.com/download).
+* Open the .dmg file you downloaded, and run the "Install Visual Studio for Mac" app.
+* When prompted for which platforms to install, the only platform required to build the CKAN client is "*.NET Core* + ASP.NET Core". All others can be deselected.
 
-Once that has downloaded, open the dmg and run `Install Xamarin.app` which will guide you through installing the necessary components. After agreeing to the Xamarin license you are given a list of additional components to install, the only necessary one for building the CKAN is `Xamarin.Mac`.
+### Building in the IDE
+Once the installer has finished, launch 'Visual Studio.app', then hit the "Open..." button to open an existing solution, and navigate to the `CKAN.sln` file in the CKAN repository. Once the project has opened, you can build an run different parts of the CKAN project separately, or build the whole thing by selecting appropriate proejcts in the browser in the left pane.
 
-After this you be shown a list of prerequisites that will be installed, these should be `Mono.Framework`, `Xamarin Studio`, and `Xamarin.Mac`. There might be more prerequisities if you selected other components earlier but these three are the necessary ones.
-
-Once the installer is finished open `Xamarin Studio.app` and drag `CKAN.sls` onto the Dock icon or open `CKAN.sls` through the *File/Open* menu item.
-
-This will open the CKAN project in Xamarin Studio, you can then build and run the different parts of the CKAN separately or the whole project by selecting them in the project browser on the left of Xamarin Studio
+### Building from a command line
+Once Visual Studio has been installed, it can also be used to build the CKAN project from a command line. In a Terminal window, navigate to the root CKAN folder, and run `./build`.
