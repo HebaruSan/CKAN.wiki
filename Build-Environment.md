@@ -42,7 +42,7 @@ The simplest way to begin CKAN development on macOS is with Visual Studio for Ma
 
 * Download [Visual Studio for Mac](https://www.xamarin.com/download).
 * Open the .dmg file you downloaded, and run the "Install Visual Studio for Mac" app.
-* When prompted for which platforms to install, the only platform required to build the CKAN client is "*.NET Core* + ASP.NET Core". All others can be deselected.
+* When prompted for which platforms to install, the only platform required to build the CKAN client is "**.NET Core** + ASP.NET Core". All others can be deselected.
 
 ### Building in the IDE
 Once the installer has finished, launch 'Visual Studio.app', then hit the "Open..." button to open an existing solution, and navigate to the `CKAN.sln` file in the CKAN repository. Once the project has opened, you can build an run different parts of the CKAN project separately, or build the whole thing by selecting appropriate proejcts in the browser in the left pane.
