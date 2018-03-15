@@ -9,6 +9,8 @@ Similarly to other Linux distros:
 > sudo eopkg install curl-devel curl-32bit-devel libgdiplus-devel openssl-devel mono mono-devel
 3. Use the legacy Mono TLS Provider (I'm not developer, so I vaguely understand this, but it seems that CKAN will not download mods or will start and stop at 1% unless you run this command) (source: [https://dev.solus-project.com/T3881](https://dev.solus-project.com/T3881)
 > export MONO_TLS_PROVIDER=legacy
+
+**Not sure if this step is still required after further troubleshooting fixes, but alas, its still here for now...
 4. As mentioned in the SSL errors wiki page, run:
 > sudo cert-sync /etc/ssl/certs/ca-certificates.crt
 5. Run ckan.exe with mono
