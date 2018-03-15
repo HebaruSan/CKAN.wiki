@@ -6,11 +6,11 @@ Similarly to other Linux distros:
 
 1. Download the most recent CKAN.exe
 2. Install the needed packages via 
-> sudo eopkg install curl-devel curl-32bit-devel libgdiplus-devel openssl-devel mono
+> sudo eopkg install curl-devel curl-32bit-devel libgdiplus-devel openssl-devel mono mono-devel
 3. Use the legacy Mono TLS Provider (I'm not developer, so I vaguely understand this, but it seems that CKAN will not download mods or will start and stop at 1% unless you run this command) (source: [https://dev.solus-project.com/T3881](https://dev.solus-project.com/T3881)
 > export MONO_TLS_PROVIDER=legacy
 4. As mentioned in the SSL errors wiki page, run:
-> mozroots --import --ask-remove
+> sudo cert-sync /etc/ssl/certs/ca-certificates.crt
 5. Run ckan.exe with mono
 > mono ckan.exe
 
