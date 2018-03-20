@@ -30,6 +30,7 @@
 - [[Installing CKAN on Ubuntu]]
 - [[Installing CKAN on Debian Jessie or Debian Stretch]]
 - [[Installing CKAN on Fedora]]
+- [[Installing CKAN on Arch]]
 - [[Installing CKAN on OSX]]
 - [[Installing CKAN on Windows]]
 - [[Installing CKAN on Windows XP (Unsupported)]]
