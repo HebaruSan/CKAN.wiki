@@ -9,9 +9,9 @@ sudo apt install mono-complete ca-certificates-mono libcurl4-openssl-dev
 
 ***
 
-**Ubuntu/Mint 17/18 Users that don't want to install the many unnecessary packages dragged in by mono-complete.** 
+**For Ubuntu/Mint 17/18 Users that don't want to install the many unnecessary packages dragged in by mono-complete as detailed above.**
+ 
 This uses the Mono 5 packages provided by http://www.mono-project.com
-
 
 
 Install the required signing keys
