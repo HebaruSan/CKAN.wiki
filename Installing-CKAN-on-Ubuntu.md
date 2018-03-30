@@ -33,7 +33,7 @@ On some systems CKAN might present an error/warning about not being able to set 
 LC_ALL=en_US.UTF-8 /usr/local/bin/mono ckan.exe
 ```
 
-## Ubuntu/Mint 17/18 Users that don't want to install the many unnecessary packages dragged in by mono-complete. This uses the 
+## Ubuntu/Mint 17/18 Users that don't want to install the many unnecessary packages dragged in by mono-complete. This uses the Mono 5 packages provided by http://www.mono-project.com
 
 ### Install the monodevelop PPA to get Mono 5 required by CKAN
 
