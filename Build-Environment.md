@@ -32,7 +32,7 @@ First, you will need an IDE. Some common (and free) choices are:
   * [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Download/)
   * [MonoDevelop / Xamarin Studio](http://monodevelop.com/Download)
 
-It's also _essential_ that you install [NUnit](http://nunit.com/index.php?p=download) to be able to run the test suits.
+It's also _essential_ that you install [NUnit](http://www.nunit.org/download/) to be able to run the test suits.
 
 If you using Visual Studio Community or happen to have access to a license for Visual Studio Pro, [ReSharper](https://www.jetbrains.com/resharper/) is very nice to have (a free license can be requested for open source projects).
 
@@ -45,7 +45,7 @@ The simplest way to begin CKAN development on macOS is with Visual Studio for Ma
 * When prompted for which platforms to install, the only platform required to build the CKAN client is "**.NET Core** + ASP.NET Core". All others can be deselected.
 
 ### Building in the IDE
-Once the installer has finished, launch 'Visual Studio.app', then hit the "Open..." button to open an existing solution, and navigate to the `CKAN.sln` file in the CKAN repository. Once the project has opened, you can build an run different parts of the CKAN project separately, or build the whole thing by selecting appropriate proejcts in the browser in the left pane.
+Once the installer has finished, launch 'Visual Studio.app', then hit the "Open..." button to open an existing solution, and navigate to the `CKAN.sln` file in the CKAN repository. Once the project has opened, you can build an run different parts of the CKAN project separately, or build the whole thing by selecting appropriate projects in the browser in the left pane.
 
 ### Building from a command line
 Once Visual Studio has been installed, it can also be used to build the CKAN project from a command line. In a Terminal window, navigate to the root CKAN folder, and run `./build`.
