@@ -21,7 +21,7 @@ This guide assume that your downloads go into the default "Downloads" directory.
    mono ckan.exe
    ```
 
-   _Note that you *may* need to specify the architecture (32 bit or 64 bit)._ If plain `mono ckan.exe` does not launch the app, then try making mono more chatty. The verbose setting can be removed once you figure out how to get it running, but its error messages might make that process easier:
+   Note that you *may* need to specify the architecture (32 bit is required for the GUI). If plain `mono ckan.exe` does not launch the app, then try making mono more chatty. The verbose setting can be removed once you figure out how to get it running, but its error messages might make that process easier:
 
    ```
    mono --verbose --arch=32 ckan.exe
