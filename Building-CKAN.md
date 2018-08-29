@@ -13,7 +13,7 @@ git clone https://github.com/KSP-CKAN/CKAN.git
 cd CKAN
 ```
 
-2. Run cake build script:
+2. Run cake build script (`.\build.ps1` in the Powershell for Windows):
 ```
 ./build
 ```
@@ -30,7 +30,7 @@ git pull
 rm -rf _build/
 ```
 
-3. Run cake build script:
+3. Run cake build script (`.\build.ps1` in the Powershell for Windows):
 ```
 ./build
 ```
