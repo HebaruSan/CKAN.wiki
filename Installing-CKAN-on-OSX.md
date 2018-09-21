@@ -31,7 +31,6 @@ This guide assume that your downloads go into the default "Downloads" directory.
 
 _NOTE_: An earlier version of Mono will be installed, which is **not compatible** with CKAN under **El Capitan** (see [this issue](https://github.com/KSP-CKAN/CKAN/issues/1501))
 ```
-brew tap homebrew/games
 brew install ckan
 ckan help
 ```
