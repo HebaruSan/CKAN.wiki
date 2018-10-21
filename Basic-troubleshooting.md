@@ -45,7 +45,12 @@ This can be due to many reasons:
 
 ## I get errors when I attempt to download mods
 
-All mods you download through CKAN are hosted on pages outside of CKANs control. These include SpaceDock, Github and a variety of more or less private solutions. If a mod repeatedly fail to download the page supplying it might be down. If you get many failed downloads in a short time a good first step is to check if www.spacedock.info is up since that is one of the primary suppliers of mods through CKAN.
+All mods you download through CKAN are hosted on pages outside of CKAN's control. These include SpaceDock, Github and a variety of more or less private solutions. If a mod repeatedly fail to download the page supplying it might be down. If you get many failed downloads in a short time a good first step is to check if www.spacedock.info is up since that is one of the primary suppliers of mods through CKAN.
+
+If you're on Linux or Mac OS X, make sure your Mono installation is complete and fully configured.
+
+- [Update your version of `libmono-*security`](https://github.com/KSP-CKAN/CKAN/issues/2527#issuecomment-426474063)
+- [Update the files in `/etc/mono` with your OS's packaging system](https://github.com/KSP-CKAN/CKAN/issues/2542#issuecomment-431645456)
 
 ## When attempting to download and install a lot of mods I get 403 errors
 
