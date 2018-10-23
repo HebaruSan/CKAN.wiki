@@ -9,6 +9,7 @@
 - [[User guide]]
 - [[Adding a mod to the CKAN]]
 - [[Basic Troubleshooting]]
+- [[Version Rollback]]
 - [[Clean and reinstall process]]
 - [[Sharing a modlist (metapackages)]]
 - [[Adding a GitHub API authtoken]]
