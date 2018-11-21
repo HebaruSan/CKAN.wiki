@@ -216,7 +216,7 @@ You will need to add the full name you want users to see for the mod under `name
 
 Each new release of the mod will require manually editing the .netkan with the new `version` and each update to KSP will require the `ksp_version` to be updated.
 
-You will also have to choose the appropriate license that the mod is under for `license`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L332-L364) for an all-inclusive list of allowable licenses.
+You will also have to choose the appropriate license that the mod is under for `license`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L366-L404) for an all-inclusive list of allowable licenses.
 
 `resources` conveys extra information to the CKAN clients that users can see. The most useful of which is `homepage` which should be changed to the best source of information regarding the mod (usually the mod's KSP thread)
 
