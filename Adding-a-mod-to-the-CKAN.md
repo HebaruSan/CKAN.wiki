@@ -394,7 +394,7 @@ If you need it, the complete CKAN metadata spec is available, in both [human rea
 
 The indexing bot's most recently checked mods and error messages are listed on this page:
 
-http://status.ksp-ckan.org/
+http://status.ksp-ckan.space/
 
 This is mostly useful for mods hosted on GitHub, Curse, and SpaceDock, as mods hosted elsewhere cannot be checked for new releases automatically.
 
