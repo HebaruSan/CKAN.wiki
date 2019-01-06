@@ -1,9 +1,9 @@
 ## Updating docker
 
-Docker containers run on a separate machine to `ci.ksp-ckan.org`, and can be updated like so:
+Docker containers run on a separate machine to `ci.ksp-ckan.space`, and can be updated like so:
 
 ```
-yourhost:~$ ssh root@jenkins-slave-1.ksp-ckan.org
+yourhost:~$ ssh root@jenkins-slave-1.ksp-ckan.space
 jenkins-slave-1~# docker.io run -i -t jenkins-1 /bin/bash
 (somehash)~# apt-get install ...; # Or whatever changes you wish to make.
 (somehash)~# exit
@@ -23,4 +23,4 @@ Docker Slaves are spawned on demand, this is no longer necessary.
 
 ## Giving people admin access
 
-http://ci.ksp-ckan.org/configureSecurity/ and add their username to the list.
+http://ci.ksp-ckan.space/configureSecurity/ and add their username to the list.
