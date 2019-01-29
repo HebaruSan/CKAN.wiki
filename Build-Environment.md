@@ -21,7 +21,11 @@ First, you will need an IDE. Some common (and free) choices are:
 
 It's also _essential_ that you install [NUnit](http://www.nunit.org/download/) to be able to run the test suits.
 
-If you using Visual Studio Community or happen to have access to a license for Visual Studio Pro, [ReSharper](https://www.jetbrains.com/resharper/) is very nice to have (a free license can be requested for open source projects).
+If you are using Visual Studio Community or happen to have access to a license for Visual Studio Pro, [ReSharper](https://www.jetbrains.com/resharper/) is very nice to have (a free license can be requested for open source projects).
+
+
+If you just want to build CKAN for yourself, without installing an IDE, you can install the [Visual Studio Build Tools (2015)](https://aka.ms/vs/15/release/vs_buildtools.exe).
+Make sure to tick at least `NuGet`, `.NET Framework 4.5 SDK` (or later) and `Target .NET Framework 4.5` (or later).
 
 ## Mac
 
@@ -36,3 +40,4 @@ Once the installer has finished, launch 'Visual Studio.app', then hit the "Open.
 
 ### Building from a command line
 Once Visual Studio has been installed, it can also be used to build the CKAN project from a command line. In a Terminal window, navigate to the root CKAN folder, and run `./build`.
+
