@@ -29,6 +29,10 @@ This guide assume that your downloads go into the default "Downloads" directory.
 
 ## Installing via Homebrew
 
+**NOTE**: As of early 2019, Mono does not work when installed via Homebrew, see [Homebrew/homebrew-core#35848](https://github.com/Homebrew/homebrew-core/issues/35848). Use the above method to install Mono.
+
+<!--
+
 _NOTE_: An earlier version of Mono will be installed, which is **not compatible** with CKAN under **El Capitan** (see [this issue](https://github.com/KSP-CKAN/CKAN/issues/1501))
 ```
 brew install ckan
@@ -66,4 +70,4 @@ when you install Mono, you most likely are installing it to the base /applicatio
 
 ![](https://cloud.githubusercontent.com/assets/20469046/16895885/7b30c1b4-4b50-11e6-859b-937c79923e24.png)
 
-
+-->
