@@ -2,13 +2,7 @@
 
 This guide assume that your downloads go into the default "Downloads" directory.
 
-1. Download and install Mono
-
-   > [Mono 5](https://download.mono-project.com/archive/5.4.1/macos-10-universal/MonoFramework-MDK-5.4.1.6.macos10.xamarin.universal.pkg) (for MacOS High Sierra)
-
-   > [Mono 4](http://download.mono-project.com/archive/4.2.1/macos-10-universal/MonoFramework-MDK-4.2.1.102.macos10.xamarin.universal.pkg) (for El Capitan users)
-
-   > [Mono 3](http://download.mono-project.com/archive/3.12.1/macos-10-x86/MonoFramework-MDK-3.12.1.macos10.xamarin.x86.pkg) (for Yosemite users)
+1. [Download and install Mono](https://www.mono-project.com/download/stable/#download-mac)
 
 2. Get the latest version of CKAN from [the releases page](https://github.com/KSP-CKAN/CKAN/releases)
 
