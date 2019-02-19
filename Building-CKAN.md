@@ -7,32 +7,60 @@ Build-requirements for the various platforms, including Linux, are [here](https:
 ## Build process
 
 ### Build from remote repository
-1. Clone the repo:
+**1. Clone the repo:**
 ```
-git clone https://github.com/KSP-CKAN/CKAN.git
+git clone --depth 1 https://github.com/KSP-CKAN/CKAN.git
 cd CKAN
 ```
 
-2. Run cake build script (`.\build.ps1` in the Powershell for Windows):
+**2. Run cake build script:**
+
+_a) Linux / macOS_
 ```
 ./build
 ```
+_b) Windows_
+
+b.1) Open Powershell
+
+b.2) Run
+```Set-ExecutionPolicy -ExecutionPolicy Unrestricted```
+so you can run the script
+
+b.3)
+```
+.\build.ps1
+```
+
+_c) macOS disk image (.dmg)_
+
+If you are compiling the disk image on Linux:
+```
+sudo apt-get install libplist-utils xorriso
+```
+For Linux and macOS:
+```
+cd macosx
+make
+```
+Now the disk image is in `CKAN/_build/osx/`.
 
 ### Build in existing repository
-1. `cd` to CKAN directory and pull the latest commit:
+**1. `cd` to CKAN directory and pull the latest commits:**
 ```
-cd path/to/CKAN/
+cd path/to/CKAN-git-rep/
+git fetch
 git pull
 ```
 
-2. Remove _build/ directory, if exists:
+**2. Remove _build/ directory, if exists:**
 ```
 rm -rf _build/
 ```
 
-3. Run cake build script (`.\build.ps1` in the Powershell for Windows):
-```
-./build
-```
+**3. Run cake build script**
 
+See above.
+
+---
 If nothing failed, the new `ckan.exe` will reside in the `CKAN/_build/` directory. You can also `./build test` to build with NUnit tests.
