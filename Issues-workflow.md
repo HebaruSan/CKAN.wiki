@@ -48,9 +48,17 @@ Additional labels exist to provide more information about a ticket and what it r
 These are essentially sub-projects inside the main CKAN directory, and directly relate to code. They include:
 
 * ckan.dll (the core)
-* cmdline (the command line client)
-* gui (the GUI client)
-* netkan (the indexing client)
+* GUI (the GUI client)
+* ConsoleUI (the interactive console UI)
+* Cmdline (the command line client)
+* Netkan (the indexing client)
+* Tests (the unit tests for all the other sub-systems)
+
+Other labels concerning mainly coding:
+* Documentation - code documentation or wiki related.
+* Network - everything regarding communication of the ckan client with the internet.
+* Registry - the part where ckan saves all metadata infos for available and installed mods.
+
 
 Not all ticket will relate to a sub-system, especially if they relate to meta labels below
 
@@ -58,37 +66,43 @@ Not all ticket will relate to a sub-system, especially if they relate to meta la
 
 These labels relate to processes that are relate to user code, such as build processes or architecture, and include:
 
-* architecture - High-level architecture of the CKAN system. Eg: how should we store our registry?
-* build - Our build systems, including how humans and bots build the code, release processes, and so on.
-* infrastructure - Our helper bots, mirrors, and so on.
-* policy - How we should handle particular situations, like two mods claiming the same identifier.
-* spec - Changes to the CKAN spec, including new keywords or changes to existing ones.
+* Architecture - High-level architecture of the CKAN system. Eg: how should we store our registry?
+* Build - Our build systems, including how humans and bots build the code, release processes, and so on.
+  * Cake
+  * Debian-package
+  * AutoUpdate
+* Infrastructure - Our helper bots, mirrors, and so on.
+* Relationships - How to deal with dependencies, recommendations, suggestions, incompatibilities and replacements
+* Policy - How we should handle particular situations, like two mods claiming the same identifier.
+* Spec - Changes to the CKAN spec, including new keywords or changes to existing ones.
+* Schema - Updates to / problems with the Schema that netkan files are validated against.
 
 ### Operating System
 
 If a bug or feature is only relevant to a particular OS, it should be tagged. If it's relevant to *all* systems, then don't apply an OS tag.
 
 * Linux
-* OSX
+* OS X
 * Windows
 
 ### Issue type
 
 A lot of code-related issues fall into two neat categories:
 
-* bug - Something that isn't working how we'd like it to
-* enhancement - Something we'd like to do that doesn't exist yet
+* Bug - Something that isn't working how we'd like it to
+* Enhancement - Something we'd like to do that doesn't exist yet
 
 ### Newbie friendly
 
 The **easy** label indicates something should be easy enough that a new contributor to the project can reasonable tackle it.
+Also feel free to bring in your opinion especially in **Discussion needed** labeled issues/PRs.
 
 ### Waffle-managed labels
 
 The following labels are *applied by waffle*, and should not be *directly* applied to a ticket:
 
-* pull-request - Applied automatically to pull requests.
-* in-progress - Applied automatically when waffle detects a branch that's working on the issue in question.
+* Pull request - Applied automatically to pull requests.
+* In progress - Applied automatically when waffle detects a branch that's working on the issue in question.
 
 ## Closing tickets
 
