@@ -21,7 +21,7 @@ This guide assume that your downloads go into the default "Downloads" directory.
    mono --verbose --arch=32 ckan.exe
    ```
 
-## Installing via Homebrew
+## ~~Installing via Homebrew~~
 
 **NOTE**: As of early 2019, Mono does not work when installed via Homebrew, see [Homebrew/homebrew-core#35848](https://github.com/Homebrew/homebrew-core/issues/35848). Use the above method to install Mono.
 
