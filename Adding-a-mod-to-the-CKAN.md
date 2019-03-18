@@ -60,7 +60,13 @@ When uploading your mod, look in the bottom right corner for a checkbox labeled 
 
 ![SpaceDock Add mod to CKAN checkbox](https://i.imgur.com/FvbzLjG.png)
 
+<!-- Uncomment this if https://github.com/KSP-SpaceDock/SpaceDock/issues/188 ever gets fixed
+
 If you check this checkbox, then a request to index your mod will be generated automatically and submitted to the CKAN team for review. They might need to make changes, but your work is complete!
+
+-->
+
+If you check this checkbox, your mod will be marked with a CKAN tag, which allows the CKAN team to find it for indexing.
 
 ### Manual
 
