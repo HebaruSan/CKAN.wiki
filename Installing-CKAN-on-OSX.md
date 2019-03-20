@@ -4,22 +4,13 @@ This guide assume that your downloads go into the default "Downloads" directory.
 
 1. [Download and install Mono](https://www.mono-project.com/download/stable/#download-mac)
 
-2. Get the latest version of CKAN from [the releases page](https://github.com/KSP-CKAN/CKAN/releases)
+2. Download CKAN.dmg from https://github.com/KSP-CKAN/CKAN/releases/latest
 
-3. Press Cmd+Spacebar on your keyboard, type "Terminal" and the press Enter
+3. Open it
 
-4. In the terminal that opens type the following with an Enter keystroke after each line
+4. Drag CKAN.app to your desktop (or any other folder you prefer)
 
-   ```
-   cd Downloads
-   mono ckan.exe
-   ```
-
-   Note that you *may* need to specify the architecture (32 bit is required for the GUI). If plain `mono ckan.exe` does not launch the app, then try making mono more chatty. The verbose setting can be removed once you figure out how to get it running, but its error messages might make that process easier:
-
-   ```
-   mono --verbose --arch=32 ckan.exe
-   ```
+5. Double click it
 
 ## ~~Installing via Homebrew~~
 
