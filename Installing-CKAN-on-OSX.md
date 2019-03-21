@@ -1,7 +1,5 @@
 ## Installing manually
 
-This guide assume that your downloads go into the default "Downloads" directory.
-
 1. [Download and install Mono](https://www.mono-project.com/download/stable/#download-mac)
 
 2. Download CKAN.dmg from https://github.com/KSP-CKAN/CKAN/releases/latest
