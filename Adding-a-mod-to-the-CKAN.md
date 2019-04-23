@@ -128,7 +128,11 @@ You will need to change `<user>` to the GitHub username, and `<repo>` to the rep
 
 The CKAN bot will attempt to turn the Github Repository name into a nice full name, inserting spaces before uppercase letters or instead of dashes. If this is not successful, you may wish to add a `name` field containing the full name you want users to see for the mod under `name`
 
-The CKAN bot will similarly use the Repository owner to populate the author's name, which you can replace with one or more authors in an `author` tag, and if there is a readme.md in the repository, that will be used to create the mod description that users will see, which you can replace with an `abstract` tag.
+The CKAN bot will similarly use the Repository owner to populate the author's name, which you can replace with one or more authors in an `author` tag, and if the repository description is set (see below screenshots), that will be used to create the mod description that users will see, which you can replace with an `abstract` tag.
+
+![image](https://user-images.githubusercontent.com/1559108/56605090-f2083700-65c8-11e9-9597-cf2cdbe89d5f.png)
+
+![image](https://user-images.githubusercontent.com/1559108/56605100-fa607200-65c8-11e9-9f32-e772dda39392.png)
 
 If the license of the GitHub repo exactly matches a license [specified in the schema](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L366-L404), you can replace the `license` line with `"x_netkan_license_ok" : true`. This tells the CKAN bot that GitHub's API for licensing information will provide an allowable license string.
 
