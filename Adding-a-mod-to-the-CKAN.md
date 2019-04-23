@@ -110,15 +110,15 @@ Copy paste the following into a new file titled `<identifier>.netkan` (see later
     "spec_version" : 1,
     "identifier"   : "<identifier>",
     "$kref"        : "#/ckan/github/<user>/<repo>",
-    "license"      : "CC-BY-4.0",
     "ksp_version"  : "1.0.2",
+    "license"      : "<license string>",
     "resources": {
         "homepage": "<url>"
     }
 }
 ```
 
-The `spec_version` is the version of CKAN required to read the metadata, you should not change this.
+The `spec_version` is the version of CKAN required to read the metadata, if possible, you should not change this.
 
 You need to change `<identifier>` to a short, unique, name for the mod that will identify the mod inside the system (end users will not see this name). It may only consist of ASCII-letters, ASCII-digits and `-` (dash) and it should match the name of the directory that you wish to copy to GameData. Ex: A mod titled "My first ever mod!! I'm so great!$##" that installs to "BestModEver" should have the identifier "BestModEver" because that's where the mod installs to.
 
@@ -130,7 +130,8 @@ The CKAN bot will attempt to turn the Github Repository name into a nice full na
 
 The CKAN bot will similarly use the Repository owner to populate the author's name, which you can replace with one or more authors in an `author` tag, and if there is a readme.md in the repository, that will be used to create the mod description that users will see, which you can replace with an `abstract` tag.
 
-You will also have to choose the appropriate license that the mod is under for `license`. See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L366-L404) for an all-inclusive list of allowable licenses.
+The CKAN bot can attempt to use the license specified for your GitHub repository. If he should, set the `spec_version` to `"v1.26"` and remove the `license` field.
+See [here](https://github.com/KSP-CKAN/CKAN/blob/master/CKAN.schema#L366-L404) for an all-inclusive list of allowable licenses.
 
 Remember, you will have to update the .netkan with the newest `ksp_version` manually when KSP updates, since Github can't provide us with this information.
 
