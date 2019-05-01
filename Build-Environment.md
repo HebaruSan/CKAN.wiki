@@ -24,7 +24,7 @@ It's also _essential_ that you install [NUnit](http://www.nunit.org/download/) t
 If you are using Visual Studio Community or happen to have access to a license for Visual Studio Pro, [ReSharper](https://www.jetbrains.com/resharper/) is very nice to have (a free license can be requested for open source projects).
 
 
-If you just want to build CKAN for yourself, without installing an IDE, you can install the [Visual Studio Build Tools (2015)](https://aka.ms/vs/15/release/vs_buildtools.exe).
+If you just want to build CKAN for yourself, without installing an IDE, you can install the [Visual Studio Build Tools](https://www.visualstudio.com/downloads#other) (scroll down to 'Tools for Visual Studio, select Buildtools für Visual Studio).
 Make sure to tick at least `NuGet`, `.NET Framework 4.5 SDK` (or later) and `Target .NET Framework 4.5` (or later).
 
 ## Mac
