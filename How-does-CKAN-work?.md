@@ -12,7 +12,7 @@ The cache is downloaded from the same links that are used when installing mods m
 
 The CKAN team maintains a **bot** that crawls known mods looking for new versions. The bot scans the [NetKAN repository](https://github.com/KSP-CKAN/NetKAN) to find the mods to check, and it downloads the latest versions to inspect them for changes. Any new data it finds is added to the CKAN-meta repository. The bot's code is in the [NetKAN-bot repository](https://github.com/KSP-CKAN/NetKAN-bot).
 
-The bot runs about once every three hours. When it finishes a pass, it updates its status page at http://status.ksp-ckan.space/ with any errors it encountered. This can be used to identify problems with indexing new mod versions. This page's code is in the [NetKAN-status](https://github.com/techman83/NetKAN-status) repository.
+The bot runs about once every four hours. When it finishes a pass, it updates its status page at http://status.ksp-ckan.space/ with any errors it encountered. This can be used to identify problems with indexing new mod versions. This page's code is in the [NetKAN-status](https://github.com/techman83/NetKAN-status) repository.
 
 ## Pull requests
 
