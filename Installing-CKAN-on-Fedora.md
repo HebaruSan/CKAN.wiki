@@ -44,5 +44,3 @@ To remedy that run CKAN with a forced neutral locale:
 ```
 LANG=C mono ckan.exe
 ```
-
-Since CKAN is not localized this workaround has no downsides.
