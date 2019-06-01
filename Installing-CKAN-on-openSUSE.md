@@ -5,7 +5,7 @@
 Install [`mono-complete`](https://software.opensuse.org/package/mono-complete):
 
 ```sh
-sudo zypper install mono-complete
+sudo zypper in mono-complete
 ```
 
 ## Run CKAN
