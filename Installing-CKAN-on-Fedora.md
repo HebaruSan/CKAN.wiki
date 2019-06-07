@@ -4,7 +4,9 @@
 
 Install the latest version of Mono:
 
-- https://www.mono-project.com/download/stable/#download-lin-fedora
+```sh
+sudo yum install mono-complete
+```
 
 ### libcurl
 
