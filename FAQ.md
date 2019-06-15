@@ -4,6 +4,22 @@ This page is a wiki; please feel free to contribute, and **be bold** with your e
 
 If your question isn't answered here, try our [IRC channel](https://www.esper.net/publicirc.php#ckan) which is often filled with helpful people! Just be patient in waiting for a response.
 
+### Table of Contents
+* [Why do I need the CKAN? Can't I just go to the forums/Curse/SpaceDock to download mods?](#why-do-i-need-the-ckan-cant-i-just-go-to-the-forumscursespacedock-to-download-mods)
+* [I'm on Windows, and get an error when I click on any mod](#im-on-windows-and-get-an-error-when-i-click-on-any-mod)
+* [How do I run the CKAN on Linux/Mac?](#how-do-i-run-the-ckan-on-linuxmac)
+* [Can I import/export my list of mods?](#can-i-importexport-my-list-of-mods)
+* [CKAN says my KSP directory isn't valid, I'm pretty sure it is. Help!](#ckan-says-my-ksp-directory-isnt-valid-im-pretty-sure-it-is-help)
+* [Why does the CKAN insist on a readme file with the KSP version?](#why-does-the-ckan-insist-on-a-readme-file-with-the-ksp-version)
+* [What are all these repositories, and how does it all work?](#what-are-all-these-repositories-and-how-does-it-all-work)
+* [How do mods become available via the CKAN?](#how-do-mods-become-available-via-the-ckan)
+* [A mod I want to see on CKAN isn't there, what can I do?](#a-mod-i-want-to-see-on-ckan-isnt-there-what-can-i-do)
+* [I'm a mod author and I've just hit the 'submit to CKAN' button on SpaceDock. Now what?](#im-a-mod-author-and-ive-just-hit-the-submit-to-ckan-button-on-spacedock-now-what)
+* [My mod is indexed on CKAN. Is there a graphic I can use to show this?](#my-mod-is-indexed-on-ckan-is-there-a-graphic-i-can-use-to-show-this)
+* [I want the newest version of mod X but CKAN only provides the previous one](#i-want-the-newest-version-of-mod-x-but-ckan-only-provides-the-previous-one)
+* [What is the NetKAN?](#what-is-the-netkan)
+* [What's the difference between a .ckan and a .netkan file?](#whats-the-difference-between-a-ckan-and-a-netkan-file)
+
 ### Why do I need the CKAN? Can't I just go to the forums/Curse/SpaceDock to download mods?
 
 CKAN is a tool of convenience and the time it saves is proportional to how much modding you do. If you have 1 mod installed then it only takes a a minute or 2 to check if that mod has a new release and to update it. But if you have 5, 10, 50, 150, or 250 mods then each mod taking 2-3 minutes can *really* add up. Especially if any of those mods have mods that they depend on in order to function properly.
