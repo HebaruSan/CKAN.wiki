@@ -63,7 +63,7 @@ Believe it or not, this is the most reliable way to find your KSP version number
 
 ### What are all these repositories, and how does it all work?
 
-See "[[How does CKAN work?]]"
+See "[[How does CKAN work]]?"
 
 ### How do mods become available via the CKAN?
 
