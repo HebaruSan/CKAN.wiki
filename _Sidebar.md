@@ -3,12 +3,15 @@
 ### About CKAN
 - [[About]]
 - [[Code of conduct]]
+- [[How does CKAN work]]
 - [[FAQ]]
 
 ### Using CKAN
 - [[User guide]]
 - [[Adding a mod to the CKAN]]
+  - [[Suggested Tags]]
 - [[Basic Troubleshooting]]
+  - [[SSL certificate errors]]
 - [[Version Rollback]]
 - [[Clean and reinstall process]]
 - [[Sharing a modlist (metapackages)]]
@@ -28,12 +31,13 @@
 
 ### Guides
 - [[User guide]]
-- [[Installing CKAN on Ubuntu]]
+- [[Installing CKAN on Arch]]
 - [[Installing CKAN on Debian Jessie or Debian Stretch]]
 - [[Installing CKAN on Fedora]]
 - [[Installing CKAN on openSUSE]]
-- [[Installing CKAN on Arch]]
 - [[Installing CKAN on OSX]]
+- [[Installing CKAN on Solus]]
+- [[Installing CKAN on Ubuntu]]
 - [[Installing CKAN on Windows]]
 - [[Installing CKAN on Windows XP (Unsupported)]]
 - [[Building CKAN]]
