@@ -299,7 +299,7 @@ Sometimes dependencies are bundled with a mod for regular users. In these cases 
 
 Remember to make sure to specify the mod's `identifier` in the "name" field, or CKAN won't be able to resolve the dependency. You can look at the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository to find out what mods are supported and find their identifier.
 
-**Don't use `depends` unless you really have to**: use them only when they are _absolutely necessary_ for the mod to function properly. Unnecessary `depends` relatioships can leave a mod un-installable if the dependency cannot be met (especially common when a new version of KSP is released).
+**Don't use `depends` unless you really have to**: use them only when they are _absolutely necessary_ for the mod to function properly. Unnecessary `depends` relationships can leave a mod un-installable if the dependency cannot be met (especially common when a new version of KSP is released).
 
 **Recommended and Suggested Companion Mods**
 
