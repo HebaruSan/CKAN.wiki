@@ -148,12 +148,7 @@ If the mod has "Dependencies or Recommended Companion Mods", see the [section](#
 
 ## Curse Guide
 
-**NOTE: The [Curse API used by CKAN is disabled](https://www.cfwidget.com/) as of March 17, 2018. This prevents CKAN from automatically indexing mods hosted on Curse.**
-
-<details> 
-  <summary style="margin-bottom:1em;background-color:yellow;">Expand this section to see the old instructions, but note that they will <strong>not</strong> work unless the API is re-enabled!</summary>
-
-<br/>Because the mod is hosted on Curse, once you set up the .netkan file the first time you shouldn't need to update it since CKAN can get required information from the Curse website.
+Because the mod is hosted on Curse, once you set up the .netkan file the first time you shouldn't need to update it since CKAN can get required information from the Curse website.
 
 Copy paste the following into a new file titled `<identifier>.netkan` (see later for how to choose an identifier):
 
@@ -189,7 +184,6 @@ If the license on the Curse page exactly matches a license specified in the sche
 If the mod contains a valid `.version` file for KSP-AVC see [this section](#ksp-avc-support)
 
 If the mod has "Dependencies or Recommended Companion Mods", see the [section](#dependencies-or-recommended-companion-mods) with that title, if not you can move on to the [Verifying Metadata Files](#verifying-metadata-files) section.
-</details>
 
 ## Other host guide
 
