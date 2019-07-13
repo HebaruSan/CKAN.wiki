@@ -20,12 +20,12 @@ sudo dnf install mono-complete
 
 CKAN requires libcurl to download mods:
 
-Below Fedora 22
+Below Fedora 22:
 
 ```
 yum install libcurl-devel
 ```
-Fedora 22 and up
+Fedora 22 and up:
 
 ```
 dnf install libcurl-devel
