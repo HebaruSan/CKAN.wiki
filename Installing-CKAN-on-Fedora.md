@@ -4,16 +4,31 @@
 
 Install the latest version of Mono:
 
+Below Fedora 22:
+
 ```sh
 sudo yum install mono-complete
+```
+
+Fedora 22 and up:
+
+```sh
+sudo dnf install mono-complete
 ```
 
 ### libcurl
 
 CKAN requires libcurl to download mods:
 
+Below Fedora 22
+
 ```
 yum install libcurl-devel
+```
+Fedora 22 and up
+
+```
+dnf install libcurl-devel
 ```
 
 ## Run CKAN
