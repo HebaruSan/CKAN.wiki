@@ -140,3 +140,5 @@ All contributors and fans hang out in #ckan @ irc.esper.net
 Come and talk to us :)
 
 If you don't have an IRC client installed - [here is one that runs in your browser](https://kiwiirc.com/client).
+
+We recently also started our [Discord Server](https://discord.gg/Mb4nXQD)
