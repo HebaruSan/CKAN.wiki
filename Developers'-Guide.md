@@ -71,7 +71,7 @@ Catching exceptions that you expect is a very good idea, but don't catch *all* e
 
 ## If you need help, ask!
 
-Don't hesitate to ask for assistance if you need it. Our IRC channel (#ckan on irc.esper.net) is a good place to start, but you can also ask in whichever issue is relevant.
+Don't hesitate to ask for assistance if you need it. Our IRC channel (#ckan on irc.esper.net) or [Discord Server](https://discord.gg/Mb4nXQD) is a good place to start, but you can also ask in whichever issue is relevant.
 
 ## Don't worry about screwing up
 
