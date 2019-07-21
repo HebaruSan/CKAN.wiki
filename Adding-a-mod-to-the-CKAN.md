@@ -4,7 +4,7 @@ This page is a wiki; please feel free to contribute, and **be bold** with your e
 
 Adding a mod to the CKAN is simply a matter of writing a small [JSON](http://en.wikipedia.org/wiki/JSON) file to describe the mod, its relationship with other mods, and the installation process. If the mod is released on SpaceDock, or if the mod is packaged in the usual fashion, then the process is even easier!
 
-If you need a hand to write or submit your file, feel free to hop on IRC ([#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan)) or [open a new issue](https://github.com/KSP-CKAN/NetKAN/issues/new) on NetKAN and we'll be happy to help you!
+If you need a hand to write or submit your file, feel free to hop on IRC ([#ckan on irc.esper.net](http://webchat.esper.net/?channels=ckan)), [Discord](https://discord.gg/Mb4nXQD) or [open a new issue](https://github.com/KSP-CKAN/NetKAN/issues/new) on NetKAN and we'll be happy to help you!
 
 ## Before you start
 
