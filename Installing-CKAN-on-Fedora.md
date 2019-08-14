@@ -1,37 +1,38 @@
-## Install dependencies
+## Install using the RPM
+
+```sh
+sudo dnf install ckan-*.rpm
+```
+
+Below Fedora 22, use `yum` instead of `dnf`.
+
+This will automatically install [`mono-core`](https://software.opensuse.org/package/mono-core).
+
+Then run CKAN with `ckan` in a shell, or with a launcher.
+
+## Manual Install
 
 ### Mono
 
 Install the latest version of Mono:
 
-Below Fedora 22:
-
 ```sh
-sudo yum install mono-complete
+sudo dnf install mono-core
 ```
 
-Fedora 22 and up:
-
-```sh
-sudo dnf install mono-complete
-```
+Below Fedora 22, use `yum` instead of `dnf`.
 
 ### libcurl
 
 CKAN requires libcurl to download mods:
 
-Below Fedora 22:
-
 ```
-yum install libcurl-devel
-```
-Fedora 22 and up:
-
-```
-dnf install libcurl-devel
+sudo dnf install libcurl-devel
 ```
 
-## Run CKAN
+### CKAN
+
+Download the `ckan.exe` file from our release page.
 
 Double click ckan.exe. If the OS asks you for a program to open it with, type `mono`.
 
