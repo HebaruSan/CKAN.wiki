@@ -6,6 +6,8 @@ sudo zypper in ckan-*.rpm
 
 This will automatically install [`mono-core`](https://software.opensuse.org/package/mono-core).
 
+Then run CKAN with `ckan` in a shell, or with a launcher.
+
 ## Manual Install
 
 ### Mono
