@@ -1,14 +1,24 @@
-## Dependencies
+## Install using the RPM
+
+```sh
+sudo zypper in ckan-*.rpm
+```
+
+This will automatically install [`mono-core`](https://software.opensuse.org/package/mono-core).
+
+## Manual Install
 
 ### Mono
 
-Install [`mono-complete`](https://software.opensuse.org/package/mono-complete):
+Install [`mono-core`](https://software.opensuse.org/package/mono-complete):
 
 ```sh
-sudo zypper in mono-complete
+sudo zypper in mono-core
 ```
 
-## Run CKAN
+### CKAN
+
+Download the `ckan.exe` file from our release page.
 
 Launch CKAN with mono:
 
