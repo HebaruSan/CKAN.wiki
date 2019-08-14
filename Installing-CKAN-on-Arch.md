@@ -1,3 +1,24 @@
-The Arch Linux User Repository includes [CKAN](https://aur.archlinux.org/packages/ckan/), though as of March 2018, they have an obsolete version which is not functional due to GitHub changes.
+## AUR
 
-Arch users wanting to use the CKAN client could add value to the project by helping out with that repository entry.
+CKAN is available in the AUR: https://aur.archlinux.org/packages/ckan/.
+
+## Manual Install
+
+### Dependencies
+
+mono: https://www.archlinux.org/packages/extra/x86_64/mono/
+
+### Run CKAN
+
+Run CKAN with
+```sh
+mono ckan.exe
+```
+
+## Manual build from source
+
+As of August 2019, additionally to mono you also need MSBuild: https://aur.archlinux.org/packages/msbuild-stable/.
+
+It is needed to work around a [bug in NuGet](https://github.com/KSP-CKAN/CKAN/issues/2842), that keeps it from detecting XBuild, mono-projects own implementation of MSBuild.
+
+It is fixed in NuGet 5.3.0, which is not released yet. You can take a look at their [download page](https://www.nuget.org/downloads) to check the current status. If it is already released and we didn't notice yet, we would be very happy if you give a us a quick ping!
