@@ -10,7 +10,7 @@ mono: https://www.archlinux.org/packages/extra/x86_64/mono/
 
 ### Run CKAN
 
-Run CKAN with
+Download the `ckan.exe` file from our release page, and run CKAN with
 ```sh
 mono ckan.exe
 ```
