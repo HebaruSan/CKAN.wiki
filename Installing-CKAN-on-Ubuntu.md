@@ -20,7 +20,7 @@ sudo apt install libcurl4-openssl-dev ca-certificates-mono libmono-accessibility
 
 ## Import certificates
 
-See [[SSL certificate errors]] if you encounter errors related to certificates.
+See [[SSL certificate errors]] if you encounter errors related to certificates or authentication or decryption.
 
 ## Install CKAN
 
