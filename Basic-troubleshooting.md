@@ -3,15 +3,17 @@ A process to work around most errors caused by changing metadata is to [[clean a
 
 ## CKAN won't start
 
-- If you are on an OS X or Linux system first of all make sure that you have [the latest version of Mono](http://www.mono-project.com/download/). This also applies if you are getting the `Error in autoupdate: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure` message on startup.
+- If you are on an macOS or Linux system first of all make sure that you have [the latest version of Mono](http://www.mono-project.com/download/). This also applies if you are getting the `Error in autoupdate: Error getting response stream (Write: The authentication or decryption has failed.): SendFailure` message on startup.
 
   *You can check your current version with `mono --version` in a terminal of your choice*
+
+- If you are on macOS Catalina or later, [the GUI is no longer functional](https://github.com/KSP-CKAN/CKAN/issues/2272). Use CKAN v1.26.6 or later, which defaults to the console UI.
 
 - Try [redownloading the ckan.exe](https://github.com/KSP-CKAN/CKAN/releases/latest) and running it again.
 
 - Put the ckan.exe inside your KSP root directory and try running it from there if you aren't already doing so
 
-- Under Linux or OS X you might need to update mono's certificates. See [[SSL certificate errors]] if you encounter errors related to certificates.
+- Under Linux or macOS you might need to update mono's certificates. See [[SSL certificate errors]] if you encounter errors related to certificates.
 
 - As of version 1.6.6 CKAN requires a libcurl library under Linux which can be installed via apt-get in Debian derivatives and is named `libcurl4-openssl-dev`. In Fedora derivatives or other dists using RPM use `yum install libcurl-devel`
 
@@ -47,16 +49,16 @@ This can be due to many reasons:
 
 All mods you download through CKAN are hosted on pages outside of CKAN's control. These include SpaceDock, Github and a variety of more or less private solutions. If a mod repeatedly fail to download the page supplying it might be down. If you get many failed downloads in a short time a good first step is to check if www.spacedock.info is up since that is one of the primary suppliers of mods through CKAN.
 
-If you're on Linux or Mac OS X, make sure your Mono installation is complete and fully configured.
+If you're on Linux or macOS, make sure your Mono installation is complete and fully configured.
 
 - [Update your version of `libmono-*security`](https://github.com/KSP-CKAN/CKAN/issues/2527#issuecomment-426474063)
 - [Update the files in `/etc/mono` with your OS's packaging system](https://github.com/KSP-CKAN/CKAN/issues/2542#issuecomment-431645456)
 
 ## When attempting to download and install a lot of mods I get 403 errors
 
-If these errors are pointed towards Github adresses it's because github has a limit of downloads per amount of time. If you're on a fast connection (or unlucky) you might hit that limit. All finished downloads will be cached within CKAN and the easiest way to get around the 403s is to wait some time and then attempt the installation again. 403s will make CKAN stop the installation of all mods in the current batch as to make sure that your GameData folder isn't corrupted.
+If these errors are pointed towards GitHub adresses it's because GitHub has a limit of downloads per amount of time. If you're on a fast connection (or unlucky) you might hit that limit. All finished downloads will be cached within CKAN and the easiest way to get around the 403s is to wait some time and then attempt the installation again. 403s will make CKAN stop the installation of all mods in the current batch as to make sure that your GameData folder isn't corrupted.
 
-## I get a System.InvalidCastException on Linux. Help!
+## I get a `System.InvalidCastException` on Linux. Help!
 
 Alas, you may have hit [this bug](https://bugzilla.novell.com/show_bug.cgi?id=648403). You'll have to use the command-line for now, or update your version of Mono.
 
@@ -66,9 +68,11 @@ Apparently mono installations don't come with as much locale support as we expec
 
 `sudo apt-get install libmono-i18n-west2.0-cil libmono-i18n-west4.0-cil`
 
-## GUI won't work on OSX, I get a big scary message!
+## GUI won't work on macOS, I get a big scary message (or nothing happens at all)!
 
 If this mentions an `InvalidCastException`, you're likely experiencing an issue with Mono, if you haven't already [update to the latest version of Mono](http://www.mono-project.com/download/#download-mac).
+
+If nothing happens at all when you double click CKAN.app and you are on macOS Catalina or later, you should upgrade to CKAN v1.26.6 or later. It will default to the console UI, because the GUI is no longer functional due to [Apple removing 32-bit](https://github.com/KSP-CKAN/CKAN/issues/2272) support on 10.15+.
 
 ## Okay, how do I get to the command prompt?
 
@@ -79,7 +83,7 @@ On Windows, follow the instructions from [this awesome reddit comment](https://w
 3. Select "open command window here"
 4. Type `ckan.exe help` to get started!
 
-On Linux or OSX, open a new terminal window and navigate to the folder where you placed `ckan.exe` and run:
+On Linux or macOS, open a new terminal window and navigate to the folder where you placed `ckan.exe` and run:
 
 ```
 mono ckan.exe help
