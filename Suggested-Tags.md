@@ -28,18 +28,12 @@ Each mod may have zero or more of these:
 * sound - Mods that add or have an effect on sounds or music. (Chatterer, Atmospheric Sound Enhancement, QuickMute, MusicMute, and Water Sounds)
 * tech-tree - Mods that extend or overhaul the tech tree hierarchy in a significant way.
 
-## Custom tags
-
-If you feel that you've created a tag that describes your mod more efficiently yet it's not included in this list, feel free to add it so long as those tags are lowercase alphanumeric and any spaces are replaced by dashes. Examples may include location-specific tags (such as "atmospheric" or "northern-ice-shelf"), any VAB areas your parts reside within (such as "fuel-tanks"), a part name or brand (such as "b9-turbofans"), and so forth.
-
 ## Example usage
 
 ```xml
-"tags" : [
-  "physics",
-  "parts",
-  "orbital",
-  "science",
-  "falcon-9-spacex"
+"tags": [
+    "physics",
+    "parts",
+    "science"
 ]
 ```
