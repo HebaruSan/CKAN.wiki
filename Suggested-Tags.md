@@ -1,32 +1,32 @@
-"Tags" within CKAN metafiles may be used by CKAN clients to filter or sort mod lists. Use one or more of these suggested Tags to classify your mod into a common category.
+"Tags" within CKAN metadata may be used by CKAN clients to filter or sort mod lists. Use these suggested Tags to classify your mod into common categories.
 
 ## Mod types
 
-Each mod should ideally have at least one of these:
+These tags group mods broadly by how they do what they do. Each mod should ideally have at least one of these:
 
-* config - For mods that don't add anything besides alternative or default configuration files/patches, e.g. for ModuleManager or tech trees. ("Mechjeb And Engineer For All" and "StockPlugins" come to mind as likely candidates)
-* library - Mods that have no direct use for a player, but support other mods. (See Firespitter, KSPAPIExtensions, KerboKatzUtilities, etc)
-* parts - Anything that has parts, really.
-* physics - Mods that have a significant effect on the physics engine. (FAR and DRE are the obvious mods here, but also things like KerbalJointReinforcement)
-* plugin - Mods that directly add a plugin (any .DLL really), regardless of purpose.
-* app - Mods that include or work best with something executable or web-based that runs outside of KSP.
-* planet-pack - Mods that modify the solar system by adding, removing, or changing planets or moons or their orbits
+* **parts** - Mods that provide new pieces that you can add to your planes or rockets
+* **planet-pack** - Mods that modify the solar system by adding, removing, or changing planets or moons or their orbits
+* **physics** - Mods that change something about the physics, such as atmospheric lift/drag, re-entry heating, or craft rigidity
+* **plugin** - Mods that contain a DLL
+* **app** - Mods that include or work best with something executable or web-based that runs outside of KSP
+* **config** - Mods that add alternative or default configuration, such as tech trees or ModuleManager patches
+* **library** - Mods that do nothing by themselves, but provide functionality for other mods
 
 ## Mod descriptors
 
-Each mod may have zero or more of these:
+These tags group mods by what they change about the gameplay. Each mod may have zero or more of these:
 
-* career - Mods primarily of interest in a career save that aren't particularly relevant to a science or sandbox player. The various Contract Packs and mods that filter contracts all apply here, as do mods that add new strategies.
-* control - Mods that add alternative methods of controlling crafts. (Mechjeb, Pilot Assistant, kOS, Telemachus, and PID Tuner all fall under this, as do the various mods that assist in docking: DPAI, Navball Docking Alignment, etc)
-* convenience - General utility/quality-of-life mods. (Editor Extensions, Filter Extensions, QuickGoto, KSP AVC, KAC)
-* graphics - Mods that improve or affect the default model, texture, or interface graphics in various ways; mods that provide various sorts of visual eye-candy. (ATM, EVE, Distant Object, Planetshine, Astronomer's Pack, TextureReplacer and its texture packs)
-* information - Mods that provide extended information. (Mechjeb, KER, VOID, Protractor, Thermal Monitor, Trajectories, etc., including editor-only information mods like RCS Balancer)
-* manned - Mods that focus on manned gameplay. The various colony-building and station-building mods are all relevant here, as well as the various life support mods. Note that simply happening to have a pod in a parts pack isn't necessarily "focused on manned gameplay", though mods that focus on replica or stock-alike parts for manned spacecraft probably are (any space shuttle mod, K2 Command Pod, RasterPropMonitor).
-* unmanned - Mods that focus on unmanned gameplay. (kOS, RemoteTech, BoxSat, and just about anything that adds probe cores)
-* resources - Mods focused on ISRU and resource management.
-* science - Mods that add new ways to collect or use science. (Scansat, Banana For Scale, ScienceAlert, Station Science are all candidates here.)
-* sound - Mods that add or have an effect on sounds or music. (Chatterer, Atmospheric Sound Enhancement, QuickMute, MusicMute, and Water Sounds)
-* tech-tree - Mods that extend or overhaul the tech tree hierarchy in a significant way.
+* **control** - Mods that add alternative methods of controlling crafts, such as autopilot features or programmability
+* **convenience** - Mods that make some game actions easier, such as shortcut toolbar buttons
+* **information** - Mods that provide extended information about your craft, orbit, planets, etc.
+* **graphics** - Mods that change the visuals, usually with new models or textures
+* **sound** - Mods that change the music or sound effects
+* **resources** - Mods focused on ISRU and resource management
+* **science** - Mods that add new ways to collect or use science
+* **tech-tree** - Mods that extend or overhaul the tech tree hierarchy in a significant way
+* **career** - Mods that enhance career gameplay, often by providing or hiding contracts
+* **manned** - Mods that enhance manned gameplay, along the lines of life support, colony-building, and station-building
+* **unmanned** - Mods that enhance unmanned gameplay
 
 ## Example usage
 
