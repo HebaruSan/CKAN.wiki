@@ -19,6 +19,7 @@ These tags group mods by what they change about the gameplay. Each mod may have 
 * **control** - Mods that add alternative methods of controlling crafts, such as autopilot features or programmability
 * **convenience** - Mods that make some game actions easier, such as shortcut toolbar buttons
 * **information** - Mods that provide extended information about your craft, orbit, planets, etc.
+* **editor** - Mods that add or change something in the editors. 
 * **graphics** - Mods that change the visuals, usually with new models or textures
 * **sound** - Mods that change the music or sound effects
 * **resources** - Mods focused on ISRU and resource management
