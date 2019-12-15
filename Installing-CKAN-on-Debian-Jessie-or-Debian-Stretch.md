@@ -5,6 +5,9 @@ Required dependencies for CKAN are mono and the development libraries of libcurl
 ```
 sudo apt-get update
 sudo apt-get install mono-complete ca-certificates libcurl4-openssl-dev
+
+# Additional dependencies for Debian Buster:
+sudo apt install liblog4net1.2-cil libnewtonsoft-json5.0-cil
 ```
 
 ## Import certificates
