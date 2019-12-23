@@ -10,6 +10,8 @@ These tags group mods broadly by how they do what they do. Each mod should ideal
 * **app** - Mods that include or work best with something executable or web-based that runs outside of KSP
 * **config** - Mods that add alternative or default configuration, such as tech trees or ModuleManager patches
 * **library** - Mods that do nothing by themselves, but provide functionality for other mods
+* **flags** - Mods that provide new flags
+* **agency** - Mods that add agencies that can submit contracts
 
 ## Mod descriptors
 
@@ -31,8 +33,6 @@ These tags group mods by what they change about the gameplay. Each mod may have 
 * **buildings** - Mods that add static ground structures
 * **crewed** - Mods that enhance crewed gameplay, along the lines of life support, colony-building, and station-building
 * **uncrewed** - Mods that enhance uncrewed gameplay
-* **flags** - Mods that provide new flags
-* **agency** - Mods that add agencies that can submit contracts
 
 ## New tags
 
