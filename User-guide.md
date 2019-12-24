@@ -88,6 +88,23 @@ To see the full list of available commands, just run
 
 	ckan.exe help
 
+## Adding game folders
+
+At first startup, CKAN will look for a KSP folder in the path where Steam normally stores it. If it finds one, it will use that folder. If you want to use a game folder in an alternate location, follow these steps:
+
+1. File &rarr; Manage KSP Instances
+
+   ![filemenu](https://i.imgur.com/xI71nlx.png)
+2. The Manage KSP Instances window will appear. Click New KSP instance &rarr; Add Instance to CKAN
+
+   ![newinstmenu](https://i.imgur.com/iP7HW1a.png)
+3. A file open dialog will appear. Navigate to your KSP folder and select the buildid.txt or buildid64.txt file.
+
+   ![fileopendialog](https://i.imgur.com/7QFypx3.png)
+4. Click Open. Your new game folder will be added to the list that CKAN knows about.
+5. If you want CKAN to use this folder at startup, select it in the list and check the "Set as default" checkbox
+6. Click the Select button and enjoy!
+
 ## Choosing compatible game versions
 
 By default, CKAN requires mods to be compatible with your exact game version. However, version compatibility is a fuzzy concept, and sometimes a mod may work with more versions than are currently reflected in CKAN. If you wish to make the requirement less strict, you can select additional game versions to be considered compatible:
