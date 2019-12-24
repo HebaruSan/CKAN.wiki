@@ -98,7 +98,7 @@ At first startup, CKAN will look for a KSP folder in the path where Steam normal
 2. The Manage KSP Instances window will appear. Click New KSP instance &rarr; Add Instance to CKAN
 
    ![newinstmenu](https://i.imgur.com/iP7HW1a.png)
-3. A file open dialog will appear. Navigate to your KSP folder and select the buildid.txt or buildid64.txt file.
+3. A file open dialog will appear. Navigate to your KSP folder and select the buildID.txt or buildID64.txt file.
 
    ![fileopendialog](https://i.imgur.com/7QFypx3.png)
 4. Click Open. Your new game folder will be added to the list that CKAN knows about.
