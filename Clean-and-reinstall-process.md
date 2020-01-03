@@ -16,6 +16,7 @@ If you have installed all your mods through CKAN, it is a quick and painless pro
 1. Go to your KSP game folder (directory)
 1. Copy the "CKAN" folder to "CKAN-backup"
 1. Copy your "GameData" folder to "GameData-backup"
+1. Copy your "Ships" folder to "Ships-backup"
 1. Open the CKAN GUI client
 1. Uninstall all mods
 1. Close the CKAN client
@@ -34,7 +35,7 @@ At the end of this process you should have a "CKAN" folder containing a "downloa
 If you have Steam:
 
 1. Return to KSP game folder
-1. Move your "Ships" folder to "Ships-backup"
+1. Delete your "Ships" folder
 1. Open Steam
 1. Right click on KSP
 1. Properties...
@@ -46,7 +47,6 @@ This will restore the stock crafts only to your Ships folder.
 If you **don't** have Steam:
 
 1. Return to KSP game folder
-1. Copy your "Ships" folder to "Ships-backup"
 1. Open your Ships folder
 1. In the `SPH`, `VAB`, `@thumbs/SPH`, and `@thumbs/VAB` folders, delete all files for non-stock craft.
 
