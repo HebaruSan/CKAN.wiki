@@ -15,6 +15,7 @@ If you have installed all your mods through CKAN, it is a quick and painless pro
 1. Open your operating system's file manager/explorer program
 1. Go to your KSP game folder (directory)
 1. Copy the "CKAN" folder to "CKAN-backup"
+1. Copy your "GameData" folder to "GameData-backup"
 1. Open the CKAN GUI client
 1. Uninstall all mods
 1. Close the CKAN client
@@ -22,8 +23,7 @@ If you have installed all your mods through CKAN, it is a quick and painless pro
 1. Select all files other than the "downloads" folder
 1. Delete the selected files
 1. Return to KSP game folder
-1. Copy your "GameData" folder to "GameData-backup"
-1. Open your GameData folder
+1. Open your "GameData" folder
 1. Select all contents, then find the "Squad" and "SquadExpansion" (if present) folders/directories and un-select them
 1. Delete the selected files & folders
 
