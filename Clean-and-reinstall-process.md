@@ -12,12 +12,12 @@ If you have installed all your mods through CKAN, it is a quick and painless pro
 
 ## Phase 2 - Clear out your KSP installation
 
-1. Open the CKAN GUI client
-1. Uninstall all mods
-1. Close the CKAN client
 1. Open your operating system's file manager/explorer program
 1. Go to your KSP game folder (directory)
 1. Copy the "CKAN" folder to "CKAN-backup"
+1. Open the CKAN GUI client
+1. Uninstall all mods
+1. Close the CKAN client
 1. Open the "CKAN" folder
 1. Select all files other than the "downloads" folder
 1. Delete the selected files
