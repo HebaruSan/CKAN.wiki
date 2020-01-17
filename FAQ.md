@@ -2,7 +2,7 @@
 
 This page is a wiki; please feel free to contribute, and **be bold** with your edits!
 
-If your question isn't answered here, try our [IRC channel](https://www.esper.net/publicirc.php#ckan) which is often filled with helpful people! Just be patient in waiting for a response.
+If your question isn't answered here, try our Discord server as linked in the footer, which is often filled with helpful people! Just be patient in waiting for a response.
 
 ### Table of Contents
 * [Why do I need the CKAN? Can't I just go to the forums/Curse/SpaceDock to download mods?](#why-do-i-need-the-ckan-cant-i-just-go-to-the-forumscursespacedock-to-download-mods)
@@ -28,7 +28,7 @@ In 1 click of the refresh button CKAN will scan hundreds of mods  in seconds and
 
 ### I'm on Windows, and get an error when I click on any mod.
 
-You could be using an older version of the .NET framework. The CKAN GUI requires [.NET 4.5](https://www.microsoft.com/en-au/download/details.aspx?id=30653) to run on Windows.
+You could be using an older version of the .NET framework. The CKAN GUI requires [.NET 4.5](https://www.microsoft.com/download/details.aspx?id=30653) to run on Windows.
 
 ### How do I run the CKAN on Linux/Mac?
 
@@ -67,13 +67,13 @@ See "[[How does CKAN work]]?"
 
 ### How do mods become available via the CKAN?
 
-They need to be indexed using a simple metadata file. These metadata files are hosted on the [NetKAN](https://github.com/KSP-CKAN/NetKAN) repository (a bot then automatically uses those .netkan files to create metadata files in the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository as mods are added to the NetKAN repository or updated): anyone can contribute to it to make more mods available (when possible, it's courteous to inform a mod author that you're adding it).
+They need to be indexed using a simple metadata file. These metadata files are hosted on the [NetKAN](https://github.com/KSP-CKAN/NetKAN) repository (a bot then automatically uses those .netkan files to create metadata files in the [CKAN-meta](https://github.com/KSP-CKAN/CKAN-meta) repository as mods are added to the NetKAN repository or updated): anyone can contribute to it to make more mods available (please ask the mod author before adding it).
 
 For mods that are distributed through a site that gives us API access, this can be as simple as writing only a few lines. See [[adding a mod to the CKAN]] for more information.
 
 ### A mod I want to see on CKAN isn't there, what can I do?
 
-Anyone is able to add a mod to CKAN we have a [[detailed guide|Adding a mod to the CKAN]] to do just that, although it's also recommended to hop on our [IRC channel](https://www.esper.net/publicirc.php#ckan) if you need a hand.
+Anyone is able to add a mod to CKAN we have a [[detailed guide|Adding a mod to the CKAN]] to do just that, although it's also recommended to hop on our Discord server (see footer) if you need a hand.
 
 ### I'm a mod author and I've just hit the 'submit to CKAN' button on SpaceDock. Now what?
 
