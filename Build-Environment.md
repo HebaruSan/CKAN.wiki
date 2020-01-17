@@ -1,6 +1,6 @@
 # Getting Started
 
-If you want to help us by contributing code, great! The CKAN is coded using C#, targeting Mono 4.0. Free tools exist for all the major platforms:
+If you want to help us by contributing code, great! The CKAN is coded using C#, targeting Mono 6.6. Free tools exist for all the major platforms:
 
 ## Ubuntu / Linux
 
