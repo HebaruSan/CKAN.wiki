@@ -1,6 +1,7 @@
 If you have installed all your mods through CKAN, it is a quick and painless process to completely re-create your modded KSP installation. This will clean up most CKAN errors you may be experiencing.
 
 ## Phase 1 - Save your installed mods as a "favourites" list.
+If your registry got corrupted or there's another reason you can no longer start CKAN, skip this phase.
 
 1. Open the CKAN GUI client
 1. Click on the **File** menu, then select **Export installed mods...**
@@ -17,11 +18,11 @@ If you have installed all your mods through CKAN, it is a quick and painless pro
 1. Copy the "CKAN" folder to "CKAN-backup"
 1. Copy your "GameData" folder to "GameData-backup"
 1. Copy your "Ships" folder to "Ships-backup"
-1. Open the CKAN GUI client
+1. Open the CKAN GUI client (again, only if you are still able to)
 1. Uninstall all mods
 1. Close the CKAN client
 1. Open the "CKAN" folder
-1. Select all files other than the "downloads" folder
+1. Select all files other than the "history" folder and the "installed-\<instance-name\>.ckan".
 1. Delete the selected files
 1. Return to KSP game folder
 1. Open your "GameData" folder
@@ -186,9 +187,10 @@ If you **don't** have Steam:
 ## Phase 3 - Reinstall your mods
 
 1. Open the CKAN client
+1. Select the compatible KSP versions as before
 1. Click on "Refresh" to get an up to date list of mod releases
 1. Click on the **File** menu, then select **Install from .ckan...**
-1. Find and select the file you created in Phase 1
+1. If you exported your mods in Phase 1, select that .ckan file. If not, select the "installed-\<instance-name\>.ckan" file or any older backup file in the "history" folder
 1. Click on **Open**
 1. Click on **Continue**
 
