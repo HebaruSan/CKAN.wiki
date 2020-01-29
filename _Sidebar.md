@@ -35,7 +35,7 @@
 - [[Installing CKAN on Debian Jessie or Debian Stretch]]
 - [[Installing CKAN on Fedora]]
 - [[Installing CKAN on openSUSE]]
-- [[Installing CKAN on OSX]]
+- [[Installing CKAN on macOS]]
 - [[Installing CKAN on Solus]]
 - [[Installing CKAN on Ubuntu]]
 - [[Installing CKAN on Windows]]
