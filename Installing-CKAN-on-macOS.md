@@ -10,6 +10,10 @@
 
 5. Double click it
 
+If you are on macOS Catalina, you'll notice that CKAN's Console UI opens in a terminal, instead of the GUI.
+This is because macOS dropped support for 32-bit applications with version 10.15, and Mono's WinForms implementation is 32-bit only.
+For more information, check [this PR](https://github.com/KSP-CKAN/CKAN/pull/2911) and [this issue](https://github.com/KSP-CKAN/CKAN/issues/2272).
+
 ## ~~Installing via Homebrew~~
 
 **NOTE**: As of early 2019, Mono does not work when installed via Homebrew, see [Homebrew/homebrew-core#35848](https://github.com/Homebrew/homebrew-core/issues/35848). Use the above method to install Mono.
