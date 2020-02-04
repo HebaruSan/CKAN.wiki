@@ -108,7 +108,7 @@ Since LINQ functions work with `IEnumerable<T>` sequences, and also *return* tho
 
 ### Lazy evaluation
 
-You may be surprised to learn that when most of the above examples execute, **no calculations are performed**! By default, most LINQ functions are **lazily evaluated**; rather than returning a simple list of all elements, they return a special object called an enumerator that will generate the elements as needed. (You can write your own enumerators with `yield return` as mentioned above, but the details are outside the scope of this LINQ tip page.)
+You may be surprised to learn that when most of the above examples execute, **no calculations are performed**! By default, most LINQ functions are **lazily evaluated**; rather than returning a simple list of all elements, they return a special object called an enumerator that will generate the elements as needed.
 
 This has an important consequence for performance: Enumerators only generate as many elements as they need to! So if you have a potentially large sequence, but you only need the first few elements, LINQ will only calculate the first few elements, meaning you do not pay CPU cycles for the ones you won't use, and you don't have to write any special "stop early" logic.
 
