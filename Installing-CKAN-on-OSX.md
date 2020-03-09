@@ -1,1 +1,1 @@
-This page has been moved to [[Installing-CKAN-on-macOS]].
+This page has been moved to [[Installing CKAN on macOS]].
