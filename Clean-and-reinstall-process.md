@@ -23,7 +23,7 @@ If your registry got corrupted or there's another reason you can no longer start
 1. Uninstall all mods
 1. Close the CKAN client
 1. Open the "CKAN" folder
-1. Select all files other than the "history" folder and the "installed-\<instance-name\>.ckan".
+1. Select all files other than the "history" and "downloads" folder and the "installed-\<instance-name\>.ckan".
 1. Delete the selected files
 1. Return to KSP game folder
 1. Open your "GameData" folder
